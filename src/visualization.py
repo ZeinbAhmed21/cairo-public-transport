@@ -62,12 +62,12 @@ def figures(tables, folder, notes_path, source=INPUT):
     line_index.station_count.plot.barh(ax=ax,color=[COLORS.get(x,BLUE) for x in line_index.line_id],width=.61)
     ax.bar_label(ax.containers[0],padding=5,color=INK,weight="bold")
     ax.margins(x=.17);ax.set_xlabel("Distinct station entities");ax.set_ylabel("")
-    save(fig,folder,"01_stations_per_line","Core three-source publication. CTA bus evidence is delivered in the GTFS supplement.")
+    save(fig,folder,"01_stations_per_line","Core three-source publication. TfC GTFS bus evidence is delivered in the supplement.")
     max_count = by_line.station_count.max()
     leaders = " and ".join(by_line.loc[by_line.station_count.eq(max_count), "line_name"].sort_values())
     findings.append((1,f"station_counts_by_line.csv; distinct station IDs per line across {len(by_line)} eligible lines",
                      f"Largest eligible count: {max_count} ({leaders}). The {len(a)} links cover "
-                     f"{a.station_id.nunique()} distinct entities. CTA memberships are documented in the GTFS supplement."))
+                     f"{a.station_id.nunique()} distinct entities. TfC GTFS memberships are documented in the supplement."))
 
     fig,ax=canvas("02_geographic_scatter", f"{a.station_id.nunique()} linked entities · observed station points only", (10,6.3))
     for line,group in a.groupby("line_id",sort=True):
@@ -101,16 +101,30 @@ def figures(tables, folder, notes_path, source=INPUT):
     m[comparison] = m[comparison].apply(pd.to_numeric)
     m = m.dropna(subset=comparison).copy()
     m["label"] = m.source + " · " + m.column
-    fig,ax=canvas("04_missingness",f"All {len(m)} comparable source fields · one denominator per source",
-                  (10, 2.8 + .32 * len(m)))
-    m.sort_values(["source","column"],ascending=False).set_index("label")[comparison].rename(
-        columns={"pct_missing_before":"Before","pct_missing_after":"After"}).plot.barh(ax=ax,color=["#C9BEDD",TEAL],width=.76)
-    for container in ax.containers:
-        ax.bar_label(container,labels=[f"{v:.1f}%" for v in container.datavalues],padding=3,fontsize=8,color=INK)
-    ax.set_xlim(0,118);ax.set_xlabel("Missing source records (%)");ax.set_ylabel("")
-    ax.tick_params(axis="y",labelsize=9);ax.legend(loc="lower right")
+    # Only fields that are missing somewhere are plotted: with all of them the
+    # chart was 4,000 px tall and unreadable. The full 34-field audit stays in
+    # missing_before_after.csv.
+    shown=m.loc[(m.pct_missing_before>0)|(m.pct_missing_after>0)].sort_values(["source","column"],ascending=False)
+    omitted=len(m)-len(shown)
+    fig,ax=canvas("04_missingness",
+                  f"{len(shown)} of {len(m)} comparable source fields have a missing value · one denominator per source",
+                  (10, 2.6 + .34 * len(shown)))
+    order=shown.set_index("label")[comparison]
+    ys=np.arange(len(order))
+    # Paired bars are drawn side by side: several fields are unchanged by
+    # cleaning, and overlaying them hides the "before" value behind "after".
+    ax.barh(ys-0.19,order.pct_missing_before,height=0.36,color="#C9BEDD",label="Before")
+    ax.barh(ys+0.19,order.pct_missing_after,height=0.36,color=TEAL,label="After")
+    for y,before,after in zip(ys,order.pct_missing_before,order.pct_missing_after):
+        ax.text(before+1.2,y-0.19,f"{before:.1f}%",va="center",fontsize=8,color=INK)
+        ax.text(after+1.2,y+0.19,f"{after:.1f}%",va="center",fontsize=8,color=INK)
+    ax.set_yticks(ys);ax.set_yticklabels(order.index,fontsize=9)
+    ax.set_ylim(-1.7,len(order)-0.3);ax.set_xlim(0,118)
+    ax.set_xlabel("Missing source records (%)");ax.set_ylabel("")
+    ax.legend(loc="lower right",ncol=2,frameon=False)
     denom=", ".join(f"{r.source}: {r.rows_before}" for r in m.drop_duplicates("source").itertuples())
-    save(fig,folder,"04_missingness",f"Denominators · {denom}. Derived fields with no raw counterpart are listed in the source profile.")
+    save(fig,folder,"04_missingness",
+         f"Denominators · {denom}. {omitted} fields with no missing value in any source are omitted here and kept in missing_before_after.csv.")
     lead=m.loc[m.pct_missing_after.idxmax()]
     changed=int((m.pct_missing_before!=m.pct_missing_after).sum())
     findings.append((4,f"missing_before_after.csv; paired records, {denom}",
