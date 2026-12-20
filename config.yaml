@@ -94,3 +94,25 @@ publication:
   figure_dpi: 300
   accepted_iso_date_formats: ["%Y", "%Y-%m", "%Y-%m-%d"]
   accepted_named_date_formats: ["%B %Y", "%b %Y", "%d %B %Y", "%d %b %Y"]
+
+# The fourth source: a frozen Transport for Cairo (TfC) GTFS feed. Its agency id
+# inside the feed is CTA, which is the Cairo Transport Authority, not the feed's
+# publisher.
+gtfs:
+  manifest: data/raw/tfc_gtfs/MANIFEST.csv
+  agency_id: CTA
+  route_type: "3"          # GTFS route type 3 is bus
+  max_link_distance_m: 60  # project stop to GTFS stop, exact name required
+
+# One reviewer signs every matching decision, so no single decision carries its
+# own author. Left empty on purpose: a member's name is set here only after that
+# member has confirmed the decisions. Until then the pipeline writes the label
+# below, and the report says the review is pending.
+review:
+  reviewer_name: ""
+  pending_label: "PENDING - reviewer not assigned"
+
+# Course-side identity. Neither value comes from the data.
+submission:
+  team_number: ""           # TODO: official team number
+  instructor_parameter: ""  # TODO: the instructor's parameter for Project 5
