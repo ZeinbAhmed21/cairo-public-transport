@@ -1,31 +1,31 @@
-2026-12-20 00:59:45,814 UTC | INFO | ============================================================
-2026-12-20 00:59:45,815 UTC | INFO | WIKIPEDIA DATA WRANGLING PIPELINE
-2026-12-20 00:59:45,815 UTC | INFO | Project: Cairo Public Transport Stations and Lines
-2026-12-20 00:59:45,815 UTC | INFO | Mode: offline
-2026-12-20 00:59:45,815 UTC | INFO | Starting: Source Collection or Cache Verification
-2026-12-20 00:59:45,819 UTC | INFO | Completed: Source Collection or Cache Verification | 0.00 seconds
-2026-12-20 00:59:45,821 UTC | INFO | Raw HTML integrity: PASSED
-2026-12-20 00:59:45,821 UTC | INFO | Starting: Data Extraction
-2026-12-20 00:59:46,002 UTC | INFO | Completed: Data Extraction | 0.18 seconds
-2026-12-20 00:59:46,002 UTC | INFO | Starting: Initial Cleaning
-2026-12-20 00:59:46,038 UTC | INFO | Completed: Initial Cleaning | 0.04 seconds
-2026-12-20 00:59:46,038 UTC | INFO | Starting: Data Profiling
-2026-12-20 00:59:46,170 UTC | INFO | Completed: Data Profiling | 0.13 seconds
-2026-12-20 00:59:46,171 UTC | INFO | Starting: Source Documentation
-2026-12-20 00:59:46,267 UTC | INFO | Completed: Source Documentation | 0.10 seconds
-2026-12-20 00:59:46,267 UTC | INFO | Starting: Advanced Validation
-2026-12-20 00:59:46,453 UTC | INFO | Completed: Advanced Validation | 0.19 seconds
-2026-12-20 00:59:46,453 UTC | INFO | Starting: Data Dictionary
-2026-12-20 00:59:46,454 UTC | INFO | Completed: Data Dictionary | 0.00 seconds
-2026-12-20 00:59:46,457 UTC | INFO | Raw HTML integrity: PASSED
-2026-12-20 00:59:46,459 UTC | INFO | ============================================================
-2026-12-20 00:59:46,459 UTC | INFO | PIPELINE COMPLETED SUCCESSFULLY
-2026-12-20 00:59:46,459 UTC | INFO | Execution time: 0.64 seconds
-2026-12-20 00:59:46,459 UTC | INFO | Records: 89
-2026-12-20 00:59:46,459 UTC | INFO | Columns: 18
-2026-12-20 00:59:46,459 UTC | INFO | Unique station keys: 84
-2026-12-20 00:59:46,459 UTC | INFO | Shared stations: 5
-2026-12-20 00:59:46,460 UTC | INFO | Validation checks: 21/21
-2026-12-20 00:59:46,460 UTC | INFO | Raw data preserved: YES
-2026-12-20 00:59:46,460 UTC | INFO | Validation: PASSED
-2026-12-20 00:59:46,460 UTC | INFO | Dataset ready for integration.
+2026-12-20 02:52:38,509 UTC | INFO | ============================================================
+2026-12-20 02:52:38,509 UTC | INFO | WIKIPEDIA DATA WRANGLING PIPELINE
+2026-12-20 02:52:38,509 UTC | INFO | Project: Cairo Public Transport Stations and Lines
+2026-12-20 02:52:38,509 UTC | INFO | Mode: offline
+2026-12-20 02:52:38,509 UTC | INFO | Starting: Source Collection or Cache Verification
+2026-12-20 02:52:38,512 UTC | INFO | Completed: Source Collection or Cache Verification | 0.00 seconds
+2026-12-20 02:52:38,514 UTC | INFO | Raw HTML integrity: PASSED
+2026-12-20 02:52:38,514 UTC | INFO | Starting: Data Extraction
+2026-12-20 02:52:38,682 UTC | INFO | Completed: Data Extraction | 0.17 seconds
+2026-12-20 02:52:38,682 UTC | INFO | Starting: Initial Cleaning
+2026-12-20 02:52:38,715 UTC | INFO | Completed: Initial Cleaning | 0.03 seconds
+2026-12-20 02:52:38,715 UTC | INFO | Starting: Data Profiling
+2026-12-20 02:52:38,845 UTC | INFO | Completed: Data Profiling | 0.13 seconds
+2026-12-20 02:52:38,845 UTC | INFO | Starting: Source Documentation
+2026-12-20 02:52:38,940 UTC | INFO | Completed: Source Documentation | 0.10 seconds
+2026-12-20 02:52:38,941 UTC | INFO | Starting: Advanced Validation
+2026-12-20 02:52:39,123 UTC | INFO | Completed: Advanced Validation | 0.18 seconds
+2026-12-20 02:52:39,123 UTC | INFO | Starting: Data Dictionary
+2026-12-20 02:52:39,124 UTC | INFO | Completed: Data Dictionary | 0.00 seconds
+2026-12-20 02:52:39,127 UTC | INFO | Raw HTML integrity: PASSED
+2026-12-20 02:52:39,129 UTC | INFO | ============================================================
+2026-12-20 02:52:39,129 UTC | INFO | PIPELINE COMPLETED SUCCESSFULLY
+2026-12-20 02:52:39,129 UTC | INFO | Execution time: 0.62 seconds
+2026-12-20 02:52:39,129 UTC | INFO | Records: 89
+2026-12-20 02:52:39,129 UTC | INFO | Columns: 18
+2026-12-20 02:52:39,129 UTC | INFO | Unique station keys: 84
+2026-12-20 02:52:39,129 UTC | INFO | Shared stations: 5
+2026-12-20 02:52:39,129 UTC | INFO | Validation checks: 21/21
+2026-12-20 02:52:39,129 UTC | INFO | Raw data preserved: YES
+2026-12-20 02:52:39,129 UTC | INFO | Validation: PASSED
+2026-12-20 02:52:39,129 UTC | INFO | Dataset ready for integration.

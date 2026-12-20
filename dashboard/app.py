@@ -1,4 +1,4 @@
-﻿"""Local Cairene transit viewer. The batch pipeline does not import this app."""
+"""Local Cairene transit viewer. The batch pipeline does not import this app."""
 from html import escape
 import json
 from pathlib import Path
@@ -13,11 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.cairo_conventions import CONFIG, normalize_arabic, normalize_english
+from src.cairo_conventions import CONFIG, match_distance_limit, normalize_arabic, normalize_english
 from src.visualization import COLORS
 
 PUB = CONFIG["publication"]
-MATCH_DISTANCE = min(300, CONFIG["matching"]["max_distance_m"])
+MATCH_DISTANCE = match_distance_limit(CONFIG["matching"]["max_distance_m"])
 FINAL = ROOT / PUB["final_dir"]
 REPORTS = ROOT / PUB["reports_dir"]
 ANALYTICS = PUB["analytics_dir"]

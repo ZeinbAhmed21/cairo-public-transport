@@ -4,7 +4,7 @@ import json
 import pandas as pd
 
 from .cleaning import SOURCES
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, reviewer_label
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, match_distance_limit, reviewer_label
 from .integration import OUTPUT, REPORTS, read_csv, markdown
 
 DEST = PROJECT_ROOT / "data/interim/transformation_input"
@@ -288,7 +288,7 @@ def run():
         raise ValueError("An accepted match has no integrated station and eligibility decision.")
     accepted_distances = accepted_distances.drop(columns=["_merge", "cleaning_group_id"])
     accepted_n = pd.to_numeric(accepted.distance_m)
-    if not accepted_n.lt(min(300, CONFIG["matching"]["max_distance_m"])).all():
+    if not accepted_n.lt(match_distance_limit(CONFIG["matching"]["max_distance_m"])).all():
         raise ValueError("A transformation match distance exceeds the limit.")
     if not active_links.groupby("line_id").station_id.nunique().reindex(
         active_lines.line_id, fill_value=0).ge(POLICY["minimum_line_stations"]).all():
@@ -309,7 +309,7 @@ def run():
         "Incomplete bus line kept outside eligible input": "bus:ref:990" in set(coverage.line_id) - line_ids,
         "Every pending candidate has documented disposition": len(pending) == int(review.match_status.eq("needs_review").sum())
             and pending.audit_resolution.ne("").all(),
-        "Every accepted match is below the hard geographic limit": accepted_n.lt(min(300, CONFIG["matching"]["max_distance_m"])).all(),
+        "Every accepted match is below the hard geographic limit": accepted_n.lt(match_distance_limit(CONFIG["matching"]["max_distance_m"])).all(),
         "Paired numeric input keeps every OSM source row": len(numeric) == int(trace.source.eq("OSM").sum()),
     }
     quality = pd.DataFrame(valid.items(), columns=["check", "passed"])

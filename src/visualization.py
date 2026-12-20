@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from .cairo_conventions import CONFIG
+from .cairo_conventions import CONFIG, match_distance_limit
 from .transformation import INPUT, SETTINGS, csv
 
 # SOFT AURORA — Academic Edition palette (brief section 11).
@@ -85,7 +85,7 @@ def figures(tables, folder, notes_path, source=INPUT):
                      f"{len(inter)} unique interchange locations are highlighted."))
 
     d=csv(source/"accepted_match_distances.csv",numeric=("distance_m",)).distance_m
-    threshold=min(300,CONFIG["matching"]["max_distance_m"])
+    threshold=match_distance_limit(CONFIG["matching"]["max_distance_m"])
     fig,ax=canvas("03_match_distance",f"{len(d)} accepted source pairs · full audit population")
     d.plot.hist(ax=ax,bins=np.linspace(0,threshold,31),color=BLUE,edgecolor="white",label="Accepted pairs")
     ax.axvline(threshold,color="#B4527A",linestyle="--",linewidth=2,label=f"Acceptance boundary: {threshold:g} m")

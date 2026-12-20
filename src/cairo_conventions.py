@@ -19,6 +19,21 @@ CSV_ENCODING = "utf-8-sig"
 SHARED_COORDINATE_TYPES = {"lat": "Float64", "lon": "Float64"}
 
 
+# The project brief fixes 300 m as the hard acceptance limit for a match. The
+# configured limit may be stricter; it may never relax this one, so every reader
+# of the limit goes through this helper instead of repeating the number.
+BRIEF_MATCH_LIMIT_M = 300
+
+
+def match_distance_limit(configured):
+    """The acceptance limit in force: the stricter of the brief and the config."""
+    try:
+        configured = float(configured)
+    except (TypeError, ValueError):
+        return BRIEF_MATCH_LIMIT_M
+    return min(BRIEF_MATCH_LIMIT_M, configured)
+
+
 def reviewer_label():
     """The single name that signs every matching decision, or a pending label."""
     review = CONFIG.get("review") or {}

@@ -198,7 +198,7 @@ def decide(distance_m, score, left, right):
     """Return (match_status, decision_reason) for one candidate pair."""
     if distance_m is None or not math.isfinite(distance_m):
         return "needs_review", "missing_coordinates_distance_not_assumed"
-    if distance_m >= min(300, MATCHING["max_distance_m"]):
+    if distance_m >= MATCHING["max_distance_m"]:
         return "rejected", f"distance_at_or_above_{MATCHING['max_distance_m']}m"
     if score < MATCHING["name_similarity_min"]:
         return "rejected", "low_name_similarity"
@@ -334,7 +334,7 @@ def apply_review_decisions(candidates, review_path=None):
             raise ValueError(f"Review decision lacks evidence: {key}")
         if action == "approve":
             distance = pd.to_numeric(row.distance_m, errors="coerce")
-            if (row.hard_conflict or not 0 <= distance < min(300, MATCHING["max_distance_m"])
+            if (row.hard_conflict or not 0 <= distance < MATCHING["max_distance_m"]
                     or row.name_similarity_score < MATCHING["name_similarity_min"]):
                 raise ValueError(f"Review decision breaches distance, name or source evidence: {key}")
         # Detect stale evidence if the underlying observed point or alias changes.
