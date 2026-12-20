@@ -20,6 +20,8 @@ The [TfC GTFS bus supplement](reports/BUS_GTFS_AND_MATCH_REVIEW.md) uses a separ
 
 Extract the archive and open a terminal at the folder containing this README. The release was tested with Python 3.10.
 
+On Windows, run `.\start.ps1` from PowerShell or double-click `start.cmd`. They create or reuse `.venv` and install pinned requirements there only when needed. First-time setup may use the Python package index; the data pipeline reads saved data offline. `-Offline` prevents installs and lists unmet pins. `-VerifyOnly` checks raw hashes only; for the defense after setup, use `.\start.ps1 -Offline -VerifyOnly` or `start.cmd -Offline -VerifyOnly`.
+
 The [English submission guide (PDF)](Cairo_Public_Transport_Project_Documentation.pdf) is ready to share. The [Arabic project documentation](DOCUMENTATION.md) covers setup on Windows, macOS and Linux, dataset structure, row traceability, GTFS and defense preparation. Before submitting, read [TEAM_CONFIRMATION_REQUIRED.md](TEAM_CONFIRMATION_REQUIRED.md), which lists the details only the team can fill in.
 
     python -m pip install -r requirements.txt

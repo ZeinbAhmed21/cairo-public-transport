@@ -14,6 +14,8 @@
 
 فك ملف التسليم وافتح الطرفية في المجلد اللي فيه `README.md` و`requirements.txt`. الإصدار اتراجع باستخدام Python 3.10.
 
+على Windows استخدم `.\start.ps1` في PowerShell أو اضغط مرتين على `start.cmd`. السكريبتات تعمل داخل `.venv` وتثبت المتطلبات الناقصة فيها فقط. أول تثبيت ممكن يستخدم شبكة Python Package Index، لكن الـpipeline نفسه يقرأ الملفات الخام المحفوظة فقط. وقت المناقشة، استخدم `.\start.ps1 -Offline -VerifyOnly` أو `start.cmd -Offline -VerifyOnly` عشان يمنع التثبيت ويعمل فحص الـhash فقط. لو المتطلبات مش مثبتة، السكريبت يوضح الناقص ويقف بدل ما يتصل بالشبكة.
+
 **Windows PowerShell**
 
 ```powershell

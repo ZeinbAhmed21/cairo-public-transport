@@ -109,10 +109,13 @@ gtfs:
 # member has confirmed the decisions. Until then the pipeline writes the label
 # below, and the report says the review is pending.
 review:
+  # The team member who reviews and signs off on the matching decisions.
   reviewer_name: ""
   pending_label: "PENDING - reviewer not assigned"
 
 # Course-side identity. Neither value comes from the data.
 submission:
-  team_number: ""           # TODO: official team number
-  instructor_parameter: ""  # TODO: the instructor's parameter for Project 5
+  # Official team number supplied by the course or instructor.
+  team_number: ""
+  # Project 5 parameter assigned to this team by the instructor.
+  instructor_parameter: ""
