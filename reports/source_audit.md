@@ -31,5 +31,5 @@ The frozen Wikipedia parser and coordinate/date checks ran offline. Scraper beha
 ## SHA-256 and retrieval provenance
 
 - geonames: `0b4c57e4ed8cbd372b5b6763265b34aab854ddd05ae5ed46ba3df2efd727c4b0`. Retrieval field: unknown. EG.txt archive member. Collection date reported as 2026-12-03; exact UTC retrieval time unavailable. HTTP Last-Modified reported as 2026-12-03T02:50:31Z.
-- osm: `0ee4e4b3a747812ecf8cd376af571613cfbdfc45b9b3059ea54bd2d55e0ba2b6`. Retrieval field: 2026-12-02T16:53:38Z. Unmodified API response; retrieval time estimated from original file modification time. OSM database timestamp: 2026-12-02T16:52:01Z
-- wikipedia: `a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f`. Retrieval field: 2026-12-04T19:10:51.832126+00:00. Original HTML snapshot. Retrieval time estimated from file modification time.
+- osm: `0ee4e4b3a747812ecf8cd376af571613cfbdfc45b9b3059ea54bd2d55e0ba2b6`. Retrieval field: unknown. Unmodified API response; retrieval time estimated from original file modification time. OSM database timestamp: 2026-12-02T16:52:01Z Former file-mtime estimate, not a recorded retrieval time: 2026-12-02T16:53:38Z. Exact retrieval time unavailable.
+- wikipedia: `a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f`. Retrieval field: unknown. Original HTML snapshot. Retrieval time estimated from file modification time. Former file-mtime estimate, not a recorded retrieval time: 2026-12-04T19:10:51.832126+00:00. Exact retrieval time unavailable.

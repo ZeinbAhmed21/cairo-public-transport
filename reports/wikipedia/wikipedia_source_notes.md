@@ -11,8 +11,8 @@
 - Raw file: data/raw/wikipedia/wikipedia_raw_20261204.html
 - File size: 332419 bytes
 - SHA-256: a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f
-- Retrieval time (UTC): 2026-12-04T19:10:51.832126+00:00
-- Retrieval time method: Estimated from the original file modification time. The exact historical download time is unavailable.
+- Retrieval time (UTC): Not recorded
+- Retrieval time method: The exact historical download time is unavailable. A former file-mtime estimate is retained only in the manifest notes, not as a retrieval timestamp.
 - Python version: 3.10.12
 - Pandas version: 2.3.3
 

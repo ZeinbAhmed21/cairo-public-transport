@@ -221,6 +221,11 @@ def main():
     raw_record = verify_raw_file(RAW_FILE)
     raw_hash_before = raw_record["sha256"]
     retrieved_at = raw_record["retrieved_at_utc"]
+    retrieval_statement = (
+        f"- Retrieval time (UTC, captured): {retrieved_at}."
+        if retrieved_at
+        else "- Exact retrieval time: not recorded. The manifest notes retain the former file-mtime estimate separately, not as a retrieval timestamp."
+    )
     data = json.loads(RAW_FILE.read_text(encoding="utf-8"))
     elements = data["elements"]
     osm_timestamp = data.get("osm3s", {}).get("timestamp_osm_base")
@@ -937,7 +942,7 @@ def main():
 - Source: OpenStreetMap contributors, ODbL. https://www.openstreetmap.org/copyright
 - Endpoint: {API_URL}
 - Raw file: {RAW_FILE.name}; elements: {len(elements)}.
-- Retrieval time (estimated from original modification time): {retrieved_at}.
+{retrieval_statement}
 - OSM database timestamp (not retrieval time): {osm_timestamp}.
 - SHA-256: `{raw_hash_before}`.
 - data/raw/MANIFEST.csv records these details for the raw file. osm_derived_manifest.csv inventories the derived CSVs. Original response bytes are unchanged.
@@ -1010,7 +1015,7 @@ There are {int(df_stations.public_transport.eq('stop_position').sum())} stop pos
 | osm_derived_manifest.csv | one row per OSM derived CSV | Project-relative file path, SHA-256 and row count. |
 
 ## API and logging
-All log timestamps are UTC (ISO-8601). The three 406 lines were first written in local time; they were converted by subtracting {LOCAL_LOG_UTC_OFFSET_HOURS} hours (assumption: Africa/Cairo, UTC+2 in December) and the original local time is kept at the end of each line. What the log proves and does not prove: it records three failed attempts (HTTP 406) on 2026-12-02 and a later 10-record sample test (HTTP 200, 2026-12-03). It has no line for the full download. The raw file itself shows that a full response was obtained (4088 elements, OSM database timestamp {osm_timestamp}), but what was changed between the failed attempts and the successful one, and the exact retrieval time, are not recorded. The retrieval time in MANIFEST.csv is estimated from the raw file modification time. The cause of the 406 errors was not established. The sample test is separate from the original data retrieval. The log lines were written by an earlier version of the script and their wording ("Attempt N failed") does not match the wording in the script that ships ("API attempt N FAILED"), so the log is kept as originally written and not edited. Optional collection functions use a project contact email provided at runtime, timeouts, logging and limited retry; reviewed raw file is never overwritten.
+All log timestamps are UTC (ISO-8601). The three 406 lines were first written in local time; they were converted by subtracting {LOCAL_LOG_UTC_OFFSET_HOURS} hours (assumption: Africa/Cairo, UTC+2 in December) and the original local time is kept at the end of each line. What the log proves and does not prove: it records three failed attempts (HTTP 406) on 2026-12-02 and a later 10-record sample test (HTTP 200, 2026-12-03). It has no line for the full download. The raw file itself shows that a full response was obtained (4088 elements, OSM database timestamp {osm_timestamp}), but what was changed between the failed attempts and the successful one, and the exact retrieval time, are not recorded. The manifest leaves retrieved_at_utc blank because the exact full-fetch time was not recorded; it retains the former file-mtime estimate in notes only, not as a retrieval timestamp. The cause of the 406 errors was not established. The sample test is separate from the original data retrieval. The log lines were written by an earlier version of the script and their wording ("Attempt N failed") does not match the wording in the script that ships ("API attempt N FAILED"), so the log is kept as originally written and not edited. Optional collection functions use a project contact email provided at runtime, timeouts, logging and limited retry; reviewed raw file is never overwritten.
 
 ### Actual available log
 
@@ -1039,7 +1044,7 @@ All log timestamps are UTC (ISO-8601). The three 406 lines were first written in
     report = f"""# OSM Initial Profiling Report — Revised
 
 - Raw snapshot: {RAW_FILE.name} (never modified)
-- Estimated retrieval UTC: {retrieved_at}
+- Retrieval UTC (captured): {retrieved_at or "not recorded"}
 - OSM database timestamp: {osm_timestamp}
 - SHA-256: `{raw_hash_before}`
 - Raw elements: {len(elements)}; station candidates: {len(df_stations_export)}; route relations parsed and exported: {len(df_routes_all)}, represented in provisional line summaries: {len(df_routes)}, flagged for absent links: {len(df_rejected)}; membership records: {len(df_memberships)}.
