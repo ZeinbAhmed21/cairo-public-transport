@@ -24,6 +24,7 @@ jobs:
           $output | ForEach-Object { Write-Output $_ }
           if ($exitCode -ne 0) { throw "First-run verify-only launcher failed with exit code $exitCode." }
           $text = $output -join "`n"
+          if ($text -notmatch 'Python runtime: Python 3\.10(?:\.\d+)?') { throw ('Expected the launcher to select Python 3.10. Actual output:`n{0}' -f $text) }
           if ($text -notmatch 'SUCCESS: raw-file hash verification passed') { throw "The launcher did not report successful raw hash verification." }
 
       - name: Full offline pipeline

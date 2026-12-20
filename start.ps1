@@ -5,32 +5,63 @@ param(
 
 Set-Location $PSScriptRoot
 
-# Prefer the Python command on PATH, then try the Python launcher.
+# Select one executable at a time. The Windows PATH may contain several Python installations.
 $pythonExe = $null
 $pythonPrefix = @()
+$pythonVersion = $null
+$probeWarnings = @()
 $candidates = @(
-    @{ Name = "python"; Prefix = @() }
-    @{ Name = "py"; Prefix = @("-3") }
+    @{ Name = 'python'; Prefix = @() }
+    @{ Name = 'py'; Prefix = @('-3.10') }
 )
 foreach ($candidate in $candidates) {
-    $command = Get-Command $candidate.Name -CommandType Application -ErrorAction SilentlyContinue
-    if (-not $command) { continue }
-
-    $probeArgs = @($candidate.Prefix) + @("--version")
-    $versionOutput = & $command.Source @probeArgs 2>$null
-    if ($LASTEXITCODE -eq 0 -and $versionOutput -match 'Python\s+3\.(\d+)') {
-        if ([int]$Matches[1] -ge 10) {
-            $pythonExe = $command.Source
-            $pythonPrefix = @($candidate.Prefix)
-            break
+    $commands = @(
+        Get-Command $candidate.Name -CommandType Application -ErrorAction SilentlyContinue |
+            Where-Object { $_.Source -notmatch '(?i)\\Microsoft\\WindowsApps\\' }
+    )
+    $probeArgs = @($candidate.Prefix) + @('--version')
+    foreach ($command in $commands) {
+        if (-not (Test-Path $command.Source -PathType Leaf)) {
+            $probeWarnings += ('Python candidate was missing: {0}' -f $command.Source)
+            continue
         }
+        $versionOutput = $null
+        $probeExitCode = $null
+        try {
+            $LASTEXITCODE = 0
+            $versionOutput = & $command.Source @probeArgs 2>$null
+            $probeExitCode = $LASTEXITCODE
+        } catch {
+            $probeWarnings += ('Python candidate failed its version probe: {0}' -f $command.Source)
+            continue
+        }
+        $versionText = ($versionOutput -join ' ').Trim()
+        $versionMatch = [regex]::Match($versionText, '^Python\s+(\d+\.\d+(?:\.\d+)?)')
+        if ($probeExitCode -ne 0 -or -not $versionMatch.Success) {
+            $probeWarnings += ('Python candidate did not return a readable version: {0}' -f $command.Source)
+            continue
+        }
+        $pythonExe = $command.Source
+        $pythonPrefix = @($candidate.Prefix)
+        $pythonVersion = $versionMatch.Groups[1].Value
+        break
     }
+    if ($pythonExe) { break }
 }
 
 if (-not $pythonExe) {
-    Write-Host "ERROR: Python 3.10 or newer was not found. Install Python, then run this script again."
+    foreach ($warning in $probeWarnings) { Write-Host ('WARNING: {0}' -f $warning) }
+    Write-Host 'ERROR: Python 3.10 is required. Install Python 3.10, then run this script again.'
     exit 1
 }
+
+$prefixText = if ($pythonPrefix.Count -gt 0) { ' ' + ($pythonPrefix -join ' ') } else { '' }
+Write-Host ('Python runtime: Python {0} via {1}{2}' -f $pythonVersion, $pythonExe, $prefixText)
+if ($pythonVersion -notmatch '^3\.10(?:\.|$)') {
+    Write-Host ('ERROR: Python 3.10 is required; found Python {0}. No project steps were run.' -f $pythonVersion)
+    exit 1
+}
+foreach ($warning in $probeWarnings) { Write-Host ('WARNING: {0}' -f $warning) }
 
 $venvPath = Join-Path $PSScriptRoot ".venv"
 $venvPython = Join-Path $venvPath "Scripts\python.exe"
@@ -97,11 +128,21 @@ if ($missing.Count -gt 0) {
     }
 
     Write-Host "Installing missing requirements into .venv..."
-    & $venvPython -m pip install --disable-pip-version-check --no-input -r $requirements
-    if ($LASTEXITCODE -ne 0) {
-        $exitCode = $LASTEXITCODE
-        Write-Host "FAILED: requirements could not be installed; the project was not started."
-        exit $exitCode
+    $installOutput = & $venvPython -m pip install --disable-pip-version-check --no-input --only-binary=:all: -r $requirements 2>&1
+    $installExitCode = $LASTEXITCODE
+    $installOutput | ForEach-Object { Write-Output $_ }
+    if ($installExitCode -ne 0) {
+        $installText = $installOutput -join "`n"
+        $noWheel = [regex]::Match($installText, '(?im)Could not find a version that satisfies the requirement\s+([^\s(]+)')
+        if (-not $noWheel.Success) {
+            $noWheel = [regex]::Match($installText, '(?im)No matching distribution found for\s+([^\s(]+)')
+        }
+        if ($noWheel.Success) {
+            Write-Host ('ERROR: No compatible binary wheel for {0} with Python {1}; source builds are disabled.' -f $noWheel.Groups[1].Value, $pythonVersion)
+        } else {
+            Write-Host ('FAILED: Requirements install exited {0} with Python {1}; the project was not started.' -f $installExitCode, $pythonVersion)
+        }
+        exit $installExitCode
     }
 
     & $venvPython -m pip check | Out-Null
