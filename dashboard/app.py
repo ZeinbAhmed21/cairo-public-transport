@@ -1,6 +1,7 @@
 ﻿"""Local Cairene transit viewer. The batch pipeline does not import this app."""
 from html import escape
 import json
+import os
 from pathlib import Path
 import sys
 
@@ -21,17 +22,47 @@ MATCH_DISTANCE = min(300, CONFIG["matching"]["max_distance_m"])
 FINAL = ROOT / PUB["final_dir"]
 REPORTS = ROOT / PUB["reports_dir"]
 ANALYTICS = PUB["analytics_dir"]
-# AURORA DREAM design tokens (brief sections 13-14).
-AURORA = {"bg": "#100D24", "sidebar": "#15112B", "surface": "#19152E", "card": "#211B39",
-          "elevated": "#2A2345", "lavender": "#C4B5FD", "blue": "#A5DEFF", "rose": "#F9A8D4",
-          "mint": "#99F6E4", "butter": "#FDE68A", "text": "#F8F4FF", "muted": "#B8ACD2",
-          "border": "#3D3158", "success": "#6EE7B7", "warning": "#FCD34D",
-          "failure": "#FDA4AF", "neutral": "#A1A1B5"}
+# Design tokens. One palette is chosen with DASHBOARD_PALETTE; every surface,
+# chart and accent reads from the same dict, so a palette change moves nothing
+# but colour. "aurora" is the default and is unchanged from the delivered look.
+PALETTES = {
+    "aurora": {"label": "Aurora Dream (violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
+        "bg": "#100D24", "sidebar": "#15112B", "surface": "#19152E", "card": "#211B39", "elevated": "#2A2345",
+        "lavender": "#C4B5FD", "blue": "#A5DEFF", "rose": "#F9A8D4", "mint": "#99F6E4", "butter": "#FDE68A",
+        "text": "#F8F4FF", "muted": "#B8ACD2", "border": "#3D3158", "success": "#6EE7B7", "warning": "#FCD34D",
+        "failure": "#FDA4AF", "neutral": "#A1A1B5",
+        "lines": ["#F9A8D4", "#A5DEFF", "#99F6E4", "#FDE68A", "#C4B5FD"]},
+    "iris": {"label": "Iris (deep violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
+        "bg": "#17102B", "sidebar": "#1D1533", "surface": "#211839", "card": "#2B2149", "elevated": "#372A5C",
+        "lavender": "#C9B8FF", "blue": "#9FC4FF", "rose": "#F5A8CE", "mint": "#8FE9D8", "butter": "#F7DF95",
+        "text": "#F6F1FF", "muted": "#B7A8D6", "border": "#453562", "success": "#7FE3BE", "warning": "#F6D06B",
+        "failure": "#F79FB0", "neutral": "#A99CC4",
+        "lines": ["#F5A8CE", "#9FC4FF", "#8FE9D8", "#F7DF95", "#C9B8FF"]},
+    "forest": {"label": "Forest (green, blue, violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
+        "bg": "#0E1B17", "sidebar": "#132420", "surface": "#14261F", "card": "#1B3329", "elevated": "#244035",
+        "lavender": "#B9A6F2", "blue": "#7FB6F0", "rose": "#E9A7C0", "mint": "#8FE3C2", "butter": "#E8D98A",
+        "text": "#F2FBF7", "muted": "#A7C4B7", "border": "#2E4C3F", "success": "#8FE3C2", "warning": "#E8D98A",
+        "failure": "#EFA2A2", "neutral": "#9DB5AA",
+        "lines": ["#E9A7C0", "#7FB6F0", "#8FE3C2", "#E8D98A", "#B9A6F2"]},
+    "paper": {"label": "Warm paper (light, print)", "scheme": "light", "template": "plotly_white", "serif": True,
+        "bg": "#FBF7F0", "sidebar": "#F4EDE2", "surface": "#FFFFFF", "card": "#F4EDE2", "elevated": "#EADFCE",
+        "lavender": "#7B5EA7", "blue": "#2F6C9E", "rose": "#B4552F", "mint": "#3F7D6B", "butter": "#8A6D2F",
+        "text": "#2A2118", "muted": "#6B5B4A", "border": "#D8CBB8", "success": "#2F6B4F", "warning": "#8A6D2F",
+        "failure": "#A33B2A", "neutral": "#6B5B4A",
+        "lines": ["#B4552F", "#2F6C9E", "#3F7D6B", "#8A6D2F", "#7B5EA7"]},
+    "midnight": {"label": "Midnight (navy, teal accent)", "scheme": "dark", "template": "plotly_dark", "serif": False,
+        "bg": "#0B1526", "sidebar": "#0E1B2E", "surface": "#101E33", "card": "#16273F", "elevated": "#1E3350",
+        "lavender": "#9FB6E8", "blue": "#7FA8D9", "rose": "#E29BB6", "mint": "#5FD3C4", "butter": "#E7CE8A",
+        "text": "#EEF4FB", "muted": "#9DB2CC", "border": "#26405F", "success": "#5FD3C4", "warning": "#E7CE8A",
+        "failure": "#EF9AA8", "neutral": "#93A6BF",
+        "lines": ["#E29BB6", "#7FA8D9", "#5FD3C4", "#E7CE8A", "#9FB6E8"]},
+}
+PALETTE_NAME = os.environ.get("DASHBOARD_PALETTE", "aurora")
+AURORA = PALETTES.get(PALETTE_NAME, PALETTES["aurora"])
 MODES = {"Metro": AURORA["blue"], "Bus": AURORA["mint"], "Monorail": AURORA["butter"],
          "Multimodal": AURORA["rose"]}
-# Fixed line identity: Line 1 rose, Line 2 baby blue, Line 3 mint, monorails lavender and gold.
-_LINE_IDENTITY = ["#F9A8D4", "#A5DEFF", "#99F6E4", "#FDE68A", "#C4B5FD"]
-LINE_COLORS = {key: colour for key, colour in zip(COLORS, _LINE_IDENTITY)}
+# Fixed line identity: Line 1 rose, Line 2 blue, Line 3 mint, monorails butter and lavender.
+LINE_COLORS = {key: colour for key, colour in zip(COLORS, AURORA["lines"])}
 PAGES = ["Overview","Network map","Network analytics","Cleaning & matching","Provenance","Validation","Figures","Data explorer"]
 
 
@@ -59,12 +90,14 @@ def report(name):
 
 
 def chart(fig, *, height=340, key=None):
-    fig.update_layout(template="plotly_dark",height=height,paper_bgcolor=AURORA["surface"],plot_bgcolor=AURORA["surface"],
+    fig.update_layout(template=AURORA["template"],height=height,paper_bgcolor=AURORA["surface"],plot_bgcolor=AURORA["surface"],
                       font={"color":AURORA["text"],"family":"Segoe UI, Arial, sans-serif","size":12},
                       margin={"l":16,"r":22,"t":21,"b":19},legend={"orientation":"h","y":1.04},
                       hoverlabel={"bgcolor":AURORA["elevated"],"font":{"color":AURORA["text"]}})
-    fig.update_xaxes(gridcolor=AURORA["border"],zerolinecolor="#4A3C6B",linecolor=AURORA["border"])
-    fig.update_yaxes(gridcolor=AURORA["border"],zerolinecolor="#4A3C6B",linecolor=AURORA["border"])
+    for axis in (fig.update_xaxes, fig.update_yaxes):
+        axis(gridcolor=AURORA["border"],zerolinecolor=AURORA["border"],linecolor=AURORA["border"],
+             showline=True,mirror=False,tickfont={"color":AURORA["muted"],"size":11},
+             title_font={"color":AURORA["muted"],"size":12})
     st.plotly_chart(fig,width="stretch",key=key,config={"displaylogo":False,"scrollZoom":True})
 
 
@@ -144,13 +177,14 @@ def hero(label,title,subtitle):
 
 
 def brand_hero():
-    st.html("""<div class="aurora-hero"><div class="aurora-glow"></div>
+    palette_short = AURORA["label"].split(" (")[0]
+    st.html(f"""<div class="aurora-hero"><div class="aurora-glow"></div>
       <div><div class="transit-label">CAIRO TRANSIT · DATA WRANGLING PROJECT 05</div>
       <div class="aurora-brand">Cairo Transit</div>
       <div class="aurora-studio">Mobility Intelligence Studio</div>
       <p class="aurora-tagline">Connecting Data. Mapping Cairo. Discovering Mobility.</p>
       <p class="aurora-sub">Network coverage, source integration and data quality for Greater Cairo stations and lines</p></div>
-      <div class="aurora-hero-side"><span class="aurora-chip lavender">Aurora Dream</span>
+      <div class="aurora-hero-side"><span class="aurora-chip lavender">{palette_short}</span>
       <span class="aurora-chip mint">Frozen source release</span></div></div>""")
 
 
@@ -511,7 +545,18 @@ def explorer():
 def main():
     st.set_page_config(page_title="CAIRO TRANSIT · Mobility Intelligence Studio",page_icon="🚇",
                        layout="wide",initial_sidebar_state="expanded")
-    st.html("<style>"+Path(__file__).with_name("styles.css").read_text(encoding="utf-8-sig")+"</style>")
+    css = Path(__file__).with_name("styles.css").read_text(encoding="utf-8-sig")
+    tokens = "".join(f"--{key.replace('_','-')}: {value};" for key, value in AURORA.items()
+                     if isinstance(value, str) and value.startswith("#"))
+    head = (f":root{{{tokens}color-scheme:{AURORA['scheme']};}}"
+            + ("h1,h2,h3,.aurora-brand,.transit-label{font-family:'DejaVu Serif',Georgia,serif;}"
+               ".aurora-brand{letter-spacing:.01em;}"
+               "[data-testid=\"stHeader\"]{background:var(--surface);}"
+               ".aurora-hero{box-shadow:0 10px 26px rgba(42,33,24,.10);}"
+               ".aurora-chip{background:var(--elevated);color:var(--text);border:1px solid var(--border);}"
+               if AURORA["serif"] else "")
+            + "[data-testid=\"stSidebar\"] [role=\"radiogroup\"] label{white-space:nowrap;font-size:.86rem;}")
+    st.html("<style>"+css+"</style><style>"+head+"</style>")
     with st.sidebar:
         st.html('<div class="side-brand">CAIRO TRANSIT</div><div class="side-sub">Mobility Intelligence Studio</div>'
                 '<hr class="side-rule">')
@@ -523,7 +568,7 @@ def main():
         st.caption("Data Wrangling · Project 5")
         st.caption("GeoNames · OpenStreetMap · Wikipedia")
         st.caption("TfC GTFS bus supplement")
-        st.caption("Aurora Dream design system")
+        st.caption(f"{AURORA['label']} palette")
     try:
         s,l,b=(published(name) for name in ("stations","lines","station_lines"))
         pages={"Overview":lambda:overview(s,l,b),"Network map":lambda:network_map(s,l,b),

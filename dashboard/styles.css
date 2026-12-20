@@ -30,7 +30,7 @@
   color: var(--text);
 }
 [data-testid="stSidebar"] { background: var(--sidebar); border-right: 1px solid var(--border); }
-[data-testid="stSidebar"] label, [data-testid="stSidebar"] p { color: #E7E1F6; }
+[data-testid="stSidebar"] label, [data-testid="stSidebar"] p { color: var(--text); }
 [data-testid="stSidebar"] [role="radiogroup"] label {
   border-radius: 10px; padding: .38rem .55rem; margin-bottom: 2px; color: var(--muted);
 }
@@ -67,7 +67,7 @@
 }
 .aurora-studio { color: var(--blue); font-size: 1.02rem; font-weight: 650; letter-spacing: .04em; margin-top: 6px; }
 .aurora-tagline { color: var(--muted); margin: 8px 0 0; font-size: .95rem; }
-.aurora-sub { color: #DCD4F2; margin: 6px 0 0; font-size: .92rem; }
+.aurora-sub { color: var(--muted); margin: 6px 0 0; font-size: .92rem; }
 .aurora-hero-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
 .aurora-chip {
   display: inline-block; padding: .3rem .7rem; border-radius: 999px; font-size: .72rem; letter-spacing: .06em;
