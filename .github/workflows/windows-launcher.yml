@@ -34,5 +34,5 @@ jobs:
           $output | ForEach-Object { Write-Output $_ }
           if ($exitCode -ne 0) { throw "Offline launcher failed with exit code $exitCode." }
           $text = $output -join "`n"
-          if ($text -notmatch "'PASS':\s*45,\s*'FAIL':\s*0") { throw "Expected 45 PASS and 0 FAIL validation results." }
+          if ($text -notmatch "'PASS':\s*45,\s*'FAIL':\s*0") { throw "Expected 45 PASS and 0 FAIL validation results. Actual pipeline output:`n$text" }
           if ($text -notmatch 'SUCCESS: Project 5 pipeline completed') { throw "The launcher did not report a successful pipeline run." }
