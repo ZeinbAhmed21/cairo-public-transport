@@ -40,13 +40,24 @@ def test_vector_and_print_resolution_outputs():
             assert image.width >= 1800
 
 
-def test_missingness_figure_includes_every_comparable_source_field():
+def test_missingness_figure_plots_every_field_that_is_missing_somewhere():
+    """The chart shows the fields with a missing value and the CSV keeps all of them.
+
+    Plotting all 34 comparable fields made a 4,000-pixel chart in which the one
+    field that changes could not be seen, so the figure now omits fields that
+    are complete in every source and says how many it omitted.
+    """
     profile = pd.read_csv(ROOT / "data/interim/transformation_input/missing_before_after.csv")
     comparable = profile.dropna(subset=["pct_missing_before", "pct_missing_after"])
+    shown = comparable.loc[(comparable.pct_missing_before > 0) | (comparable.pct_missing_after > 0)]
+    omitted = comparable.loc[~(comparable.pct_missing_before > 0) & ~(comparable.pct_missing_after > 0)]
     svg = (ROOT / "reports/figures/04_missingness.svg").read_text(encoding="utf-8")
-    assert len(comparable) > 9
-    for row in comparable.itertuples(index=False):
+    assert len(comparable) > 9 and len(shown) > 3 and len(omitted) > 0
+    for row in shown.itertuples(index=False):
         assert f"{row.source} · {row.column} -->" in svg
+    for row in omitted.itertuples(index=False):
+        assert f"{row.source} · {row.column} -->" not in svg
+    assert f"{len(omitted)} fields with no missing value" in svg
 
 
 def test_csv_check_rejects_changed_values(tmp_path):

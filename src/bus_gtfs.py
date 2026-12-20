@@ -1,15 +1,19 @@
-"""Publish supplemental CTA stop memberships from the frozen TfC GTFS feed."""
+"""Publish supplemental TfC GTFS stop memberships (agency id CTA in the feed)."""
 from collections import defaultdict
 from zipfile import ZipFile
 
 import pandas as pd
 
-from .cairo_conventions import PROJECT_ROOT, TEAM_BBOX, has_arabic_letter, normalize_arabic, normalize_english
+from .cairo_conventions import (CONFIG, PROJECT_ROOT, TEAM_BBOX, has_arabic_letter, normalize_arabic,
+                                normalize_english)
 from .matching import haversine_m
 from .raw_integrity import read_manifest, verify_raw_file
 
-MANIFEST = PROJECT_ROOT / "data/raw/tfc_gtfs/MANIFEST.csv"
-MAX_DISTANCE_M = 60
+GTFS = CONFIG.get("gtfs") or {}
+MANIFEST = PROJECT_ROOT / GTFS.get("manifest", "data/raw/tfc_gtfs/MANIFEST.csv")
+AGENCY_ID = str(GTFS.get("agency_id", "CTA"))
+ROUTE_TYPE = str(GTFS.get("route_type", "3"))
+MAX_DISTANCE_M = float(GTFS.get("max_link_distance_m", 60))
 
 
 def load_cta():
@@ -53,7 +57,7 @@ def load_cta():
         & stops.longitude.between(TEAM_BBOX["lon_min"], TEAM_BBOX["lon_max"])
     ]
 
-    routes = routes.loc[routes.agency_id.eq("CTA") & routes.route_type.eq("3"),
+    routes = routes.loc[routes.agency_id.eq(AGENCY_ID) & routes.route_type.eq(ROUTE_TYPE),
                         ["route_id", "agency_id", "route_short_name", "route_long_name"]]
     trips = trips.loc[trips.route_id.isin(routes.route_id), ["trip_id", "route_id"]]
     events = events.merge(trips, on="trip_id", how="inner", validate="many_to_one")
@@ -77,7 +81,7 @@ def load_cta():
     stops = stops.loc[stops.gtfs_stop_id.isin(bridge.gtfs_stop_id)]
     routes = routes.rename(columns={"route_id": "gtfs_route_id"})
     if stops.empty or routes.empty or bridge.empty:
-        raise ValueError("No Greater Cairo CTA stop memberships in the GTFS feed.")
+        raise ValueError("No Greater Cairo TfC stop memberships in the GTFS feed.")
     return stops.sort_values("gtfs_stop_id"), routes.sort_values("gtfs_route_id"), bridge
 
 
@@ -113,7 +117,7 @@ def build(project_stations):
     linked = matches.loc[matches.link_status.eq("linked"), ["station_id", "gtfs_stop_id"]]
     project_bridge = linked.merge(bridge, on="gtfs_stop_id", validate="one_to_many")
     if project_bridge.duplicated(["station_id", "gtfs_route_id"]).any():
-        raise ValueError("A project station has duplicate CTA route memberships.")
+        raise ValueError("A project station has duplicate TfC route memberships.")
     return {
         "bus_gtfs/gtfs_stops.csv": stops,
         "bus_gtfs/gtfs_routes.csv": routes,

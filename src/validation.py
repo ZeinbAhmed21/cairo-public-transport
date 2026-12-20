@@ -160,7 +160,7 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
     bad_bridge = (~gtfs_bridge.gtfs_stop_id.isin(gtfs_stops.gtfs_stop_id)
                   | ~gtfs_bridge.gtfs_route_id.isin(gtfs_routes.gtfs_route_id)
                   | gtfs_bridge.duplicated(gtfs_keys) | gtfs_bridge.gtfs_trip_id.eq(""))
-    check("CTA GTFS membership", "CTA stops and routes have source trip witnesses and reconcile to route counts.",
+    check("TfC GTFS membership", "TfC GTFS stops and routes have source trip witnesses and reconcile to route counts.",
           bad_bridge.sum() + gtfs_routes.gtfs_route_id.map(route_counts).ne(gtfs_routes.station_count).sum()
           + gtfs_routes.station_count.lt(2).sum())
     linked = gtfs_candidates.loc[gtfs_candidates.link_status.eq("linked")]
@@ -170,15 +170,15 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
                  | (gtfs_candidates.matched_name_ar.eq("") & gtfs_candidates.matched_name_en.eq("")))
     expected_link = ~(gtfs_candidates.station_id.duplicated(keep=False)
                       | gtfs_candidates.gtfs_stop_id.duplicated(keep=False))
-    check("CTA project stop crosswalk", "Each linked Bus stop has one mutual exact-name candidate within 60 m.",
+    check("TfC project stop crosswalk", "Each linked Bus stop has one mutual exact-name candidate within 60 m.",
           bad_match.sum() + expected_link.ne(gtfs_candidates.link_status.eq("linked")).sum())
     expected_bus = linked[["station_id", "gtfs_stop_id"]].merge(gtfs_bridge, on="gtfs_stop_id", validate="one_to_many")
     expected_bus = expected_bus.reset_index(drop=True)
-    check("CTA project route links", "Project Bus route memberships trace to linked GTFS stops and trip witnesses.",
+    check("TfC project route links", "Project Bus route memberships trace to linked TfC stops and trip witnesses.",
           int(not expected_bus.equals(gtfs_project.reset_index(drop=True))))
     check("OSM Bus 990 coverage","The saved OSM relation has no explicit stop members in the core snapshot.",
           int("bus:ref:990" not in lk), ["bus:ref:990"], "warning",
-          "Use CTA 990 in the dated GTFS supplement for supported stop membership evidence.")
+          "Use TfC route 990 in the dated GTFS supplement for supported stop membership evidence.")
     check("Pending matching evidence","Unresolved pairs remain isolated from accepted groups.",len(pending),
           pending.match_id,"warning","Review evidence if needed; leave unsupported pairs unresolved.")
     check("Operating status coverage","Saved evidence cannot confirm current operation for unknown statuses.",

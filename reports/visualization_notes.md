@@ -6,7 +6,7 @@
 
 Population and input: station_counts_by_line.csv; distinct station IDs per line across 5 eligible lines.
 
-Largest eligible count: 36 (Metro Line 1 and Metro Line 3). The 111 links cover 106 distinct entities. CTA memberships are documented in the GTFS supplement.
+Largest eligible count: 36 (Metro Line 1 and Metro Line 3). The 111 links cover 106 distinct entities. TfC GTFS memberships are documented in the supplement.
 
 ## 2. Geographic distribution by line
 

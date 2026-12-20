@@ -12,7 +12,7 @@ Which station locations, line memberships and opening dates can be established f
 
 [Source evaluation](reports/source_evaluation.md) · [Raw manifest](data/raw/MANIFEST.csv) · [Source audit](reports/source_audit.md)
 
-The [CTA bus supplement](reports/BUS_GTFS_AND_MATCH_REVIEW.md) uses a separate Transport for Cairo GTFS feed for dated stop–route evidence and selected links to existing Bus entities.
+The [TfC GTFS bus supplement](reports/BUS_GTFS_AND_MATCH_REVIEW.md) uses a separate Transport for Cairo (TfC) feed for dated stop–route evidence and selected links to existing Bus entities. `CTA` is the Cairo Transport Authority agency id inside that feed, not its publisher.
 
 ## How to run
 
@@ -56,7 +56,7 @@ The publication has **498 station entities, 5 lines, 111 relationships and 5 int
 | [1 · Stations per line](reports/figures/01_stations_per_line.png) | Metro Lines 1 and 3 tie at 36 evidenced stations each. |
 | [2 · Geographic distribution](reports/figures/02_geographic_scatter.png) | Five interchange locations appear among eligible line-linked points. |
 | [3 · Accepted match distances](reports/figures/03_match_distance.png) | Median 15.8 m and observed maximum 212.9 m. |
-| [4 · Missingness](reports/figures/04_missingness.png) | One of 34 comparable source-field percentages changes. GeoNames line identifiers remain 100% missing. |
+| [4 · Missingness](reports/figures/04_missingness.png) | 12 of 34 comparable source fields carry a missing value; exactly one percentage changes with cleaning (OSM `name_en_normalized`, 10.3 → 10.4). GeoNames line identifiers remain 100% missing. |
 | [5 · OSM latitude](reports/figures/05_numeric_distribution.png) | 106 source latitudes differ from their selected anchor. |
 | [6 · Wikipedia–OSM merge](reports/figures/06_merge_coverage.png) | 80 shared entities, 4 Wikipedia-only and 3,889 OSM-only. |
 
@@ -64,7 +64,7 @@ The publication has **498 station entities, 5 lines, 111 relationships and 5 int
 
 ## Limitations
 
-The core snapshot has 366 Bus entities and the saved OSM relation for 990 contains eight route ways without stop members. The dated CTA supplement links 11 existing Bus entities to 73 route memberships. The historical Overpass query omits the 29.70–29.75° N strip. Both display names are available for 235 of 498 core entities, and 91 Bus entities have neither name. The 143 pending pairs remain unmerged. The source evidence does not establish live service status. [Final audit](reports/final_audit_report.md) · [Validation](reports/validation_report.md)
+The core snapshot has 366 Bus entities and the saved OSM relation for 990 contains eight route ways without stop members. The dated TfC supplement links 11 existing Bus entities to 73 route memberships. The historical Overpass query omits the 29.70–29.75° N strip. Both display names are available for 235 of 498 core entities, and 91 Bus entities have neither name. The 143 pending pairs remain unmerged. The source evidence does not establish live service status. [Final audit](reports/final_audit_report.md) · [Validation](reports/validation_report.md)
 
 ## Team roles
 
@@ -75,8 +75,8 @@ The core snapshot has 366 Bus entities and the saved OSM relation for 990 contai
 | [Ahmed](team_work/Ahmed_Wikipedia/README.md) | Wikipedia extraction, text and date preparation |
 | [Ahmed Diaa](team_work/Ahmed_Diaa_Integration/README.md) | Integration, station and line tables, provenance and integration notebook |
 | [Ibrahim](team_work/Ibrahim_Cleaning/README.md) | Cleaning, missing values, duplicates and fuzzy matching |
-| [Zeinab](team_work/Zeinab_Transformation_to_Submission/README.md) | Date processing, transformation, analytics, figures, dashboard, validation, offline pipeline and final submission |
+| [Zeinab](team_work/Zeinab_Transformation_to_Submission/README.md) | Date processing, transformation, analytics, figures, dashboard, validation, offline pipeline, the TfC GTFS bus supplement and final submission |
 
-Afnan and Ahmed Diaa share the PDF's API/integration role by task. Zeinab covers both dates/transformation and validation/publishing. Confirm this allocation, the team number and the instructor-specific parameter before submission. The supplied archive contains no verifiable Git history.
+Afnan and Ahmed Diaa share the PDF's API/integration role by task. Zeinab covers dates/transformation, validation/publishing and the fourth-source bus supplement. Three items are still pending and are not guessed anywhere: the team number, the instructor's parameter (both in `config.yaml` under `submission`) and the name that signs the matching review (one setting, `review.reviewer_name`, which fills the reviewer on every decision at once). The full written report is [REPORT.md](REPORT.md).
 
-[Team folders](team_work/README.md) · [PDF requirements review](reports/PDF_REQUIREMENTS_REVIEW.md) · [Final checklist](FINAL_SUBMISSION_CHECKLIST.md) · [Verification results](reports/final_verification_summary.md) · [Oral defense guide](reports/ORAL_DEFENSE_GUIDE.md)
+[Full report](REPORT.md) · [Team folders](team_work/README.md) · [PDF requirements review](reports/PDF_REQUIREMENTS_REVIEW.md) · [Final checklist](FINAL_SUBMISSION_CHECKLIST.md) · [Verification results](reports/final_verification_summary.md) · [Oral defense guide](reports/ORAL_DEFENSE_GUIDE.md)

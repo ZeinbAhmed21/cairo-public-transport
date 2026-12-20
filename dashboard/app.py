@@ -21,18 +21,24 @@ MATCH_DISTANCE = min(300, CONFIG["matching"]["max_distance_m"])
 FINAL = ROOT / PUB["final_dir"]
 REPORTS = ROOT / PUB["reports_dir"]
 ANALYTICS = PUB["analytics_dir"]
-# AURORA DREAM design tokens (brief sections 13-14).
-AURORA = {"bg": "#100D24", "sidebar": "#15112B", "surface": "#19152E", "card": "#211B39",
-          "elevated": "#2A2345", "lavender": "#C4B5FD", "blue": "#A5DEFF", "rose": "#F9A8D4",
-          "mint": "#99F6E4", "butter": "#FDE68A", "text": "#F8F4FF", "muted": "#B8ACD2",
-          "border": "#3D3158", "success": "#6EE7B7", "warning": "#FCD34D",
-          "failure": "#FDA4AF", "neutral": "#A1A1B5"}
-MODES = {"Metro": AURORA["blue"], "Bus": AURORA["mint"], "Monorail": AURORA["butter"],
-         "Multimodal": AURORA["rose"]}
-# Fixed line identity: Line 1 rose, Line 2 baby blue, Line 3 mint, monorails lavender and gold.
-_LINE_IDENTITY = ["#F9A8D4", "#A5DEFF", "#99F6E4", "#FDE68A", "#C4B5FD"]
-LINE_COLORS = {key: colour for key, colour in zip(COLORS, _LINE_IDENTITY)}
-PAGES = ["Overview","Network map","Network analytics","Cleaning & matching","Provenance","Validation","Data explorer"]
+# Design tokens. Every surface, chart and accent reads from this one dict, so the
+# dashboard has a single look: warm paper, the light print palette chosen for the
+# documentation. Change a value here and the whole app follows.
+TOKENS = {
+    "label": "Warm paper", "scheme": "light", "template": "plotly_white", "serif": True,
+    "bg": "#FBF7F0", "sidebar": "#F4EDE2", "surface": "#FFFFFF", "card": "#F4EDE2", "elevated": "#EADFCE",
+    "lavender": "#7B5EA7", "blue": "#2F6C9E", "rose": "#B4552F", "mint": "#3F7D6B", "butter": "#8A6D2F",
+    "text": "#2A2118", "muted": "#6B5B4A", "border": "#D8CBB8", "success": "#2F6B4F", "warning": "#8A6D2F",
+    "failure": "#A33B2A", "neutral": "#6B5B4A",
+    "lines": ["#B4552F", "#2F6C9E", "#3F7D6B", "#8A6D2F", "#7B5EA7"]}
+SERIES = [TOKENS["blue"], TOKENS["rose"], TOKENS["mint"], TOKENS["butter"], TOKENS["lavender"], TOKENS["neutral"]]
+px.defaults.color_discrete_sequence = SERIES
+px.defaults.template = TOKENS["template"]
+MODES = {"Metro": TOKENS["blue"], "Bus": TOKENS["mint"], "Monorail": TOKENS["butter"],
+         "Multimodal": TOKENS["rose"]}
+# Fixed line identity: Line 1 rose, Line 2 blue, Line 3 mint, monorails butter and lavender.
+LINE_COLORS = {key: colour for key, colour in zip(COLORS, TOKENS["lines"])}
+PAGES = ["Overview","Network map","Network analytics","Cleaning & matching","Provenance","Validation","Figures","Data explorer"]
 
 
 @st.cache_data(show_spinner=False)
@@ -59,13 +65,18 @@ def report(name):
 
 
 def chart(fig, *, height=340, key=None):
-    fig.update_layout(template="plotly_dark",height=height,paper_bgcolor=AURORA["surface"],plot_bgcolor=AURORA["surface"],
-                      font={"color":AURORA["text"],"family":"Segoe UI, Arial, sans-serif","size":12},
-                      margin={"l":16,"r":22,"t":21,"b":19},legend={"orientation":"h","y":1.04},
-                      hoverlabel={"bgcolor":AURORA["elevated"],"font":{"color":AURORA["text"]}})
-    fig.update_xaxes(gridcolor=AURORA["border"],zerolinecolor="#4A3C6B",linecolor=AURORA["border"])
-    fig.update_yaxes(gridcolor=AURORA["border"],zerolinecolor="#4A3C6B",linecolor=AURORA["border"])
-    st.plotly_chart(fig,width="stretch",key=key,config={"displaylogo":False,"scrollZoom":True})
+    fig.update_layout(template=TOKENS["template"],height=height,paper_bgcolor=TOKENS["surface"],plot_bgcolor=TOKENS["surface"],
+                      colorway=SERIES,
+                      font={"color":TOKENS["text"],"family":"Segoe UI, Arial, sans-serif","size":12},
+                      margin={"l":16,"r":22,"t":36,"b":19},
+                      legend={"orientation":"h","y":1.02,"yanchor":"bottom","itemsizing":"constant",
+                              "font":{"color":TOKENS["text"],"size":12}},
+                      hoverlabel={"bgcolor":TOKENS["elevated"],"font":{"color":TOKENS["text"]}})
+    for axis in (fig.update_xaxes, fig.update_yaxes):
+        axis(gridcolor=TOKENS["border"],zerolinecolor=TOKENS["border"],linecolor=TOKENS["border"],
+             showline=True,mirror=False,tickfont={"color":TOKENS["muted"],"size":11},
+             title_font={"color":TOKENS["muted"],"size":12})
+    st.plotly_chart(fig,width="stretch",key=key,config={"displaylogo":False,"scrollZoom":True,"displayModeBar":False})
 
 
 def section(title):
@@ -136,22 +147,23 @@ def kpi_cards(cards):
 
 
 def hero(label,title,subtitle):
-    st.html(f"""<div class="aurora-hero"><div class="aurora-glow"></div>
+    st.html(f"""<div class="hero-hero"><div class="hero-glow"></div>
       <div><div class="transit-label">{escape(label)}</div>
-      <div class="aurora-brand">{escape(title)}</div><p class="aurora-sub">{escape(subtitle)}</p></div>
-      <div class="aurora-hero-side"><span class="aurora-chip lavender">Data Wrangling · Project 5</span>
-      <span class="aurora-chip mint">Frozen source release</span></div></div>""")
+      <div class="hero-brand">{escape(title)}</div><p class="hero-sub">{escape(subtitle)}</p></div>
+      <div class="hero-hero-side"><span class="hero-chip lavender">Data Wrangling · Project 5</span>
+      <span class="hero-chip mint">Frozen source release</span></div></div>""")
 
 
 def brand_hero():
-    st.html("""<div class="aurora-hero"><div class="aurora-glow"></div>
+    theme_label = TOKENS["label"].split(" (")[0]
+    st.html(f"""<div class="hero-hero"><div class="hero-glow"></div>
       <div><div class="transit-label">CAIRO TRANSIT · DATA WRANGLING PROJECT 05</div>
-      <div class="aurora-brand">Cairo Transit</div>
-      <div class="aurora-studio">Mobility Intelligence Studio</div>
-      <p class="aurora-tagline">Connecting Data. Mapping Cairo. Discovering Mobility.</p>
-      <p class="aurora-sub">Network coverage, source integration and data quality for Greater Cairo stations and lines</p></div>
-      <div class="aurora-hero-side"><span class="aurora-chip lavender">Aurora Dream</span>
-      <span class="aurora-chip mint">Frozen source release</span></div></div>""")
+      <div class="hero-brand">Cairo Transit</div>
+      <div class="hero-studio">Mobility Intelligence Studio</div>
+      <p class="hero-tagline">Connecting Data. Mapping Cairo. Discovering Mobility.</p>
+      <p class="hero-sub">Network coverage, source integration and data quality for Greater Cairo stations and lines</p></div>
+      <div class="hero-hero-side"><span class="hero-chip lavender">{theme_label}</span>
+      <span class="hero-chip mint">Frozen source release</span></div></div>""")
 
 
 def map_figure(stations, links, lines, color):
@@ -161,7 +173,7 @@ def map_figure(stations, links, lines, color):
     if color=="Line":
         points=points.merge(links[["station_id","line_id"]],on="station_id",how="left",validate="one_to_many")
         points["series"]=points.line_id.map(names).fillna("Unknown line")
-        palette={names.get(k,k):v for k,v in LINE_COLORS.items()}|{"Unknown line":"#96AFC8"}
+        palette={names.get(k,k):v for k,v in LINE_COLORS.items()}|{"Unknown line":TOKENS["neutral"]}
     else:
         points["series"]=points.transport_mode
         palette=MODES
@@ -181,17 +193,29 @@ def overview(s,l,b):
     brand_hero()
     linked=int(truth(s.has_eligible_line).sum())
     kpi_cards([
-        ("train","Station entities",f"{len(s):,}","Publication-eligible station records",AURORA["rose"]),
-        ("lines","Eligible lines",f"{len(l):,}","Snapshot-evidenced lines",AURORA["blue"]),
-        ("link","Station–line links",f"{len(b):,}",f"{linked:,} entities carry a line",AURORA["mint"]),
-        ("bus","Mode categories",f"{s.transport_mode.nunique():,}","Bus · Metro · Monorail · Multimodal",AURORA["butter"]),
-        ("check","Accepted matches",f"{quality['accepted']:,}",f"Cross-source pairs below {MATCH_DISTANCE:g} m",AURORA["mint"]),
-        ("rows","Prepared source rows",f"{quality['source_records']:,}","Raw records before matching",AURORA["blue"]),
-        ("swap","Interchanges",f"{len(published('interchange_stations')):,}","Stations on two or more lines",AURORA["lavender"]),
-        ("shield","Validation",f"{val['PASS']} passed",f"{val['WARNING']} warnings · {val['FAIL']} blocking",AURORA["rose"]),
+        ("train","Station entities",f"{len(s):,}","Publication-eligible station records",TOKENS["rose"]),
+        ("lines","Eligible lines",f"{len(l):,}","Snapshot-evidenced lines",TOKENS["blue"]),
+        ("link","Station–line links",f"{len(b):,}",f"{linked:,} entities carry a line",TOKENS["mint"]),
+        ("bus","Mode categories",f"{s.transport_mode.nunique():,}","Bus · Metro · Monorail · Multimodal",TOKENS["butter"]),
+        ("check","Accepted matches",f"{quality['accepted']:,}",f"Cross-source pairs below {MATCH_DISTANCE:g} m",TOKENS["mint"]),
+        ("rows","Prepared source rows",f"{quality['source_records']:,}","Raw records before matching",TOKENS["blue"]),
+        ("swap","Interchanges",f"{len(published('interchange_stations')):,}","Stations on two or more lines",TOKENS["lavender"]),
+        ("shield","Validation",f"{val['PASS']} passed",f"{val['WARNING']} warnings · {val['FAIL']} blocking",TOKENS["rose"]),
     ])
     if val["FAIL"]:
         st.error(f"{val['FAIL']} blocking checks failed.")
+    gtfs_stops=published("bus_gtfs/gtfs_stops")
+    gtfs_routes=published("bus_gtfs/gtfs_routes")
+    gtfs_bridge=published("bus_gtfs/project_stop_routes")
+    section("TfC GTFS bus supplement")
+    kpi_cards([
+        ("bus","GTFS stops",f"{len(gtfs_stops):,}","Stops served by the selected bus routes",TOKENS["mint"]),
+        ("lines","Route variants",f"{len(gtfs_routes):,}","Original route IDs in the frozen feed",TOKENS["blue"]),
+        ("link","Stop–route links",f"{len(published('bus_gtfs/gtfs_stop_routes')):,}","Dated memberships with trip witnesses",TOKENS["lavender"]),
+        ("check","Bus entities linked",f"{gtfs_bridge.station_id.nunique():,}","Project Bus stations with GTFS evidence",TOKENS["butter"]),
+    ])
+    st.caption("The supplement is a fourth, dated source. It links to existing Bus entities and does not "
+               "change the three-source station and line tables.")
     c,d=st.columns([1.35,1])
     with c:
         section("Eligible lines")
@@ -209,7 +233,8 @@ def overview(s,l,b):
         merge=table(ROOT/PUB["handover_dir"]/"merge_counts.csv")
         pair=merge.loc[merge.left_source.eq("Wikipedia") & merge.right_source.eq("OSM")].iloc[0]
         bar(pd.DataFrame({"Population":["Both","Wikipedia only","OSM only"],"Entities":[pair.both,pair.left_only,pair.right_only]}),
-            "Population","Entities",key="overview-coverage")
+            "Population","Entities",by="Population",key="overview-coverage",
+            colors={"Both":TOKENS["mint"],"Wikipedia only":TOKENS["butter"],"OSM only":TOKENS["blue"]})
     st.info(f"Audit inventory: {quality['integrated_entities']:,} entities. The published subset contains {len(s):,}. "
             "Bus 990 has no evidenced station links and stays in the audit. Current operation is generally unknown.")
     timestamp=ROOT/Path(PUB["log_file"]).parent/"last_success_utc.json"
@@ -318,7 +343,7 @@ def cleaning():
     with c:
         section("Accepted distance")
         fig=px.histogram(a.loc[a.match_status.eq("accepted")],x="distance_m",nbins=28,labels={"distance_m":"Distance (m)"})
-        fig.add_vline(x=MATCH_DISTANCE,line_dash="dash",line_color="#FB7185",
+        fig.add_vline(x=MATCH_DISTANCE,line_dash="dash",line_color=TOKENS["failure"],
                       annotation_text=f"{MATCH_DISTANCE:g} m boundary")
         fig.update_xaxes(range=[0,MATCH_DISTANCE * 313 / 300])
         chart(fig,key="clean-distance")
@@ -340,7 +365,7 @@ def cleaning():
         long["label"]=long.pct.map(lambda v: f"{v:.1f}%")
         fig=px.bar(long,x="pct",y="field",color="Stage",barmode="group",orientation="h",text="label",
                    labels={"pct":"Missing source records (%)","field":"","Stage":"Stage"},
-                   color_discrete_map={"Before cleaning":"#C9BEDD","After cleaning":AURORA["mint"]})
+                   color_discrete_map={"Before cleaning":TOKENS["elevated"],"After cleaning":TOKENS["mint"]})
         fig.update_traces(textposition="outside",cliponaxis=False,textfont={"size":9})
         fig.update_xaxes(rangemode="tozero",range=[0,124])
         chart(fig,height=430,key="clean-missing")
@@ -415,12 +440,16 @@ def validation():
     v=report("validation_results")
     statuses=v.status.value_counts()
     kpi_cards([
-        ("rows","Checks",f"{len(v):,}","Blocking and warning checks",AURORA["lavender"]),
-        ("check","Passed",f"{statuses.get('PASS',0):,}","Conditions satisfied",AURORA["success"]),
-        ("warn","Failed",f"{statuses.get('FAIL',0):,}","Blocking failures",AURORA["failure"]),
-        ("warn","Warnings",f"{statuses.get('WARNING',0):,}","Documented source limitations",AURORA["warning"]),
+        ("rows","Checks",f"{len(v):,}","Blocking and warning checks",TOKENS["lavender"]),
+        ("check","Passed",f"{statuses.get('PASS',0):,}","Conditions satisfied",TOKENS["success"]),
+        ("warn","Failed",f"{statuses.get('FAIL',0):,}","Blocking failures",TOKENS["failure"]),
+        ("warn","Warnings",f"{statuses.get('WARNING',0):,}","Documented source limitations",TOKENS["warning"]),
     ])
     if statuses.get("FAIL",0): st.error("Blocking failures are present.")
+    flagged=v.loc[v.status.ne("PASS")]
+    if len(flagged):
+        section("Warnings and failures")
+        grid(flagged[["check","severity","status","failing_rows","explanation"]],"validation-flagged",190)
     test_path=REPORTS/"test_execution.json"
     if test_path.is_file():
         tests=json.loads(test_path.read_text(encoding="utf-8"))
@@ -434,6 +463,33 @@ def validation():
         grid(report("line_coverage_review"),"coverage-verification",240)
 
 
+def figures():
+    hero("EVIDENCE","Six figures","Every chart is generated by the pipeline from the published tables and the match review")
+    notes=(REPORTS/"visualization_notes.md").read_text(encoding="utf-8")
+    sections={}
+    for block in notes.split("\n## ")[1:]:
+        title,_,body=block.partition("\n")
+        sections[title.split(". ",1)[-1].strip()]=body.strip()
+    stems=[("01_stations_per_line","Stations per eligible line"),
+           ("02_geographic_scatter","Geographic distribution by line"),
+           ("03_match_distance","Distance between accepted name matches"),
+           ("04_missingness","Missing values before and after cleaning"),
+           ("05_numeric_distribution","OSM latitude before and after cleaning"),
+           ("06_merge_coverage","Wikipedia–OSM merge coverage")]
+    for stem,title in stems:
+        section(title)
+        left,right=st.columns([1.5,1])
+        png=REPORTS/"figures"/f"{stem}.png"
+        with left:
+            st.image(str(png),width="stretch")
+        with right:
+            body=sections.get(title,"")
+            lines=[line for line in body.splitlines() if line.strip() and not line.startswith("[")]
+            st.markdown("\n\n".join(lines) if lines else "See the visualization notes.")
+            st.download_button("Download this figure",png.read_bytes(),file_name=png.name,
+                               mime="image/png",key=f"dl-{stem}")
+
+
 def reset_explorer_filters():
     st.session_state.update({"explorer-query": "", "explorer-field": "Any", "explorer-values": []})
 
@@ -445,9 +501,9 @@ def explorer():
         "Station–line links":("final","station_lines"),"Interchanges":("final","interchange_stations"),
         "Source crosswalk":("final","station_source_crosswalk"),"Cleaning statistics":("reports","cleaning_statistics"),
         "Match review":("reports","station_match_review"),"Validation results":("reports","validation_results"),
-        "CTA routes (GTFS supplement)":("final","bus_gtfs/gtfs_routes"),
-        "CTA stop–route links (GTFS supplement)":("final","bus_gtfs/gtfs_stop_routes"),
-        "CTA links to project stops":("final","bus_gtfs/project_stop_routes"),
+        "TfC GTFS route variants":("final","bus_gtfs/gtfs_routes"),
+        "TfC GTFS stop–route links":("final","bus_gtfs/gtfs_stop_routes"),
+        "TfC GTFS links to project stops":("final","bus_gtfs/project_stop_routes"),
         "Data dictionary":("final","data_dictionary"),
     }
     selected=st.selectbox("Dataset",list(available),key="explorer-table")
@@ -466,21 +522,44 @@ def explorer():
 
 
 def main():
-    st.set_page_config(page_title="CAIRO TRANSIT · Mobility Intelligence Studio",page_icon="🚇",layout="wide")
-    st.html("<style>"+Path(__file__).with_name("styles.css").read_text(encoding="utf-8-sig")+"</style>")
+    st.set_page_config(page_title="CAIRO TRANSIT · Mobility Intelligence Studio",page_icon="🚇",
+                       layout="wide",initial_sidebar_state="expanded")
+    css = Path(__file__).with_name("styles.css").read_text(encoding="utf-8-sig")
+    tokens = "".join(f"--{key.replace('_','-')}: {value};" for key, value in TOKENS.items()
+                     if isinstance(value, str) and value.startswith("#"))
+    head = (f":root{{{tokens}color-scheme:{TOKENS['scheme']};}}"
+            + ("h1,h2,h3,.hero-brand,.transit-label{font-family:'DejaVu Serif',Georgia,serif;}"
+               ".hero-brand{letter-spacing:.01em;}"
+               if TOKENS["serif"] else "")
+            + ("[data-testid=\"stHeader\"]{background:var(--surface);}"
+               ".stApp{background:var(--bg);}"
+               ".hero-hero{background:linear-gradient(135deg,rgba(180,85,47,.06) 0%,rgba(47,108,158,.05) 50%,rgba(63,125,107,.05) 100%),var(--surface);"
+               "box-shadow:0 10px 26px rgba(42,33,24,.10);}"
+               ".hero-glow{opacity:.40;}"
+               ".hero-chip{background:var(--elevated);color:var(--text);border:1px solid var(--border);}"
+               ".kpi-card{box-shadow:0 6px 18px rgba(42,33,24,.10);}"
+               ".trace-flow div{box-shadow:0 4px 12px rgba(42,33,24,.07);}"
+               if TOKENS["scheme"]=="light" else "")
+            + "[data-testid=\"stSidebar\"] [role=\"radiogroup\"] label{white-space:nowrap;font-size:.86rem;}")
+    st.html("<style>"+css+"</style><style>"+head+"</style>")
     with st.sidebar:
         st.html('<div class="side-brand">CAIRO TRANSIT</div><div class="side-sub">Mobility Intelligence Studio</div>'
                 '<hr class="side-rule">')
-        page=st.radio("Section",PAGES,label_visibility="collapsed",key="navigation")
+        requested=st.query_params.get("page")
+        if requested in PAGES and st.session_state.get("navigation") in (None,""):
+            st.session_state["navigation"]=requested
+        page=st.radio("Section",PAGES,index=0,label_visibility="collapsed",key="navigation")
         st.divider()
         st.caption("Data Wrangling · Project 5")
         st.caption("GeoNames · OpenStreetMap · Wikipedia")
-        st.caption("Aurora Dream design system")
+        st.caption("TfC GTFS bus supplement")
+        st.caption(f"{TOKENS['label']} palette")
     try:
         s,l,b=(published(name) for name in ("stations","lines","station_lines"))
         pages={"Overview":lambda:overview(s,l,b),"Network map":lambda:network_map(s,l,b),
                "Network analytics":lambda:analytics(s,l,b),"Cleaning & matching":cleaning,
-               "Provenance":lambda:provenance(s,b),"Validation":validation,"Data explorer":explorer}
+               "Provenance":lambda:provenance(s,b),"Validation":validation,"Figures":figures,
+               "Data explorer":explorer}
         pages[page]()
     except FileNotFoundError as exc:
         st.error(f"Dataset missing: {Path(exc.filename or 'final output').name}. Run python -m src.pipeline from the project root.")

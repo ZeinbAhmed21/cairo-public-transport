@@ -113,7 +113,7 @@ def make_dictionary(tables):
                   else "Count or summarize at published table grain" if name.startswith(f"{SETTINGS['analytics_dir']}/") else
                   "Retain original observed value or derived key from verified coverage")
             if name.startswith("bus_gtfs/"):
-                origin = "Transport for Cairo CTA GTFS supplement and project Bus stations"
+                origin = "Transport for Cairo (TfC) GTFS supplement, agency CTA, and project Bus stations"
                 rule = "Preserve feed IDs and stop-time evidence or compare exact names and observed coordinates"
                 if column == "distance_m":
                     unit = "metres"

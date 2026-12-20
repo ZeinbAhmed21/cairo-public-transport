@@ -19,6 +19,13 @@ CSV_ENCODING = "utf-8-sig"
 SHARED_COORDINATE_TYPES = {"lat": "Float64", "lon": "Float64"}
 
 
+def reviewer_label():
+    """The single name that signs every matching decision, or a pending label."""
+    review = CONFIG.get("review") or {}
+    name = str(review.get("reviewer_name") or "").strip()
+    return name or str(review.get("pending_label") or "PENDING - reviewer not assigned")
+
+
 def has_arabic_letter(value):
     return any(unicodedata.name(char, "").startswith("ARABIC LETTER") for char in value)
 

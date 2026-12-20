@@ -15,7 +15,7 @@ from itertools import combinations
 import pandas as pd
 from rapidfuzz import fuzz
 
-from .cairo_conventions import CONFIG
+from .cairo_conventions import CONFIG, reviewer_label
 from .cleaning import CLEANING, MATCHING, SOURCES, UNKNOWN_MODES
 
 EARTH_RADIUS_M = 6_371_000.0
@@ -270,8 +270,8 @@ def candidate_rows(entities):
                     "normalized_name_a": name_a,
                     "normalized_name_b": name_b,
                     "name_language": language,
-                    "name_similarity_score": score,
-                    "distance_m": "" if distance is None else distance,
+                    "name_similarity_score": round(score, 6),
+                    "distance_m": "" if distance is None else round(distance, 6),
                     "coordinate_method_a": a.coordinate_method,
                     "coordinate_method_b": b.coordinate_method,
                     "lifecycle_a": a.lifecycle,
@@ -313,6 +313,8 @@ def apply_review_decisions(candidates, review_path=None):
 
     path = review_path or PROJECT_ROOT / MATCHING["review_decisions_file"]
     decisions = read_csv(path)
+    # One setting signs every decision; the file itself carries no author.
+    decisions["reviewed_by"] = reviewer_label()
     if list(decisions.columns) != REVIEW_INPUT_COLUMNS or decisions.duplicated(REVIEW_KEYS).any():
         raise ValueError("Invalid matching review decision schema or duplicated pair.")
     result = candidates.copy()

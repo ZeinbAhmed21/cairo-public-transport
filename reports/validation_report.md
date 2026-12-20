@@ -44,9 +44,9 @@
 | Six required figures | blocking | PASS | 0 |
 | Figure findings linked | blocking | PASS | 0 |
 | Dashboard data contract | blocking | PASS | 0 |
-| CTA GTFS membership | blocking | PASS | 0 |
-| CTA project stop crosswalk | blocking | PASS | 0 |
-| CTA project route links | blocking | PASS | 0 |
+| TfC GTFS membership | blocking | PASS | 0 |
+| TfC project stop crosswalk | blocking | PASS | 0 |
+| TfC project route links | blocking | PASS | 0 |
 | OSM Bus 990 coverage | warning | WARNING | 1 |
 | Pending matching evidence | warning | WARNING | 143 |
 | Operating status coverage | warning | WARNING | 498 |

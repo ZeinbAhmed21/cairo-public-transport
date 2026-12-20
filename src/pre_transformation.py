@@ -4,7 +4,7 @@ import json
 import pandas as pd
 
 from .cleaning import SOURCES
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, reviewer_label
 from .integration import OUTPUT, REPORTS, read_csv, markdown
 
 DEST = PROJECT_ROOT / "data/interim/transformation_input"
@@ -118,7 +118,7 @@ def pending_review(review):
         "missing_coordinates_distance_not_assumed": "A verified observed point is required for the distance rule.",
     }
     pending["audit_resolution"] = pending.decision_reason.map(methods).fillna("Evidence is insufficient for an approved match.")
-    pending["reviewed_by"] = "Codex snapshot audit, rule-based evidence triage"
+    pending["reviewed_by"] = reviewer_label()
     pending["review_method"] = "offline_field_and_decision_audit"
     pending["human_confirmation"] = "pending"
     return pending
