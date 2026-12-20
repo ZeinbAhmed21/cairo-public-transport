@@ -14,7 +14,7 @@ Three items come from the course side, not from the data. They are left empty on
 | --- | --- | --- |
 | Team number | `config.yaml` → `submission.team_number` | Pending. The archive and the report refer to the project by name until the number is supplied. |
 | Instructor-specific parameter | `config.yaml` → `submission.instructor_parameter` | Pending. No grading weight, page limit or parameter value has been assumed. |
-| The member who signs the matching review | `config.yaml` → `review.reviewer_name` | Pending. One setting fills the reviewer on all 58 recorded decisions; until a member confirms them the pipeline writes `PENDING - reviewer not assigned`. |
+| The member who signs the matching review | `config.yaml` → `review.reviewer_name` | Pending. One setting fills the reviewer on all 58 recorded decisions; until a member confirms them the pipeline writes `PENDING - reviewer not assigned`. The independent read of those 58 is [the sign-off sheet](reports/MATCHING_REVIEW_SIGNOFF.md). |
 
 Nothing in the pipeline depends on the first two values, so the release runs and reproduces exactly as delivered.
 
@@ -143,6 +143,8 @@ The outcome of one run over 934 candidate pairs:
 **The 199-pair reassessment.** The 199 candidates left pending by the previous release were each given an explicit disposition: 1 approved, 55 rejected, 143 deferred, with the evidence for each in `reports/pending_199_reassessment.csv` and the narrative in `reports/BUS_GTFS_AND_MATCH_REVIEW.md`. That is where the accepted count moves from 137 to 138 and the rejected count from 598 to 653.
 
 **Who signs the review.** The decisions are inputs, not outputs: `reports/matching_review_decisions.csv` holds 58 rows (55 reject, 3 approve) with the decision reason, the evidence and the review method. The author is a single setting — `config.yaml` → `review.reviewer_name`. While it is empty, every decision and every pending audit row carries `PENDING - reviewer not assigned`, and the report says so. When a member confirms the decisions, one line in `config.yaml` signs all of them and the pipeline reproduces the same tables with that name attached. No individual decision carries its own author, and no member's name has been attached to work they have not confirmed.
+
+**What the signer is signing.** `reports/MATCHING_REVIEW_SIGNOFF.md` is an independent read of all 58 decisions, so nobody signs blind: 43 rest on evidence that holds up, 11 turn on whether a record labelled `train` sitting on a metro station counts as evidence for it, and 4 turn on whether an OSM construction record is the station itself. The doubtful ones are listed with their distances and with what would settle each, and nothing in the published counts changes whichever way they are ruled.
 
 ---
 

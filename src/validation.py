@@ -3,7 +3,7 @@ import json
 
 import pandas as pd
 
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox, match_distance_limit
 from .bus_gtfs import MAX_DISTANCE_M
 from .dates import PAIR, parse_opening_date
 from .raw_integrity import read_manifest, verify_raw_file
@@ -92,7 +92,7 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
     score=pd.to_numeric(accepted.name_similarity_score,errors="coerce")
     match=CONFIG["matching"]
     violations("Accepted distance bound","Every accepted pair is strictly under 300 m.",
-               ~dist.between(0,min(300,match["max_distance_m"]),inclusive="left"),accepted.match_id)
+               ~dist.between(0,match_distance_limit(match["max_distance_m"]),inclusive="left"),accepted.match_id)
     violations("Name threshold","Accepted pairs meet the configured name score floor.",
                ~score.between(match["name_similarity_min"],1),accepted.match_id)
     violations("Mode and lifecycle conflicts blocked","Accepted pairs have no hard conflict.",

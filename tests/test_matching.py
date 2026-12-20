@@ -228,3 +228,14 @@ def test_review_decisions_are_reproducible_and_cannot_override_hard_limits(tmp_p
     twice = matching.apply_review_decisions(rows,path)
     pd.testing.assert_frame_equal(once,twice)
     assert once.iloc[0].decision_origin == "snapshot_evidence"
+
+
+def test_the_configured_limit_can_tighten_but_never_relax_the_brief():
+    """The brief's 300 m is a ceiling: config may be stricter, never looser."""
+    from src.cairo_conventions import BRIEF_MATCH_LIMIT_M, match_distance_limit
+
+    assert BRIEF_MATCH_LIMIT_M == 300
+    assert match_distance_limit(300) == 300
+    assert match_distance_limit(500) == 300
+    assert match_distance_limit(120) == 120
+    assert match_distance_limit("") == 300

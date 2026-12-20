@@ -17,7 +17,7 @@ PASS indicates a checked deliverable. PARTIAL indicates a known scope or evidenc
 | Status | Requirement and evidence |
 | --- | --- |
 | PASS | Source profiling, statistics, missing-value policy and run-level changelog. [Quality](reports/data_quality_report.md) · [Policy](reports/missing_value_policy.md) · [Changelog](reports/cleaning_changelog.csv) |
-| PASS | Duplicate review, candidate decisions, pending review and rejected-row capture. [Match review](reports/station_match_review.csv) · [Pending](reports/pending_match_audit.csv) · [Rejected](data/rejected) |
+| PASS | Duplicate review, candidate decisions, pending review and rejected-row capture. [Match review](reports/station_match_review.csv) · [Pending](reports/pending_match_audit.csv) · [Rejected](data/rejected) · [Sign-off sheet](reports/MATCHING_REVIEW_SIGNOFF.md) |
 | PASS | Source records reconcile through cleaning, integration and scope filtering. [Accounting](reports/record_accounting.csv) · [Scope](reports/scope_exclusion_crosswalk.csv) |
 
 ## C. Dates, Transformation and Text

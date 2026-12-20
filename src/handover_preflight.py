@@ -4,7 +4,7 @@ from datetime import date
 
 import pandas as pd
 
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox, match_distance_limit
 
 ROOT = PROJECT_ROOT / "data/interim/transformation_input"
 REPORTS = PROJECT_ROOT / "reports"
@@ -118,7 +118,7 @@ def verify_folder(folder=ROOT, reports=REPORTS):
         ("Accepted matches have current scope and identity and stay under the distance limit",
          len(accepted_ids ^ set(matches.match_id)) + int((match_scope._merge.ne("both") |
            match_scope.transformation_eligible.ne(match_scope.transformation_eligible_scope)).sum()) +
-         int((~distances.between(0, min(300, match_config["max_distance_m"]), inclusive="left") |
+         int((~distances.between(0, match_distance_limit(match_config["max_distance_m"]), inclusive="left") |
               ~scores.between(match_config["name_similarity_min"], 1)).sum())),
     ]
     checks = pd.DataFrame(rows, columns=["check", "failing_rows"])

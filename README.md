@@ -53,6 +53,8 @@ The publication has **498 station entities, 5 lines, 111 relationships and 5 int
 
 | Figure | Finding |
 | --- | --- |
+[Matching sign-off sheet](reports/MATCHING_REVIEW_SIGNOFF.md) - an independent read of the 58 recorded matching decisions, doubtful ones called out.
+
 | [1 · Stations per line](reports/figures/01_stations_per_line.png) | Metro Lines 1 and 3 tie at 36 evidenced stations each. |
 | [2 · Geographic distribution](reports/figures/02_geographic_scatter.png) | Five interchange locations appear among eligible line-linked points. |
 | [3 · Accepted match distances](reports/figures/03_match_distance.png) | Median 15.8 m and observed maximum 212.9 m. |

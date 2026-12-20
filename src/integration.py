@@ -8,7 +8,7 @@ import re
 
 import pandas as pd
 
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox, shared_line_from_osm
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox, match_distance_limit, shared_line_from_osm
 from .phase1 import verify
 from .cleaning import osm_feature, osm_lifecycle
 
@@ -139,7 +139,7 @@ def load_match_review(components, group_ids):
     if not compared["_merge"].eq("both").all():
         raise ValueError("Cleaning review and accepted pair file disagree.")
     # Independently serialized CSV values can differ in their last decimal digits.
-    max_distance = min(300, CONFIG["matching"]["max_distance_m"])
+    max_distance = match_distance_limit(CONFIG["matching"]["max_distance_m"])
     min_score = CONFIG["matching"]["name_similarity_min"]
     for row in compared.itertuples(index=False):
         accepted_score, accepted_distance = float(row.name_score_accepted), float(row.distance_m_accepted)

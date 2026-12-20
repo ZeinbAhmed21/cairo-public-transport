@@ -13,7 +13,7 @@ import pandas as pd
 
 from . import cleaning_reports as reports
 from . import matching
-from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT
+from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, match_distance_limit
 from .cleaning import (
     CLEAN_DIR,
     CLEANING,
@@ -187,7 +187,7 @@ def validate(cleaned, entities, candidates, mapping, matches, statistics):
         "No record is dropped between input and mapping": sum(source_rows.values()) == len(mapping),
         "Every accepted pair is closer than the 300 m limit": (
             pd.to_numeric(accepted["distance_m"], errors="coerce")
-            < min(300, MATCHING["max_distance_m"])
+            < match_distance_limit(MATCHING["max_distance_m"])
         ).all(),
         "Every accepted pair meets the name similarity threshold": (
             accepted["name_similarity_score"] >= MATCHING["name_similarity_min"]
