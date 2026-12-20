@@ -1,0 +1,6 @@
+﻿line_id,station_count,sources,line_name,transport_mode,coverage_status,source_count
+Line 1,36,OSM|Wikipedia,Metro Line 1,Metro,eligible_snapshot_membership,2
+Line 3,36,OSM|Wikipedia,Metro Line 3,Metro,eligible_snapshot_membership,2
+Line 2,20,OSM|Wikipedia,Metro Line 2,Metro,eligible_snapshot_membership,2
+monorail:name:خط مونوريل شرق النيل,15,OSM,East Nile Monorail,Monorail,eligible_snapshot_membership,1
+monorail:name:minimetro,4,OSM,MiniMetro,Monorail,eligible_snapshot_membership,1

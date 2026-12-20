@@ -1,0 +1,7 @@
+{
+  "passed": 130,
+  "failed": 0,
+  "skipped": 0,
+  "run": "Fresh archive test suite and independent offline pipeline replay after workspace consolidation",
+  "pipeline_completed_at_utc": "2026-12-20T00:15:11.170580+00:00"
+}

@@ -1,0 +1,30 @@
+﻿metric,baseline,corrected
+prepared_records,4233,4233.0
+geonames_records,69,69.0
+osm_records,4075,4075.0
+wikipedia_records,89,89.0
+source_entities,2580,4122.0
+integrated_entities,2465,4011.0
+candidate_pairs,573,934.0
+accepted_pairs,144,138.0
+review_pairs,41,143.0
+rejected_pairs,388,653.0
+duplicate_representations,1648,106.0
+invalid_source_records,0,0.0
+station_line_links,125,243.0
+line_evidence_rows,322,322.0
+all_lines,6,6.0
+missing_arabic,2046,3438.0
+missing_latin,255,421.0
+missing_both,159,319.0
+missing_coordinates,0,0.0
+out_of_scope,163,258.0
+scope_review,39,44.0
+construction_evidence,16,17.0
+accepted_distance_max_m,186.716,212.924
+accepted_distance_mean_m,34.122,35.54
+accepted_distance_median_m,not produced,15.784
+eligible_entities,not produced,498.0
+eligible_lines,not produced,5.0
+eligible_links,not produced,111.0
+excluded_entities,not produced,3513.0

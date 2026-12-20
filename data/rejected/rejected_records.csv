@@ -1,0 +1,107 @@
+﻿source,original_record_id,record_category,reject_reason,canonical_record_id,source_line,station_name,latitude,longitude
+OSM,node_316388031,duplicate_record,another_representation_of_the_same_station,node_5218109287,Line 1,مار جرجس,30.0058512,31.2294978
+OSM,node_316388053,duplicate_record,another_representation_of_the_same_station,node_5194246947,Line 1,دار السلام,29.9819862,31.2421744
+OSM,node_316631596,duplicate_record,another_representation_of_the_same_station,node_9162042096,Line 2,فيصل,30.0172901,31.2040068
+OSM,node_316631600,duplicate_record,another_representation_of_the_same_station,node_9162042097,Line 2,جيزة,30.0105673,31.2071014
+OSM,node_316632489,duplicate_record,another_representation_of_the_same_station,node_9162042095,Line 2,جامعة القاهرة,30.0259912,31.2011889
+OSM,node_316634827,duplicate_record,another_representation_of_the_same_station,node_2181318225,Line 2,الخلفاوي,30.0977857,31.2454766
+OSM,node_316637584,duplicate_record,another_representation_of_the_same_station,node_5344953911,Line 1,عين حلوان,29.8626458,31.3249899
+OSM,node_316637586,duplicate_record,another_representation_of_the_same_station,node_14107180933,Line 1,جامعة حلوان,29.8690253,31.320377
+OSM,node_316637588,duplicate_record,another_representation_of_the_same_station,node_5344953909,Line 1,وادي حوف,29.8794305,31.3133885
+OSM,node_316638393,duplicate_record,another_representation_of_the_same_station,node_5344953908,Line 1,حدائق حلوان,29.8971768,31.3040386
+OSM,node_316638531,duplicate_record,another_representation_of_the_same_station,node_5348846068,Line 1,المعصرة,29.9060831,31.2996691
+OSM,node_316638638,duplicate_record,another_representation_of_the_same_station,node_5349031096,Line 1,طرة البلد,29.9462853,31.2735537
+OSM,node_316639686,duplicate_record,another_representation_of_the_same_station,node_5349031090,Line 1,السيدة زينب,30.0292919,31.2353264
+OSM,node_316642043,duplicate_record,another_representation_of_the_same_station,node_5349031080,Line 1,الغمرة,30.0689464,31.264684
+OSM,node_316642888,duplicate_record,another_representation_of_the_same_station,node_5349031077,Line 1,منشية الصدر,30.0821976,31.287851
+OSM,node_316643067,duplicate_record,another_representation_of_the_same_station,node_5349031076,Line 1,كوبري القبة,30.0869499,31.2938354
+OSM,node_316643069,duplicate_record,another_representation_of_the_same_station,node_5349031075,Line 1,حمامات القبة,30.0903238,31.2981183
+OSM,node_316643073,duplicate_record,another_representation_of_the_same_station,node_5349031074,Line 1,سراي القبة,30.0980536,31.3047806
+OSM,node_316643077,duplicate_record,another_representation_of_the_same_station,node_5349031073,Line 1,حدائق الزيتون,30.1051939,31.309954
+OSM,node_316643099,duplicate_record,another_representation_of_the_same_station,node_5349031070,Line 1,المطرية,30.1213759,31.3139785
+OSM,node_316643111,duplicate_record,another_representation_of_the_same_station,node_5349031067,Line 1,محطة عزبة النخل,30.1392468,31.3245258
+OSM,node_316643120,duplicate_record,another_representation_of_the_same_station,node_5349031066,Line 1,المرج,30.1520732,31.3357913
+OSM,node_316643127,duplicate_record,another_representation_of_the_same_station,node_5353444300,Line 1,المرج الجديدة,30.1635067,31.3383759
+OSM,node_317755256,duplicate_record,another_representation_of_the_same_station,node_5194348149,Line 2,العتبة,30.0524072,31.246878
+OSM,node_493207780,duplicate_record,another_representation_of_the_same_station,node_5194246950,Line 1,الزهراء,29.9954263,31.2313392
+OSM,node_1097799466,duplicate_record,another_representation_of_the_same_station,node_7984340768,monorail:name:minimetro,Car Park,30.1164212,31.4014035
+OSM,node_1131555201,duplicate_record,another_representation_of_the_same_station,node_9160333614,Line 2,المنيب,29.9811114,31.2119042
+OSM,node_1235803722,duplicate_record,another_representation_of_the_same_station,node_5194348146,Line 3,باب الشعرية,30.0537014,31.2558868
+OSM,node_1235803723,duplicate_record,another_representation_of_the_same_station,node_9710900077,Line 3,الجيش,30.0622519,31.2679812
+OSM,node_1235803732,duplicate_record,another_representation_of_the_same_station,node_5194348143,Line 3,عبده باشا,30.0653563,31.2765054
+OSM,node_1235803733,duplicate_record,another_representation_of_the_same_station,node_5194348142,Line 3,العباسية,30.0727635,31.284107
+OSM,node_1640389016,duplicate_record,another_representation_of_the_same_station,node_7984340772,monorail:name:minimetro,TB1,30.1272557,31.4032468
+OSM,node_1641694429,duplicate_record,another_representation_of_the_same_station,node_9164359294,Line 2,كلية الزراعة,30.1137699,31.2487214
+OSM,node_1641694433,duplicate_record,another_representation_of_the_same_station,node_9164359293,Line 2,شبرا الخيمة,30.1241026,31.2435209
+OSM,node_1642286403,duplicate_record,another_representation_of_the_same_station,node_5349031069,Line 1,عين شمس,30.1310105,31.319109
+OSM,node_1654760266,duplicate_record,another_representation_of_the_same_station,node_5194348153,Line 3,الإستاد,30.0729378,31.3174037
+OSM,node_1654760303,duplicate_record,another_representation_of_the_same_station,node_5194348141,Line 3,أرض المعارض,30.0733161,31.3011546
+OSM,node_1654764997,duplicate_record,another_representation_of_the_same_station,node_5007646022,Line 3,كلية البنات,30.0836641,31.3288288
+OSM,node_2208367177,duplicate_record,another_representation_of_the_same_station,node_316638736,Line 1,ثكنات المعادي,29.9528287,31.2634489
+OSM,node_2208367184,duplicate_record,another_representation_of_the_same_station,node_312555676,Line 1,المعادى,29.959836,31.2580577
+OSM,node_2400937187,duplicate_record,another_representation_of_the_same_station,node_5194348148,Line 3,الاهرام,30.0913265,31.3265175
+OSM,node_3755981998,duplicate_record,another_representation_of_the_same_station,node_316636980,Line 1,حلوان,29.8498844,31.3340772
+OSM,node_4978060976,duplicate_record,another_representation_of_the_same_station,node_316634831,Line 2,سانت تيريزا,30.0883471,31.2453432
+OSM,node_4978060979,duplicate_record,another_representation_of_the_same_station,node_316634715,Line 2,روض الفرج,30.0805735,31.2452966
+OSM,node_4978060988,duplicate_record,another_representation_of_the_same_station,node_316634158,Line 2,مسره,30.0710389,31.2449826
+OSM,node_4979414360,duplicate_record,another_representation_of_the_same_station,node_316632961,Line 2,الأوبرا,30.0419889,31.2251976
+OSM,node_4979416433,duplicate_record,another_representation_of_the_same_station,node_316631605,Line 2,أم المصريين,30.0051374,31.2079888
+OSM,node_5194246943,duplicate_record,another_representation_of_the_same_station,node_316638613,Line 1,كوتسكا,29.9361426,31.2816895
+OSM,node_5194295698,duplicate_record,another_representation_of_the_same_station,node_5194295702,Line 1,الشهداء,30.0617735,31.2465521
+OSM,node_5194295704,duplicate_record,another_representation_of_the_same_station,node_316633428,Line 1,السادات,30.0443604,31.235563
+OSM,node_5287067161,duplicate_record,another_representation_of_the_same_station,node_7984340761,monorail:name:minimetro,TB2 & TB3,30.1122355,31.3984052
+OSM,node_5344953917,duplicate_record,another_representation_of_the_same_station,node_316638605,Line 1,طرا الأسمنت,29.9258553,31.2877081
+OSM,node_5348846066,duplicate_record,another_representation_of_the_same_station,node_2110350259,Line 1,مترو حدائق المعادى,29.9700863,31.2506475
+OSM,node_5349031071,duplicate_record,another_representation_of_the_same_station,node_316643091,Line 1,حلمية الزيتون,30.1143443,31.3138798
+OSM,node_5349031084,duplicate_record,another_representation_of_the_same_station,node_5349031086,Line 1,سعد زغلول,30.0365602,31.2381056
+OSM,node_5353485468,duplicate_record,another_representation_of_the_same_station,node_5353485467,Line 1,عرابي,30.0573777,31.242693
+OSM,node_5355866946,duplicate_record,another_representation_of_the_same_station,node_316632871,Line 2,البحوث,30.0357856,31.200307
+OSM,node_6288254841,duplicate_record,another_representation_of_the_same_station,node_316635179,Line 2,المظلات,30.1040835,31.2461636
+OSM,node_7153641095,duplicate_record,another_representation_of_the_same_station,node_7153613350,Line 3,محطة مترو ألف مسكن,30.1180545,31.3398748
+OSM,node_7302135245,duplicate_record,another_representation_of_the_same_station,node_7153613351,Line 3,نادي الشمس‎,30.1223389,31.3439452
+OSM,node_7302135248,duplicate_record,another_representation_of_the_same_station,node_7153613353,Line 3,محطة مترو هليوبوليس,30.107963,31.3381049
+OSM,node_7308408910,duplicate_record,another_representation_of_the_same_station,node_7153613352,Line 3,هارون,30.1011332,31.3327178
+OSM,node_7559190648,duplicate_record,another_representation_of_the_same_station,node_9159388948,Line 3,عدلى منصور,30.1469763,31.4215953
+OSM,node_7559190660,duplicate_record,another_representation_of_the_same_station,node_9159388949,Line 3,محطة مترو الهايكستب ‎,30.1439091,31.4048415
+OSM,node_7559190666,duplicate_record,another_representation_of_the_same_station,node_9159388950,Line 3,عمر بن الخطاب‎,30.1404326,31.3944754
+OSM,node_7559190674,duplicate_record,another_representation_of_the_same_station,node_9159388951,Line 3,مترو قباء‎,30.1347813,31.3840519
+OSM,node_7559190677,duplicate_record,another_representation_of_the_same_station,node_9159388952,Line 3,هشام بركات‎,30.1309896,31.373079
+OSM,node_7559205785,duplicate_record,another_representation_of_the_same_station,node_9159388953,Line 3,مترو النزهة,30.1281362,31.3605164
+OSM,node_7984340766,duplicate_record,another_representation_of_the_same_station,node_7984340765,monorail:name:minimetro,Air Mall,30.1248714,31.4029523
+OSM,node_9076904698,duplicate_record,another_representation_of_the_same_station,node_9160395525,Line 2,ساقية مكي,29.9954876,31.2086404
+OSM,node_9076904709,duplicate_record,another_representation_of_the_same_station,node_316632940,Line 2,الدقى,30.0381895,31.2120231
+OSM,node_9076939018,duplicate_record,another_representation_of_the_same_station,node_329978615,Line 2,محمد نجيب,30.0454058,31.2443542
+OSM,node_10099279467,duplicate_record,another_representation_of_the_same_station,node_5349031081,Line 3,ناصر,30.0534366,31.2387797
+OSM,node_10099279471,duplicate_record,another_representation_of_the_same_station,node_10099279472,Line 3,ماسبيرو,30.0554716,31.2322064
+OSM,node_10099279483,duplicate_record,another_representation_of_the_same_station,node_10099279485,Line 3,صفاء حجازي,30.0623729,31.2225
+OSM,node_10099279486,duplicate_record,another_representation_of_the_same_station,node_10099279487,Line 3,الکيت کات,30.0667647,31.2129696
+OSM,node_10159227986,duplicate_record,another_representation_of_the_same_station,node_9885252617,,المنطقة الصناعية,30.2038862,31.7155422
+OSM,node_10159228015,duplicate_record,another_representation_of_the_same_station,node_9885252618,,مدينة المعارف,30.2306481,31.6914736
+OSM,node_11495591821,duplicate_record,another_representation_of_the_same_station,node_11495591819,Line 3,Ring Road,30.0963844,31.1995707
+OSM,node_11495591840,duplicate_record,another_representation_of_the_same_station,node_11495591841,Line 3,Al-Kawmeiah,30.0931687,31.20887
+OSM,node_11495591843,duplicate_record,another_representation_of_the_same_station,node_11495591842,Line 3,Al-Bohy,30.0821212,31.2104581
+OSM,node_11495591856,duplicate_record,another_representation_of_the_same_station,node_11495591853,Line 3,Imbaba,30.0759629,31.2075541
+OSM,node_11495611080,duplicate_record,another_representation_of_the_same_station,node_11495611079,Line 3,Sudan,30.069761,31.2053286
+OSM,node_11807617874,duplicate_record,another_representation_of_the_same_station,way_1319200091,,محطة مونوريل وادي النيل,30.0604413,31.1996752
+OSM,node_11923457958,duplicate_record,another_representation_of_the_same_station,node_11923457960,Line 3,وادي النيل,30.0584594,31.2009903
+OSM,node_11923472281,duplicate_record,another_representation_of_the_same_station,node_11923472283,Line 3,جامعة الدول,30.0509454,31.199704
+OSM,node_11923472302,duplicate_record,another_representation_of_the_same_station,node_11923472313,Line 3,محطة مترو بولاق الدكرور,30.0375352,31.1954864
+OSM,node_11925983911,duplicate_record,another_representation_of_the_same_station,node_9885252635,,عدلى منصور,30.1464203,31.4212458
+OSM,node_11925983927,duplicate_record,another_representation_of_the_same_station,node_9885252630,,العبور,30.1629356,31.4815164
+OSM,node_11926706152,duplicate_record,another_representation_of_the_same_station,node_11926706145,Line 3,جامعة القاهرة,30.0249062,31.2013811
+OSM,node_11926766472,duplicate_record,another_representation_of_the_same_station,node_11926766474,Line 3,التوفيقية,30.0650897,31.2021241
+OSM,node_12204326294,duplicate_record,another_representation_of_the_same_station,node_12250242530,monorail:name:خط مونوريل شرق النيل,مسجد مصر,29.9952755,31.7500573
+OSM,node_12204487645,duplicate_record,another_representation_of_the_same_station,way_1232414057,monorail:name:خط مونوريل شرق النيل,مدينة العدالة,30.006006,31.7700468
+OSM,node_12204679331,duplicate_record,another_representation_of_the_same_station,node_12250242532,monorail:name:خط مونوريل شرق النيل,مدينة الفنون والثقافة,30.0081125,31.7255822
+OSM,node_12204679423,duplicate_record,another_representation_of_the_same_station,node_12250242531,monorail:name:خط مونوريل شرق النيل,الحي الحكومي,30.0080177,31.7448163
+OSM,node_12204707225,duplicate_record,another_representation_of_the_same_station,way_1232415404,monorail:name:خط مونوريل شرق النيل,الحي R2,30.0183234,31.6633573
+OSM,node_12204707792,duplicate_record,another_representation_of_the_same_station,way_1232415405,monorail:name:خط مونوريل شرق النيل,الحي R1,30.0169889,31.631012
+OSM,node_12204710521,duplicate_record,another_representation_of_the_same_station,node_12250242514,monorail:name:خط مونوريل شرق النيل,حي المال والاعمال,30.0172514,31.6891476
+OSM,node_12206666397,duplicate_record,another_representation_of_the_same_station,way_1232415411,monorail:name:خط مونوريل شرق النيل,النرجس,30.0255253,31.459916
+OSM,node_12206697336,duplicate_record,another_representation_of_the_same_station,way_1232415412,monorail:name:خط مونوريل شرق النيل,المستشفى الجوي,30.0163218,31.4338853
+OSM,node_12206732996,duplicate_record,another_representation_of_the_same_station,way_1232415415,monorail:name:خط مونوريل شرق النيل,جيهان السادات,30.0392354,31.355478
+OSM,node_12206733004,duplicate_record,another_representation_of_the_same_station,way_1232415413,monorail:name:خط مونوريل شرق النيل,وان ناينتي (1 - 90),30.0162766,31.4089713
+OSM,node_12206762833,duplicate_record,another_representation_of_the_same_station,node_12250337774,monorail:name:خط مونوريل شرق النيل,المشير طنطاوي,30.0191612,31.3833071
+OSM,node_12206826987,duplicate_record,another_representation_of_the_same_station,way_1318988507,monorail:name:خط مونوريل شرق النيل,الحي السابع,30.0437679,31.3309116
+OSM,node_12206833925,duplicate_record,another_representation_of_the_same_station,way_1318986789,monorail:name:خط مونوريل شرق النيل,المشير احمد اسماعيل,30.045452,31.3463929
+OSM,node_12206848818,duplicate_record,another_representation_of_the_same_station,way_1318989136,monorail:name:خط مونوريل شرق النيل,جامعة الازهر,30.0537765,31.3247217

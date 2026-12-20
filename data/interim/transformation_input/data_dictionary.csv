@@ -1,0 +1,134 @@
+﻿file,field,data_type,units,nullable,observed_missing_count,key_component,provenance,description
+stations.csv,station_id,string,,False,0,True,integration station records plus scope policy,Stable integrated identifier for the current identity resolution
+stations.csv,cleaning_group_id,string,,False,0,False,integration station records plus scope policy,Identifier from cleaning group membership
+stations.csv,name_ar,string,,True,181,False,integration station records plus scope policy,Name ar
+stations.csv,name_ar_source,string,,True,181,False,integration station records plus scope policy,Name ar source
+stations.csv,name_ar_record_id,string,,True,181,False,integration station records plus scope policy,Name ar record id
+stations.csv,name_en,string,,True,173,False,integration station records plus scope policy,"Observed Latin-script label, language may be unverified"
+stations.csv,name_en_source,string,,True,173,False,integration station records plus scope policy,Name en source
+stations.csv,name_en_record_id,string,,True,173,False,integration station records plus scope policy,Name en record id
+stations.csv,lat,number,degrees WGS84,False,0,False,integration station records plus scope policy,Lat
+stations.csv,lon,number,degrees WGS84,False,0,False,integration station records plus scope policy,Lon
+stations.csv,coordinate_source,string,,False,0,False,integration station records plus scope policy,Coordinate source
+stations.csv,coordinate_record_id,string,,False,0,False,integration station records plus scope policy,Coordinate record id
+stations.csv,mode_evidence,string,,False,0,False,integration station records plus scope policy,Mode evidence
+stations.csv,scope_status,string,,False,0,False,integration station records plus scope policy,"Target, outside-target or unknown mode class"
+stations.csv,feature_roles,string,,False,0,False,integration station records plus scope policy,Feature roles
+stations.csv,lifecycle_status,string,,False,0,False,integration station records plus scope policy,Explicit snapshot evidence or unknown
+stations.csv,lifecycle_source_records,string,,True,498,False,integration station records plus scope policy,Lifecycle source records
+stations.csv,name_en_evidence,string,,True,173,False,integration station records plus scope policy,Name en evidence
+stations.csv,anchor_name_ar_present,boolean,,False,0,False,integration station records plus scope policy,Anchor name ar present
+stations.csv,anchor_name_en_present,boolean,,False,0,False,integration station records plus scope policy,Anchor name en present
+stations.csv,sources,string,,False,0,False,integration station records plus scope policy,Sources
+stations.csv,source_count,number,,False,0,False,integration station records plus scope policy,Source count
+stations.csv,construction_evidence,boolean,,False,0,False,integration station records plus scope policy,Construction evidence
+stations.csv,match_status,string,,False,0,False,integration station records plus scope policy,Match status
+stations.csv,has_pending_review,boolean,,False,0,False,integration station records plus scope policy,Has pending review
+stations.csv,eligibility_reason,string,,True,498,False,integration station records plus scope policy,Eligibility reason
+stations.csv,transformation_eligible,boolean,,False,0,False,integration station records plus scope policy,Eligibility of the integrated station or line under the documented scope
+stations.csv,operational_confirmed,boolean,,False,0,False,integration station records plus scope policy,True only when explicit operational tags support the station status
+stations.csv,has_eligible_line,boolean,,False,0,False,integration station records plus scope policy,True when this station has at least one eligible station-line relationship
+lines.csv,line_id,string,,False,0,True,source relation and eligible station-line evidence,Source-backed normalized line identifier
+lines.csv,mode,string,,False,0,False,source relation and eligible station-line evidence,Mode
+lines.csv,osm_relations,number,,False,0,False,source relation and eligible station-line evidence,Osm relations
+lines.csv,wikipedia_evidence_rows,number,,False,0,False,source relation and eligible station-line evidence,Wikipedia evidence rows
+lines.csv,osm_evidence_rows,number,,False,0,False,source relation and eligible station-line evidence,Osm evidence rows
+lines.csv,wikipedia_unique_entities,number,,False,0,False,source relation and eligible station-line evidence,Wikipedia unique entities
+lines.csv,osm_unique_entities,number,,False,0,False,source relation and eligible station-line evidence,Osm unique entities
+lines.csv,both,number,,False,0,False,source relation and eligible station-line evidence,Entities evidenced by both sources in the pair
+lines.csv,wikipedia_only,number,,False,0,False,source relation and eligible station-line evidence,Wikipedia only
+lines.csv,osm_only,number,,False,0,False,source relation and eligible station-line evidence,Osm only
+lines.csv,integrated_unique_entities,number,,False,0,False,source relation and eligible station-line evidence,Integrated unique entities
+lines.csv,eligible_stations,number,,False,0,False,source relation and eligible station-line evidence,Eligible stations
+lines.csv,excluded_stations,number,,False,0,False,source relation and eligible station-line evidence,Excluded stations
+lines.csv,transformation_eligible,boolean,,False,0,False,source relation and eligible station-line evidence,Eligibility of the integrated station or line under the documented scope
+lines.csv,exclusion_reason,string,,True,5,False,source relation and eligible station-line evidence,Exclusion reason
+lines.csv,station_count,number,,False,0,False,source relation and eligible station-line evidence,Distinct eligible station IDs on this line
+station_lines.csv,station_id,string,,False,0,True,integration station-line bridge filtered by eligibility,Stable integrated identifier for the current identity resolution
+station_lines.csv,line_id,string,,False,0,True,integration station-line bridge filtered by eligibility,Source-backed normalized line identifier
+station_lines.csv,source_count,number,,False,0,False,integration station-line bridge filtered by eligibility,Source count
+station_lines.csv,sources,string,,False,0,False,integration station-line bridge filtered by eligibility,Sources
+station_lines.csv,evidence_rows,number,,False,0,False,integration station-line bridge filtered by eligibility,Evidence rows
+station_source_crosswalk.csv,station_id,string,,False,0,False,raw source identifiers via integration,Stable integrated identifier for the current identity resolution
+station_source_crosswalk.csv,source,string,,False,0,True,raw source identifiers via integration,Source
+station_source_crosswalk.csv,source_entity_id,string,,False,0,False,raw source identifiers via integration,Source entity id
+station_source_crosswalk.csv,cleaning_group_id,string,,False,0,False,raw source identifiers via integration,Identifier from cleaning group membership
+station_source_crosswalk.csv,source_record_id,string,,False,0,True,raw source identifiers via integration,Identifier from the original source record
+station_source_crosswalk.csv,source_line,string,,True,522,True,raw source identifiers via integration,Observed source line; empty text means the source supplies no line and remains part of the crosswalk key
+station_source_crosswalk.csv,source_name_ar,string,,True,193,False,raw source identifiers via integration,Source name ar
+station_source_crosswalk.csv,source_name_en,string,,True,174,False,raw source identifiers via integration,Source name en
+station_source_crosswalk.csv,source_lat,number,degrees WGS84,False,0,False,raw source identifiers via integration,Source lat
+station_source_crosswalk.csv,source_lon,number,degrees WGS84,False,0,False,raw source identifiers via integration,Source lon
+station_source_crosswalk.csv,source_mode,string,,False,0,False,raw source identifiers via integration,Source mode
+station_source_crosswalk.csv,source_feature_role,string,,False,0,False,raw source identifiers via integration,Source feature role
+station_source_crosswalk.csv,source_lifecycle_status,string,,False,0,False,raw source identifiers via integration,Source lifecycle status
+station_source_crosswalk.csv,source_opening_date_raw,string,,True,623,False,raw source identifiers via integration,Source opening date raw
+station_source_crosswalk.csv,source_opening_date_precision,string,,True,623,False,raw source identifiers via integration,Source opening date precision
+station_source_crosswalk.csv,osm_phase1_group,string,,True,117,False,raw source identifiers via integration,Osm phase1 group
+station_source_crosswalk.csv,source_has_pending_review,boolean,,False,0,False,raw source identifiers via integration,Source has pending review
+station_source_crosswalk.csv,transformation_eligible,boolean,,False,0,False,raw source identifiers via integration,Eligibility of the integrated station or line under the documented scope
+station_source_crosswalk.csv,eligibility_reason,string,,True,712,False,raw source identifiers via integration,Eligibility reason
+station_line_evidence.csv,station_id,string,,False,0,False,Wikipedia table and OSM explicit member evidence,Stable integrated identifier for the current identity resolution
+station_line_evidence.csv,source,string,,False,0,True,Wikipedia table and OSM explicit member evidence,Source
+station_line_evidence.csv,source_entity_id,string,,False,0,False,Wikipedia table and OSM explicit member evidence,Source entity id
+station_line_evidence.csv,cleaning_group_id,string,,False,0,False,Wikipedia table and OSM explicit member evidence,Identifier from cleaning group membership
+station_line_evidence.csv,source_record_id,string,,False,0,True,Wikipedia table and OSM explicit member evidence,Identifier from the original source record
+station_line_evidence.csv,source_line,string,,True,0,False,Wikipedia table and OSM explicit member evidence,Observed source line; empty text means the source supplies no line and remains part of the crosswalk key
+station_line_evidence.csv,line_id,string,,False,0,True,Wikipedia table and OSM explicit member evidence,Source-backed normalized line identifier
+station_line_evidence.csv,source_line_id,string,,False,0,False,Wikipedia table and OSM explicit member evidence,Source line id
+station_line_evidence.csv,opening_date_raw,string,,True,101,False,Wikipedia table and OSM explicit member evidence,Unmodified text from the extracted Wikipedia table
+station_line_evidence.csv,opening_date,string,,True,101,False,Wikipedia table and OSM explicit member evidence,Existing normalized date text preserving its precision
+station_line_evidence.csv,opening_date_precision,string,,True,101,False,Wikipedia table and OSM explicit member evidence,"Year, month or day precision already supported by the source"
+station_line_evidence.csv,osm_route_ids,string,,True,89,False,Wikipedia table and OSM explicit member evidence,Original OSM relation identifiers joined by raw feature and source line; semicolon-separated
+station_line_evidence.csv,osm_member_roles,string,,True,89,False,Wikipedia table and OSM explicit member evidence,Original stop/platform roles from OSM; blank on Wikipedia memberships
+accepted_match_distances.csv,match_id,string,,False,0,True,Cleaning decisions and observed coordinates across all accepted source pairs,Match id
+accepted_match_distances.csv,match_group_id,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Cleaning group identifier linking accepted pairs to the integrated station
+accepted_match_distances.csv,source_a,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Source a
+accepted_match_distances.csv,source_b,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Source b
+accepted_match_distances.csv,record_id_a,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Record id a
+accepted_match_distances.csv,record_id_b,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Record id b
+accepted_match_distances.csv,name_similarity_score,number,ratio 0–1,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,RapidFuzz ratio of the strongest same-script normalized names
+accepted_match_distances.csv,distance_m,number,m,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Great-circle distance between observed match anchors
+accepted_match_distances.csv,decision_origin,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Decision origin
+accepted_match_distances.csv,station_id,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Stable integrated identifier for the current identity resolution
+accepted_match_distances.csv,transformation_eligible,boolean,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Eligibility of the integrated station or line under the documented scope
+missing_before_after.csv,source,string,,False,0,True,Cleaning source profiles per source and stage,Source
+missing_before_after.csv,column,string,,False,0,True,Cleaning source profiles per source and stage,Column
+missing_before_after.csv,rows_before,number,,False,0,False,Cleaning source profiles per source and stage,Rows before
+missing_before_after.csv,missing_before,number,,True,56,False,Cleaning source profiles per source and stage,Missing before
+missing_before_after.csv,pct_missing_before,number,percent,True,56,False,Cleaning source profiles per source and stage,Pct missing before
+missing_before_after.csv,rows_after,number,,False,0,False,Cleaning source profiles per source and stage,Rows after
+missing_before_after.csv,missing_after,number,,False,0,False,Cleaning source profiles per source and stage,Missing after
+missing_before_after.csv,pct_missing_after,number,percent,False,0,False,Cleaning source profiles per source and stage,Pct missing after
+missing_before_after.csv,note,string,,True,34,False,Cleaning source profiles per source and stage,Note
+name_recovery.csv,field,string,,False,0,True,same integrated station population before and after canonical name assembly,Field
+name_recovery.csv,population,string,,False,0,False,same integrated station population before and after canonical name assembly,Population
+name_recovery.csv,denominator,number,,False,0,False,same integrated station population before and after canonical name assembly,Denominator
+name_recovery.csv,missing_on_anchor,number,,False,0,False,same integrated station population before and after canonical name assembly,Missing on anchor
+name_recovery.csv,missing_after_assembly,number,,False,0,False,same integrated station population before and after canonical name assembly,Missing after assembly
+name_recovery.csv,recovered_from_observed_member,number,,False,0,False,same integrated station population before and after canonical name assembly,Recovered from observed member
+name_recovery.csv,recovered_from_other_accepted_source,number,,False,0,False,same integrated station population before and after canonical name assembly,Recovered from other accepted source
+osm_numeric_before_after.csv,source_record_id,string,,False,0,True,same OSM source feature before cleaning and its observed canonical source entity after,Identifier from the original source record
+osm_numeric_before_after.csv,source_entity_id,string,,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,Source entity id
+osm_numeric_before_after.csv,before_latitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,Before latitude deg
+osm_numeric_before_after.csv,before_longitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,Before longitude deg
+osm_numeric_before_after.csv,anchor_record_id,string,,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,Anchor record id
+osm_numeric_before_after.csv,after_latitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,After latitude deg
+osm_numeric_before_after.csv,after_longitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,After longitude deg
+merge_counts.csv,left_source,string,,False,0,True,station-entity counts by presence in each source pair,Left source
+merge_counts.csv,right_source,string,,False,0,True,station-entity counts by presence in each source pair,Right source
+merge_counts.csv,left_entities,number,,False,0,False,station-entity counts by presence in each source pair,Left entities
+merge_counts.csv,right_entities,number,,False,0,False,station-entity counts by presence in each source pair,Right entities
+merge_counts.csv,both,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced by both sources in the pair
+merge_counts.csv,left_only,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced only by the left source in the pair
+merge_counts.csv,right_only,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced only by the right source in the pair
+merge_counts.csv,outer_rows,number,,False,0,False,station-entity counts by presence in each source pair,Outer rows
+merge_counts.csv,candidates,string,,False,0,False,station-entity counts by presence in each source pair,Candidates
+merge_counts.csv,accepted_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Accepted pairs
+merge_counts.csv,review_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Review pairs
+merge_counts.csv,rejected_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Rejected pairs
+match_review_counts.csv,source_a,string,,False,0,True,candidate pair counts by reason and status,Source a
+match_review_counts.csv,source_b,string,,False,0,True,candidate pair counts by reason and status,Source b
+match_review_counts.csv,match_status,string,,False,0,True,candidate pair counts by reason and status,Match status
+match_review_counts.csv,decision_reason,string,,False,0,True,candidate pair counts by reason and status,Decision reason
+match_review_counts.csv,candidate_pairs,string,,False,0,False,candidate pair counts by reason and status,Candidate pairs

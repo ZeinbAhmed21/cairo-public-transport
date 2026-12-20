@@ -1,0 +1,27 @@
+﻿station_id,gtfs_stop_id,distance_m,matched_name_ar,matched_name_en,link_status
+CAI-01da992fe400c49f,1971,7.833,,al malek al saleh tunnel square,linked
+CAI-04ea648f8b9d916c,55,22.644,,motseian,ambiguous
+CAI-04ea648f8b9d916c,642,22.475,,motseian,ambiguous
+CAI-06ad0b1df9c6ed5c,1115,1.621,موقف التجمع الاول,,linked
+CAI-15b082b4faa8a7a6,1097,40.916,,arabella square,ambiguous
+CAI-15b082b4faa8a7a6,353,27.468,,arabella square,ambiguous
+CAI-15b082b4faa8a7a6,474,35.871,,arabella square,ambiguous
+CAI-2c9f6b8e75a5c443,29,16.647,,al zawya al hamra,ambiguous
+CAI-2c9f6b8e75a5c443,461,17.159,,al zawya al hamra,ambiguous
+CAI-56db6e2ecaf8e75f,2087,5.04,,isaaf,linked
+CAI-69e4c1ebc891bca3,1021,34.041,,sheikh zayed general hospital,ambiguous
+CAI-69e4c1ebc891bca3,919,47.196,,sheikh zayed general hospital,ambiguous
+CAI-6fca337063969731,677,20.031,موقف السيده عايشه,,ambiguous
+CAI-6fca337063969731,678,13.595,موقف السيده عايشه,,ambiguous
+CAI-8480f2542fb7cbc9,1793,34.603,,15th of may,linked
+CAI-8fcc7ff92cadd19c,787,11.988,العباسيه,,linked
+CAI-9c8dd7751e2324ed,2987,48.627,الشروق,,ambiguous
+CAI-9c8dd7751e2324ed,776,40.388,الشروق,,ambiguous
+CAI-9e74616ca12a3f93,2269,6.126,بولاق الدكرور,,linked
+CAI-c6479f74bb3c119d,1500,48.049,,al nozha al gadida,linked
+CAI-e7a33bf943a747e8,780,32.944,موقف مساكن عين شمس,,linked
+CAI-e975eb9c3b418326,810,28.32,موقف مساكن زينهم,,linked
+CAI-efc33b94ebb3eb41,162,19.309,,abou al reesh,linked
+CAI-f6182da93ed137a6,151,20.964,,imbaba police,linked
+CAI-fd36c9296ce4fdd0,2441,39.775,موقف اسبيكو,,ambiguous
+CAI-fd36c9296ce4fdd0,3006,42.886,موقف اسبيكو,,ambiguous

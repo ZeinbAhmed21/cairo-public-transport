@@ -1,0 +1,11 @@
+﻿check,passed
+Eligible station and line IDs are unique,True
+Every eligible link references eligible station and line IDs,True
+Eligible link keys are unique,True
+Eligible lines have two or more evidenced stations,True
+Every eligible link has original evidence,True
+Latest scope retains target roles with admissible lifecycle,True
+Incomplete bus line kept outside eligible input,True
+Every pending candidate has documented disposition,True
+Every accepted match is below the hard geographic limit,True
+Paired numeric input keeps every OSM source row,True

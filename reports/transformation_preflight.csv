@@ -1,0 +1,13 @@
+﻿check,failing_rows,passed
+"Dictionary coverage, field order and nullability",0,True
+Every input file has a unique declared key,0,True
+Eligible station–line join preserves one row per bridge link,0,True
+Station line flags reconcile including unlinked stations,0,True
+Line counts equal distinct bridge station IDs,0,True
+Every line-evidence row links to its original crosswalk record,0,True
+Original Wikipedia date text and source row remain traceable,0,True
+Date tokens are valid at the supplied precision,0,True
+OSM evidence retains original relation IDs and member roles,0,True
+Canonical coordinates are observed and in the project bounds,0,True
+Canonical Arabic and Latin names match their source records,0,True
+Accepted matches have current scope and identity and stay under the distance limit,0,True

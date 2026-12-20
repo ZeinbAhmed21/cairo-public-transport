@@ -1,0 +1,5 @@
+﻿transport_mode,station_count,named_count,known_line_count,share_pct,unnamed_count,unknown_line_count
+Bus,366,275,0,73.49397590361446,91,366
+Metro,91,91,86,18.27309236947791,0,5
+Monorail,40,40,19,8.032128514056225,0,21
+Multimodal,1,1,1,0.2008032128514056,0,0

@@ -1,0 +1,6 @@
+﻿station_id,line_count,line_ids,line_names,membership_sources,name_ar,name_en,sources
+CAI-352dd8124cd5331c,2,Line 2|Line 3,Metro Line 2|Metro Line 3,OSM|Wikipedia,العتبة,Attaba,Wikipedia|OSM|GeoNames
+CAI-5bfd0cc0e9f3855e,2,Line 2|Line 3,Metro Line 2|Metro Line 3,OSM|Wikipedia,جامعة القاهرة,Cairo University,Wikipedia|OSM|GeoNames
+CAI-7a0b7f7ef7919ce9,2,Line 1|Line 2,Metro Line 1|Metro Line 2,OSM|Wikipedia,الشهداء,Al-Shohadaa,Wikipedia|OSM
+CAI-b9347e59da403a4c,2,Line 1|Line 3,Metro Line 1|Metro Line 3,OSM|Wikipedia,جمال عبدالناصر,Nasser,Wikipedia|OSM|GeoNames
+CAI-c44dac5ba604fdac,2,Line 1|Line 2,Metro Line 1|Metro Line 2,OSM|Wikipedia,السادات,Sadat,Wikipedia|OSM

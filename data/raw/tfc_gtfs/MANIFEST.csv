@@ -1,0 +1,2 @@
+﻿file,source_url,retrieved_at_utc,sha256,rows,notes
+gtfs_gcr_bronze_20261220.zip,https://data.transportforcairo.com/catalog/cairo/gtfs-for-public-road-transport/gtfs_gcr_bronze.zip,2026-12-20T00:05:09.114619+00:00,388dcc9ce54bcc1d1afab3112ec90d497b533ee6cadf8bf720ead1ebb738e926,44743,Original TfC GTFS ZIP. Rows refer to stop_times.txt. CC BY 4.0. Fieldwork 2019–2023. Feed validity 2025.

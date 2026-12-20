@@ -1,0 +1,2 @@
+﻿line_id,mode,osm_relations,wikipedia_evidence_rows,osm_evidence_rows,wikipedia_unique_entities,osm_unique_entities,both,wikipedia_only,osm_only,integrated_unique_entities,eligible_stations,excluded_stations,transformation_eligible,exclusion_reason,osm_route_ids
+bus:ref:990,bus,1,0,0,0,0,0,0,0,0,0,0,False,no_explicit_stop_or_platform_membership,relation_214280

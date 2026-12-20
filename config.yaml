@@ -1,0 +1,96 @@
+project:
+  name: Cairo Public Transport Stations and Lines
+  phase: final frozen-snapshot publication
+
+wikipedia:
+  url: https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations
+  timeout: 30
+  request_delay: 1
+  encoding: utf-8-sig
+  lines:
+    - Line 1
+    - Line 2
+    - Line 3
+
+paths:
+  raw_html: data/raw/wikipedia/wikipedia_raw_20261204.html
+  manifest: data/raw/MANIFEST.csv
+  extracted_csv: data/interim/wikipedia/wikipedia_stations.csv
+  cleaned_csv: data/interim/wikipedia/wikipedia_cleaned.csv
+  reports: reports/wikipedia
+  log_file: logs/wikipedia_pipeline.log
+
+validation:
+  # Shared approximate geographic screening box.
+  cairo_bbox:
+    lat_min: 29.70
+    lat_max: 30.35
+    lon_min: 30.85
+    lon_max: 32.00
+
+pipeline:
+  mode: offline
+  verify_raw_hash: true
+
+geonames:
+  raw_file: data/raw/geonames/geonames_raw_20261203.txt
+  url: https://download.geonames.org/export/dump/EG.zip
+  admin1_codes: ["11", "08", "12"]
+  feature_codes: [MTRO, BUSTN, BUSTP, RSTN, RSTP, TRANT]
+osm:
+  raw_file: data/raw/osm/osm_raw_20261202.json
+  endpoint: https://overpass-api.de/api/interpreter
+  full_timeout_seconds: 210
+  sample_timeout_seconds: 60
+  max_attempts: 3
+  retry_delay_seconds: 30
+  # Future acquisitions only. The stored snapshot used 29.75 as its southern bound.
+  future_collection_bbox: {lat_min: 29.70, lon_min: 30.85, lat_max: 30.35, lon_max: 32.0}
+
+# Person 4: cleaning, deduplication and fuzzy matching.
+# Every threshold below is read by src/cleaning.py and src/matching.py; none of
+# them is hardcoded in the code.
+cleaning:
+  # Every grouped pair must meet its mode-specific spatial and evidence limits.
+  osm_group_max_radius_m: 120
+  osm_mode_radius_m: {subway: 120, monorail: 100, train: 100, bus: 35, default: 80}
+  # Names at or above this similarity are treated as the same name cluster.
+  name_similarity_min: 0.90
+
+matching:
+  # Acceptance limit from the project brief: a match must be strictly closer
+  # than 300 m. A pair at exactly 300 m is not accepted.
+  max_distance_m: 300
+  # Pairs are recorded for review out to this radius; beyond it they are not
+  # candidates at all.
+  candidate_radius_m: 450
+  # Below this name similarity a pair is never a candidate, however close it is.
+  name_similarity_min: 0.80
+  # Exact normalised names are accepted anywhere inside the 300 m window.
+  exact_name_similarity: 1.0
+  # Fuzzy names need this similarity and this distance to be accepted
+  # automatically; everything else goes to the manual review queue.
+  auto_accept_name_similarity: 0.95
+  auto_accept_max_distance_m: 150
+  ambiguity_score_margin: 0.04
+  ambiguity_distance_margin_m: 60
+  review_decisions_file: reports/matching_review_decisions.csv
+
+eligibility:
+  target_modes: [subway, monorail, bus]
+  excluded_lifecycle: [under_construction, planned, inactive, conflicting]
+  minimum_line_stations: 2
+  station_roles: [station, bus_station, bus_stop, bus_boarding_platform, station_record]
+
+
+publication:
+  source_priority: [Wikipedia, OSM, GeoNames]
+  final_dir: data/final
+  analytics_dir: analytical_tables
+  reports_dir: reports
+  figures_dir: reports/figures
+  handover_dir: data/interim/transformation_input
+  log_file: logs/pipeline.log
+  figure_dpi: 300
+  accepted_iso_date_formats: ["%Y", "%Y-%m", "%Y-%m-%d"]
+  accepted_named_date_formats: ["%B %Y", "%b %Y", "%d %B %Y", "%d %b %Y"]

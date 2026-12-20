@@ -1,0 +1,4 @@
+﻿left_source,right_source,left_entities,right_entities,both,left_only,right_only,outer_rows,candidates,accepted_pairs,review_pairs,rejected_pairs
+Wikipedia,OSM,84,3969,80,4,3889,3973,553,80,102,371
+Wikipedia,GeoNames,84,69,27,57,42,126,37,27,0,10
+OSM,GeoNames,3969,69,31,3938,38,4007,344,31,41,272

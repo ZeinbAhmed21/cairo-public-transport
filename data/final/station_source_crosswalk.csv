@@ -1,0 +1,713 @@
+﻿station_id,source,source_entity_id,cleaning_group_id,source_record_id,source_line,source_name_ar,source_name_en,source_lat,source_lon,source_mode,source_feature_role,source_lifecycle_status,source_opening_date_raw,source_opening_date_precision,osm_phase1_group,source_has_pending_review,transformation_eligible,eligibility_reason,transport_mode
+CAI-00c24e793f93f075,OSM,OSM:node_7125746328,MATCH-2990,node_7125746328,,,,30.085509,31.6429391,bus,bus_stop,unknown,,,PHY_00170,False,True,,Bus
+CAI-0144944eedb961bd,OSM,OSM:node_9710900077,MATCH-3567,node_1235803723,Line 3,الجيش,El Geish,30.0622519,31.2679812,subway,stop_position,unknown,,,PHY_00352,False,True,,Metro
+CAI-0144944eedb961bd,OSM,OSM:node_9710900077,MATCH-3567,node_9710900077,,الجيش,El Geish,30.0622622,31.267974,subway,station,unknown,,,PHY_00352,False,True,,Metro
+CAI-0144944eedb961bd,Wikipedia,Wikipedia:WIKI-ST-0260f2c5e8a5c58b,MATCH-3567,WIKI-T3-R017,Line 3,الجيش,El Geish,30.06194444,31.26694444,subway,station_record,unknown,2012,year,,True,True,,Metro
+CAI-01a2631656d82b1e,OSM,OSM:node_10577471086,MATCH-0130,node_10577471086,,,GoBus 6th October,29.9860538,30.9520827,bus,bus_stop,unknown,,,PHY_00057,False,True,,Bus
+CAI-01da992fe400c49f,OSM,OSM:node_14031371493,MATCH-0964,node_14031371493,,,Al Malek Al Saleh Tunnel Square,30.0160799,31.2340197,bus,bus_stop,unknown,,,PHY_00710,False,True,,Bus
+CAI-020895be6472c879,OSM,OSM:way_1531391126,MATCH-3851,way_1531391126,,,Al Hegaz (Obour Police ),30.2358119,31.4724998,bus,bus_station,unknown,,,PHY_01925,False,True,,Bus
+CAI-020e73fa2a442de8,OSM,OSM:node_11495591853,MATCH-0323,node_11495591853,,إمبابة,Imbaba,30.0759487,31.2075611,subway,station,unknown,,,PHY_00219,False,True,,Metro
+CAI-020e73fa2a442de8,OSM,OSM:node_11495591853,MATCH-0323,node_11495591856,Line 3,,Imbaba,30.0759629,31.2075541,subway,stop_position,unknown,,,PHY_00219,False,True,,Metro
+CAI-020e73fa2a442de8,Wikipedia,Wikipedia:WIKI-ST-6a460a4129cb06f7,MATCH-0323,WIKI-T3-R025,Line 3,إمبابة,Imbaba,30.07583333,31.2075,subway,station_record,unknown,1 Jan 2024,day,,True,True,,Metro
+CAI-0219bd1fa9e1a7e9,OSM,OSM:way_1531391121,MATCH-3847,way_1531391121,,موقف مصراوية,Masaraweya,30.0256886,31.4755271,bus,bus_station,unknown,,,PHY_00157,False,True,,Bus
+CAI-023495c2291e0c45,OSM,OSM:way_1531391093,MATCH-3822,way_1531391093,,موقف جزيرة محمد (2),Jazirat Mohamed (2) - Terminal,30.111146,31.1967554,bus,bus_station,unknown,,,PHY_02224,False,True,,Bus
+CAI-02bc13b97ca8f01d,GeoNames,GeoNames:8356814,MATCH-0057,8356814,,الخلفاوي,Al Khalafāwī,30.09739,31.24539,subway,station_record,unknown,,,,True,True,,Metro
+CAI-02bc13b97ca8f01d,OSM,OSM:node_2181318225,MATCH-0057,node_2181318225,,الخلفاوي,Al-Khalafawy,30.0977898,31.2454368,subway,station,unknown,,,PHY_00903,False,True,,Metro
+CAI-02bc13b97ca8f01d,OSM,OSM:node_2181318225,MATCH-0057,node_316634827,Line 2,الخلفاوي,Al-Khalafawy,30.0977857,31.2454766,subway,stop_position,unknown,,,PHY_00903,False,True,,Metro
+CAI-02bc13b97ca8f01d,Wikipedia,Wikipedia:WIKI-ST-da1f91898a165161,MATCH-0057,WIKI-T2-R017,Line 2,الخلفاوي,Khalafawy,30.09805556,31.24527778,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-033a1fbe47ceeb71,OSM,OSM:node_4785340021,MATCH-1708,node_4785340021,,نادى السكه الحديد,Nadi El Sikka El Hadid,30.0595241,31.3042316,bus,bus_station,unknown,,,PHY_01299,False,True,,Bus
+CAI-03eb79e9d29994f3,GeoNames,GeoNames:8199739,MATCH-0053,8199739,,عرابي,‘Urābī,30.05679,31.24228,subway,station_record,unknown,,,,True,True,,Metro
+CAI-03eb79e9d29994f3,OSM,OSM:node_5353485467,MATCH-0053,node_5353485467,,عرابي,Orabi,30.0573315,31.2425378,subway,station,unknown,,,PHY_01393,False,True,,Metro
+CAI-03eb79e9d29994f3,OSM,OSM:node_5353485467,MATCH-0053,node_5353485468,Line 1,عرابي,Orabi,30.0573777,31.242693,subway,stop_position,unknown,,,PHY_01393,False,True,,Metro
+CAI-03eb79e9d29994f3,Wikipedia,Wikipedia:WIKI-ST-b85fef703f343103,MATCH-0053,WIKI-T1-R021,Line 1,عرابي,Orabi,30.0575,31.2425,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-04ea648f8b9d916c,OSM,OSM:way_1531391161,MATCH-3879,way_1531391161,,,Motseian,30.0169527,31.2045544,bus,bus_station,unknown,,,PHY_00173,False,True,,Bus
+CAI-053bfe6364d2d6c7,OSM,OSM:way_1531391156,MATCH-3874,way_1531391156,,,Hegaz Sq.,30.1108378,31.3463023,bus,bus_station,unknown,,,PHY_01152,False,True,,Bus
+CAI-059b2563c47b28e8,OSM,OSM:way_1536109527,MATCH-3927,way_1536109527,,موقف الكوربة,,30.0934254,31.3248385,bus,bus_station,unknown,,,PHY_00951,False,True,,Bus
+CAI-05cf3fb09b0ef6c4,OSM,OSM:node_12915190101,MATCH-0556,node_12915190101,,,Stop C3 bus to go to the Iconic Tower,30.0189196,31.6993231,bus,bus_stop,unknown,,,PHY_00401,False,True,,Bus
+CAI-06ad0b1df9c6ed5c,OSM,OSM:way_391640849,MATCH-3991,way_391640849,,موقف التجمع الاول,First Settlement Station;First Settlement Parking,30.0645744,31.449148,bus,bus_stop,unknown,,,PHY_02250,False,True,,Bus
+CAI-073e67a1e05bc379,OSM,OSM:node_14316968653,MATCH-1005,node_14316968653,,,,29.9675872,31.5431078,bus,bus_station,unknown,,,PHY_00378,False,True,,Bus
+CAI-076562981d3ab3db,OSM,OSM:node_7984340772,MATCH-3280,node_1640389016,monorail:name:minimetro,,TB1,30.1272557,31.4032468,monorail,stop_position,unknown,,,PHY_00786,False,True,,Monorail
+CAI-076562981d3ab3db,OSM,OSM:node_7984340772,MATCH-3280,node_7984340772,,,TB1,30.1272785,31.4032495,monorail,station,unknown,,,PHY_00786,False,True,,Monorail
+CAI-07725ab199e9d318,OSM,OSM:node_11431881643,MATCH-0298,node_11431881643,,,,30.0502091,31.2338478,bus,bus_stop,unknown,,,PHY_00200,False,True,,Bus
+CAI-078369af28c9a2bb,OSM,OSM:way_1531391097,MATCH-3826,way_1531391097,,الحي الحادي عشر (٦ أكتوبر),11th District (6th of October),29.9624784,30.9011975,bus,bus_station,unknown,,,PHY_00252,False,True,,Bus
+CAI-07adfca2c167062b,OSM,OSM:node_9159388951,MATCH-3505,node_7559190674,Line 3,مترو قباء‎,Qubaa,30.1347813,31.3840519,subway,stop_position,unknown,,,PHY_01974,False,True,,Metro
+CAI-07adfca2c167062b,OSM,OSM:node_9159388951,MATCH-3505,node_9159388951,,قباء‎,Qubaa,30.1347604,31.3840616,subway,station,unknown,,,PHY_01974,False,True,,Metro
+CAI-07adfca2c167062b,Wikipedia,Wikipedia:WIKI-ST-11a1a131ffe5cdc4,MATCH-3505,WIKI-T3-R004,Line 3,قباء,Qobaa,30.13472222,31.38388889,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-07dd1f2367e7cf1f,OSM,OSM:node_14138435520,MATCH-0986,node_14138435520,,موقف ميني باص ٧٠٧(جيزه/زهراء مدينه نصر),,30.0174081,31.2120683,bus,bus_stop,unknown,,,PHY_00592,False,True,,Bus
+CAI-0915c40b6eb88c04,OSM,OSM:way_1531391145,MATCH-3865,way_1531391145,,,Haram & Marioetya,29.9899619,31.1492109,bus,bus_station,unknown,,,PHY_01297,False,True,,Bus
+CAI-093800aedf5af7ef,OSM,OSM:node_7027682185,MATCH-2961,node_7027682185,,,M7 to Tahrir,29.9872012,31.1323836,bus,bus_stop,unknown,,,PHY_01917,False,True,,Bus
+CAI-09eb668cb1372136,OSM,OSM:node_11431881631,MATCH-0296,node_11431881631,,عبد المنعم رياض - جو باص,Go Bus Abdel Monem Riad,30.0495583,31.2325861,bus,bus_stop,unknown,,,PHY_00199,False,True,,Bus
+CAI-0a513fb05c9378e8,OSM,OSM:node_573760458,MATCH-1976,node_573760458,,,,30.0367186,31.0166659,bus,bus_stop,unknown,,,PHY_01428,False,True,,Bus
+CAI-0b2bab5f0025650c,OSM,OSM:node_14097030297,MATCH-0972,node_14097030297,,موقف احمد حلمي,Ahmed Helmi,30.0646087,31.2459981,bus,bus_station,unknown,,,PHY_00718,False,True,,Bus
+CAI-0b606823219bbacf,OSM,OSM:node_13330333101,MATCH-0613,node_13330333101,,,,29.7969349,31.2462879,bus,bus_stop,unknown,,,PHY_00442,False,True,,Bus
+CAI-0b9bb0462fbe8f9b,OSM,OSM:way_1232414057,MATCH-3746,node_12204487645,monorail:name:خط مونوريل شرق النيل,مدينة العدالة,Justice City,30.006006,31.7700468,monorail,stop_position,unknown,,,PHY_00306,False,True,,Monorail
+CAI-0b9bb0462fbe8f9b,OSM,OSM:way_1232414057,MATCH-3746,way_1232414057,,مدينة العدالة,Justice City,30.0059749,31.7700679,monorail,station,unknown,,,PHY_00306,False,True,,Monorail
+CAI-0c008e999ac9be61,OSM,OSM:way_1536109517,MATCH-3922,way_1536109517,,موقف مترو الزهراء,,29.9950693,31.231412,bus,bus_station,unknown,,,PHY_00261,False,True,,Bus
+CAI-0c0b61689d6b7722,OSM,OSM:way_1232415405,MATCH-3748,node_12204707792,monorail:name:خط مونوريل شرق النيل,الحي R1,R1,30.0169889,31.631012,monorail,stop_position,unknown,,,PHY_00310,False,True,,Monorail
+CAI-0c0b61689d6b7722,OSM,OSM:way_1232415405,MATCH-3748,way_1232415405,,,R1,30.0169523,31.6309892,monorail,station,unknown,,,PHY_00310,False,True,,Monorail
+CAI-0c9b0c8d2d3cb7a1,OSM,OSM:way_1536109544,MATCH-3939,way_1536109544,,موقف ميدان السيدة زينب,,30.0332851,31.2417912,bus,bus_station,unknown,,,PHY_00928,False,True,,Bus
+CAI-0cf06fe768f080ee,OSM,OSM:node_2268005945,MATCH-1222,node_2268005945,,موقف الاربعين,Arbeeyn Bus Stop,30.1391219,31.3155787,bus,bus_station,unknown,,,PHY_00916,False,True,,Bus
+CAI-0dfefd8469534bac,OSM,OSM:node_13236416087,MATCH-0590,node_13236416087,,عدلى منصور BRT,Adly Mansour BRT Stop (westbound),30.1481889,31.4200767,bus,bus_stop,unknown,,,PHY_00424,False,True,,Bus
+CAI-0e242b42283ccde0,OSM,OSM:way_186422758,MATCH-3973,way_186422758,,موقف ميكروباص البراجيل و المطار(سابقآ),,30.0571452,31.1883385,bus,bus_station,unknown,,,PHY_00045,False,True,,Bus
+CAI-0e9d400f1149df9f,OSM,OSM:node_13326436304,MATCH-0608,node_13326436304,,محطة وقوف بني سويف,Beni Suef Bus Stop,29.9860223,31.2101755,bus,bus_stop,unknown,,,PHY_00438,False,True,,Bus
+CAI-0ec01ecf6d9f65c4,OSM,OSM:node_5197081722,MATCH-1849,node_5197081722,,,,30.1488434,31.2196456,bus,bus_station,unknown,,,PHY_01368,False,True,,Bus
+CAI-0f32916e59f0d713,OSM,OSM:way_1536109542,MATCH-3938,way_1536109542,,موقف العمرانية,,29.9956471,31.2033262,bus,bus_station,unknown,,,PHY_00099,False,True,,Bus
+CAI-106838fc514c54ac,OSM,OSM:node_452377616,MATCH-1689,node_452377616,,محطة أتوبيس النادى و الخليفه المأمون,,30.0911708,31.3125809,bus,bus_stop,unknown,,,PHY_01285,False,True,,Bus
+CAI-11020b802ce5ab88,OSM,OSM:way_1531391160,MATCH-3878,way_1531391160,,,Al Mostaqbal Entrance,29.9329256,30.920724,bus,bus_station,unknown,,,PHY_01390,False,True,,Bus
+CAI-110a3c3cd282551d,OSM,OSM:node_7020643007,MATCH-2958,node_7020643007,,,King Khafre,29.9768355,31.1328769,bus,bus_station,unknown,,,PHY_01916,False,True,,Bus
+CAI-121ba80397b85ec7,OSM,OSM:node_13336040901,MATCH-0616,node_13336040901,,,minibuses,29.9424707,31.1627032,bus,bus_stop,unknown,,,PHY_00445,False,True,,Bus
+CAI-1273da71906dfca7,OSM,OSM:way_1531391162,MATCH-3880,way_1531391162,,,Al Mostafa Mosque Terminal,30.0058779,31.4545251,bus,bus_station,unknown,,,PHY_01564,False,True,,Bus
+CAI-12b17a183f7052b7,OSM,OSM:node_14201317421,MATCH-0993,node_14201317421,,,Minibuses To Mashal/pyramids,29.9886176,31.2152655,bus,bus_station,unknown,,,PHY_00735,False,True,,Bus
+CAI-12ceca4ae3f4a38f,OSM,OSM:node_13923158378,MATCH-0784,node_13923158378,,موقف ميدان لبنان النقل العام الي زهراء مدينه نصر و العباسيه,,30.059105,31.1897275,bus,bus_stop,unknown,,,PHY_00576,False,True,,Bus
+CAI-12d98ea796ce4e32,OSM,OSM:node_5194348143,MATCH-1840,node_1235803732,Line 3,عبده باشا,Abdou Pasha,30.0653563,31.2765054,subway,stop_position,unknown,,,PHY_00353,False,True,,Metro
+CAI-12d98ea796ce4e32,OSM,OSM:node_5194348143,MATCH-1840,node_5194348143,,عبده باشا,Abdou Pasha,30.0653633,31.2764414,subway,station,unknown,,,PHY_00353,False,True,,Metro
+CAI-12d98ea796ce4e32,Wikipedia,Wikipedia:WIKI-ST-bc9aa512bc07329c,MATCH-1840,WIKI-T3-R016,Line 3,عبده باشا,Abdou Pasha,30.06472222,31.27472222,subway,station_record,unknown,2012,year,,True,True,,Metro
+CAI-137a6ea922bc450c,OSM,OSM:node_4874985024,MATCH-1718,node_4874985024,,"موقف السلام, مسطرد.العباسية ....",Shibin el kanater bus station,30.3114251,31.3130633,bus,bus_station,unknown,,,PHY_01307,False,True,,Bus
+CAI-13ecd9042a96b2d1,OSM,OSM:way_1531391146,MATCH-3866,way_1531391146,,,Sphinx Airport,30.0780581,30.9182214,bus,bus_station,unknown,,,PHY_01239,False,True,,Bus
+CAI-141715cfe94c5df9,OSM,OSM:relation_21017106,MATCH-3636,relation_21017106,,Saqr Quraish Bus Terminal (Eastern Nasr Rd.);موقف اتوبيسات صقر قريش,Saqr Quraish Bus Terminal,29.9858058,31.2887308,bus,bus_station,unknown,,,PHY_01801,False,True,,Bus
+CAI-1593f8b85d6fd44a,OSM,OSM:way_1227327397,MATCH-3735,way_1227327397,,,,30.0499072,31.2335055,bus,bus_boarding_platform,unknown,,,PHY_02172,False,True,,Bus
+CAI-159e6ee52d8a4d09,OSM,OSM:node_8167396339,MATCH-3316,node_8167396339,,موقف السلام,,30.1550559,31.4083688,bus,bus_station,unknown,,,PHY_00920,False,True,,Bus
+CAI-15b082b4faa8a7a6,OSM,OSM:way_1531391186,MATCH-3899,way_1531391186,,,Arabella Square,29.9854321,31.4301345,bus,bus_station,unknown,,,PHY_01631,False,True,,Bus
+CAI-16ab7daf75706423,OSM,OSM:node_547171928,MATCH-1933,node_547171928,,منية السيرج,Minyet El Seereg,30.092593,31.245326,bus,bus_stop,unknown,,,PHY_01407,False,True,,Bus
+CAI-178e7fc282a58f10,OSM,OSM:way_1232415407,MATCH-3750,way_1232415407,,,El Rabwa,30.0268772,31.560579,monorail,station,unknown,,,PHY_00313,False,True,,Monorail
+CAI-181c49e76b37778e,OSM,OSM:node_11379652508,MATCH-0267,node_11379652508,,,,30.0734183,31.5037834,bus,bus_stop,unknown,,,PHY_00175,False,True,,Bus
+CAI-18970e6396908593,OSM,OSM:way_1319207037,MATCH-3768,way_1319207037,,,Mansouriya,30.0625366,31.0996499,monorail,station,unknown,,,PHY_00269,False,True,,Monorail
+CAI-18b34d4258d381d2,OSM,OSM:node_5349031067,MATCH-1897,node_316643111,Line 1,محطة عزبة النخل,Ezbet en Nakhl,30.1392468,31.3245258,subway,stop_position,unknown,,,PHY_01069,False,True,,Metro
+CAI-18b34d4258d381d2,OSM,OSM:node_5349031067,MATCH-1897,node_5349031067,,محطة عزبة النخل,Ezbet en Nakhl,30.1392826,31.3244931,subway,station,unknown,,,PHY_01069,False,True,,Metro
+CAI-18b34d4258d381d2,Wikipedia,Wikipedia:WIKI-ST-acdbdd66665cdf2b,MATCH-1897,WIKI-T1-R033,Line 1,عزبة النخل,Ezbet El-Nakhl,30.13916667,31.32444444,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-18f79b9f36841170,OSM,OSM:way_1348381974,MATCH-3791,way_1348381974,,موقف ارض اللواء,New Ard Al Lewa Bus Terminal,30.0560188,31.189295,bus,bus_station,unknown,,,PHY_02214,False,True,,Bus
+CAI-19608243b5837d8d,OSM,OSM:way_1232410843,MATCH-3745,way_1232410843,,جو باص التحرير,GoBus El Tahrir,30.0495934,31.2326767,bus,bus_station,unknown,,,PHY_00199,False,True,,Bus
+CAI-1996e37309a1d181,OSM,OSM:way_1531391110,MATCH-3838,way_1531391110,,موقف بنزينة توتال بستة اكتوبر,Total (6th of October),29.932263,30.8769208,bus,bus_station,unknown,,,PHY_01723,False,True,,Bus
+CAI-1afe2ab23b276dda,OSM,OSM:way_1531391095,MATCH-3824,way_1531391095,,موقف ادارة المرور (القطامية),Traffic Department  (Kattameya) Bus Stopping Area,29.9735574,31.3897288,bus,bus_station,unknown,,,PHY_02226,False,True,,Bus
+CAI-1bbf6e73712062d6,OSM,OSM:node_5349031066,MATCH-1896,node_316643120,Line 1,المرج,Al Marj,30.1520732,31.3357913,subway,stop_position,unknown,,,PHY_01070,False,True,,Metro
+CAI-1bbf6e73712062d6,OSM,OSM:node_5349031066,MATCH-1896,node_5349031066,,المرج,Al Marj,30.1520818,31.3357665,subway,station,unknown,,,PHY_01070,False,True,,Metro
+CAI-1bbf6e73712062d6,Wikipedia,Wikipedia:WIKI-ST-e06672214a9d90fa,MATCH-1896,WIKI-T1-R034,Line 1,المرج,El-Marg,30.15222222,31.33555556,subway,station_record,unknown,5 Apr 1989,day,,True,True,,Metro
+CAI-1bfcb3e5a612ff36,OSM,OSM:node_14089635802,MATCH-0971,node_14089635802,,معصره ــ دواجن,,29.8474958,31.3326642,bus,bus_station,unknown,,,PHY_00717,False,True,,Bus
+CAI-1c671d65caf4a200,OSM,OSM:way_1226186965,MATCH-3732,way_1226186965,,,,30.0646417,31.2463878,bus,bus_boarding_platform,unknown,,,PHY_00718,False,True,,Bus
+CAI-1cd4d0c6abb04942,OSM,OSM:way_721860137,MATCH-3999,way_721860137,,موقف باصات مدينتي,Madinaty Bus Station,30.084706,31.6425127,bus,bus_station,unknown,,,PHY_00166,False,True,,Bus
+CAI-1d0c08e034779a09,OSM,OSM:way_1531391102,MATCH-3831,way_1531391102,,,Mall of Arabia,29.9973106,30.9649912,bus,bus_station,unknown,,,PHY_00120,False,True,,Bus
+CAI-1d0fc8a18cc0dc24,OSM,OSM:way_1531391154,MATCH-3872,way_1531391154,,موقف اتوبيس الشباب,Al Shabab Bus Terminal,30.2707739,31.4880443,bus,bus_station,unknown,,,PHY_01412,False,True,,Bus
+CAI-1dc67dafaab3c68e,OSM,OSM:way_1531391174,MATCH-3890,way_1531391174,,موقف العباسية (اتجاه شارع خليفة المأمون),Al Abasseya Terminal (Khalifa Al Mamoun St.),30.073957,31.2853632,bus,bus_station,unknown,,,PHY_01187,False,True,,Bus
+CAI-1fe7f7e673a44604,OSM,OSM:node_316638736,MATCH-1393,node_2208367177,Line 1,ثكنات المعادي,Thakanat El-Maadi,29.9528287,31.2634489,subway,stop_position,unknown,,,PHY_00905,False,True,,Metro
+CAI-1fe7f7e673a44604,OSM,OSM:node_316638736,MATCH-1393,node_316638736,,ثكنات المعادي,Thakanat El-Maadi,29.9528426,31.2634668,subway,station,unknown,,,PHY_00905,False,True,,Metro
+CAI-1fe7f7e673a44604,Wikipedia,Wikipedia:WIKI-ST-5f8895491723948b,MATCH-1393,WIKI-T1-R010,Line 1,ثكنات المعادي,Sakanat El-Maadi,29.95277778,31.26333333,subway,station_record,unknown,1992,year,,True,True,,Metro
+CAI-2003831aa5a23d88,OSM,OSM:way_1318994571,MATCH-3764,way_1318994571,,استاد القاهرة,Stadium,30.071565,31.317707,monorail,station,unknown,,,PHY_00334,False,True,,Monorail
+CAI-20fd9f4680fa2651,OSM,OSM:way_1536109529,MATCH-3929,way_1536109529,,موقف زهراء عين شمس,,30.1368603,31.3380167,bus,bus_station,unknown,,,PHY_01831,False,True,,Bus
+CAI-21607606eaa870f8,OSM,OSM:way_1319212822,MATCH-3770,way_1319212822,,,Sheikh Zayed,30.026928,31.0197767,monorail,station,unknown,,,PHY_00335,False,True,,Monorail
+CAI-218606e8b3762f4d,OSM,OSM:node_9164359294,MATCH-3511,node_1641694429,Line 2,كلية الزراعة,Koliet El-Zeraa,30.1137699,31.2487214,subway,stop_position,unknown,,,PHY_00787,False,True,,Metro
+CAI-218606e8b3762f4d,OSM,OSM:node_9164359294,MATCH-3511,node_9164359294,,كلية الزراعة,Koliet El-Zeraa,30.1137638,31.2487433,subway,station,unknown,,,PHY_00787,False,True,,Metro
+CAI-218606e8b3762f4d,Wikipedia,Wikipedia:WIKI-ST-7f63331cec9e40bd,MATCH-3511,WIKI-T2-R019,Line 2,كلية الزراعة,Kolleyyet El-Zeraa,30.11388889,31.24861111,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-21943ee058d06b88,OSM,OSM:node_5194348142,MATCH-1839,node_1235803733,Line 3,العباسية,Abbassia,30.0727635,31.284107,subway,stop_position,unknown,,,PHY_00354,False,True,,Metro
+CAI-21943ee058d06b88,OSM,OSM:node_5194348142,MATCH-1839,node_5194348142,,العباسية,Abbassia,30.0727858,31.2840893,subway,station,unknown,,,PHY_00354,False,True,,Metro
+CAI-22a61104e70479f8,OSM,OSM:way_28800674,MATCH-3982,way_28800674,,ميناء القاهرة البري - موقف الترجمان,Cairo Gateway Plaza - Turgoman Bus Station,30.0589642,31.237677,bus,bus_station,unknown,,,PHY_02243,False,True,,Bus
+CAI-24024398017727cf,OSM,OSM:way_1536109528,MATCH-3928,way_1536109528,,موقف العاشر مدينة نصر,,30.0459031,31.381803,bus,bus_station,unknown,,,PHY_02232,False,True,,Bus
+CAI-2458042b7a20ff3f,OSM,OSM:node_4794804325,MATCH-1712,node_4794804325,,,,29.9602248,31.2582206,bus,bus_station,unknown,,,PHY_01301,False,True,,Bus
+CAI-24f31c4b3f70b0c9,OSM,OSM:node_4567646293,MATCH-1697,node_4567646293,,الأمير,,30.1630638,31.3119124,bus,bus_station,unknown,,,PHY_01290,False,True,,Bus
+CAI-25df3dd6f97c7b2c,OSM,OSM:way_1531391106,MATCH-3835,way_1531391106,,موقف مسجد الروة بالعبور,Rawda Mosque Stop (Obour) - Stop Area,30.2418104,31.4817838,bus,bus_station,unknown,,,PHY_01926,False,True,,Bus
+CAI-25e5b43b17c76f4e,OSM,OSM:way_28822359,MATCH-3983,way_28822359,,موقف النزهة الجديدة (هيئة النقل العام),Al Nozha Al Gadida Terminal (CTA),30.1274533,31.3635465,bus,bus_station,unknown,,,PHY_02244,False,True,,Bus
+CAI-25f1ea0843449bd6,OSM,OSM:way_1531391148,MATCH-3868,way_1531391148,,موقف الوراق الجديد,Warraq Bus Terminal,30.1117057,31.2103427,bus,bus_station,unknown,,,PHY_00752,False,True,,Bus
+CAI-2604f696829c6c85,GeoNames,GeoNames:361150,MATCH-0032,361150,,حلمية الزيتون,Ḩilmīyah az Zaytūn,30.11416,31.3139,subway,station_record,unknown,,,,True,True,,Metro
+CAI-2604f696829c6c85,OSM,OSM:node_316643091,MATCH-0032,node_316643091,,حلمية الزيتون,Helmeyet Al-Zaitoun,30.1143455,31.3139,subway,station,unknown,,,PHY_01067,False,True,,Metro
+CAI-2604f696829c6c85,OSM,OSM:node_316643091,MATCH-0032,node_5349031071,Line 1,حلمية الزيتون,Helmeyet Al-Zaitoun,30.1143443,31.3138798,subway,stop_position,unknown,,,PHY_01067,False,True,,Metro
+CAI-2604f696829c6c85,Wikipedia,Wikipedia:WIKI-ST-8d03eca9a028fbb8,MATCH-0032,WIKI-T1-R030,Line 1,حلمية الزيتون,Helmeyet El-Zaitoun,30.11444444,31.31388889,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-26ed55bb48dcf369,OSM,OSM:node_11345823652,MATCH-0260,node_11345823652,,,,30.0849653,31.6425792,bus,bus_station,unknown,,,PHY_00169,False,True,,Bus
+CAI-2950b6bdf760cdb1,OSM,OSM:node_4472815135,MATCH-1685,node_4472815135,,محطة حافلات الصغيرة للترعة المريوطية,Maryotteya Canal minibus station,29.988841,31.1492855,bus,bus_station,unknown,,,PHY_01282,False,True,,Bus
+CAI-296a2f4ed34e3157,OSM,OSM:node_7294285085,MATCH-3074,node_7294285085,,بوابة 2,Gate 2,30.0228681,31.5023859,bus,bus_stop,unknown,,,PHY_01969,False,True,,Bus
+CAI-2a54ccc6f54abecf,OSM,OSM:node_10778469706,MATCH-0174,node_10778469706,,موقف حافلات,,30.0184652,31.7199328,bus,bus_stop,unknown,,,PHY_00096,False,True,,Bus
+CAI-2a738a30114c5ae7,OSM,OSM:node_7153613353,MATCH-3009,node_7153613353,,هليوبوليس,Heliopolis,30.1079599,31.3381815,subway,station,unknown,,,PHY_01939,False,True,,Metro
+CAI-2a738a30114c5ae7,OSM,OSM:node_7153613353,MATCH-3009,node_7302135248,Line 3,محطة مترو هليوبوليس,Heliopolis subway station,30.107963,31.3381049,subway,stop_position,unknown,,,PHY_01939,False,True,,Metro
+CAI-2a738a30114c5ae7,Wikipedia,Wikipedia:WIKI-ST-50de99b5e0666b53,MATCH-3009,WIKI-T3-R009,Line 3,ميدان هليوبوليس,Heliopolis Square,30.10805556,31.33805556,subway,station_record,unknown,2019,year,,True,True,,Metro
+CAI-2a7fa574f18f099b,OSM,OSM:way_1531391133,MATCH-3856,way_1531391133,,,6th District - 6th of October (Al Souq Al Qadeem),29.9308791,30.9169108,bus,bus_station,unknown,,,PHY_00243,False,True,,Bus
+CAI-2bc65ada686bb554,OSM,OSM:way_1231111106,MATCH-3738,way_1231111106,,,,30.0495866,31.232261,bus,bus_boarding_platform,unknown,,,PHY_02198,False,True,,Bus
+CAI-2c1c39bb1ed0f2d2,OSM,OSM:relation_16737797,MATCH-3633,relation_16737797,,موقف عبود,Aboud Station,30.1061624,31.2547881,bus,bus_station,unknown,,,PHY_00174,False,True,,Bus
+CAI-2c2973d6e2409bb7,OSM,OSM:node_316636980,MATCH-1390,node_316636980,,حلوان,Helwan,29.8488841,31.3342033,subway,station,unknown,,,PHY_01052,False,True,,Metro
+CAI-2c2973d6e2409bb7,OSM,OSM:node_316636980,MATCH-1390,node_3755981998,Line 1,حلوان,Helwan,29.8498844,31.3340772,subway,stop_position,unknown,,,PHY_01052,False,True,,Metro
+CAI-2c2973d6e2409bb7,Wikipedia,Wikipedia:WIKI-ST-28c19cd8be3ed3aa,MATCH-1390,WIKI-T1-R001,Line 1,حلوان,Helwan,29.84888889,31.33416667,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-2c73838bd7d7c81c,OSM,OSM:way_1434034112,MATCH-3798,way_1434034112,,الموقف الإقليمي الجديد,,30.3211367,31.7345752,bus,bus_station,unknown,,,PHY_02220,False,True,,Bus
+CAI-2c9f6b8e75a5c443,OSM,OSM:way_1531391131,MATCH-3854,way_1531391131,,موقف الزاوية الحمراء,Al Zawya Al Hamra,30.0954951,31.2667695,bus,bus_station,unknown,,,PHY_00505,False,True,,Bus
+CAI-2cd0aa5a3e1c789b,OSM,OSM:way_1319224028,MATCH-3775,way_1319224028,,جامعة الأهرام الكندية,Al-Ahram Canadian University,29.9370203,30.8838285,monorail,station,unknown,,,PHY_00339,False,True,,Monorail
+CAI-2d3f3c4ea4a192e9,OSM,OSM:node_14266999265,MATCH-1002,node_14266999265,,الموقف (مستشفى اوسيم),Al Mawqaf (Awsim Hospital),30.1217793,31.1412091,bus,bus_stop,unknown,,,PHY_00742,False,True,,Bus
+CAI-2dcc16f7654ef1af,OSM,OSM:node_13923164531,MATCH-0785,node_13923164531,,موقف تكاتك السلم الجديد ارض اللواء,,30.0589055,31.187983,bus,bus_stop,unknown,,,PHY_00577,False,True,,Bus
+CAI-2de9b28ff17fd244,OSM,OSM:way_1380451553,MATCH-3794,way_1380451553,,موقف السيدة عائشة,El Sayeda Aysha Station,30.0165234,31.2635718,bus,bus_station,unknown,,,PHY_02217,False,True,,Bus
+CAI-2df368a5312170f4,OSM,OSM:node_10099279485,MATCH-0093,node_10099279483,Line 3,صفاء حجازي,Safaa Hegazy,30.0623729,31.2225,subway,stop_position,unknown,,,PHY_00020,False,True,,Metro
+CAI-2df368a5312170f4,OSM,OSM:node_10099279485,MATCH-0093,node_10099279485,,صفاء حجازي,Safaa Hegazy,30.062404,31.2225161,subway,station,unknown,,,PHY_00020,False,True,,Metro
+CAI-2df368a5312170f4,Wikipedia,Wikipedia:WIKI-ST-49a59f1ae012864a,MATCH-0093,WIKI-T3-R022,Line 3,صفاء حجازي,Safaa Hegazy,30.0625,31.2225,subway,station_record,unknown,5 Oct 2022,day,,True,True,,Metro
+CAI-2df7a51c94bfc86f,OSM,OSM:node_8412126883,MATCH-3367,node_8412126883,,,,30.0867058,31.3205137,bus,bus_stop,unknown,,,PHY_02085,False,True,,Bus
+CAI-2e1acd13f88a5a0c,OSM,OSM:node_7235729887,MATCH-3059,node_7235729887,,سلم السلام,,30.1554062,31.408267,bus,bus_station,unknown,,,PHY_01960,False,True,,Bus
+CAI-2e9922a987768c37,OSM,OSM:node_5353444300,MATCH-1911,node_316643127,Line 1,المرج الجديدة,New El-Marg,30.1635067,31.3383759,subway,stop_position,unknown,,,PHY_01071,False,True,,Metro
+CAI-2e9922a987768c37,OSM,OSM:node_5353444300,MATCH-1911,node_5353444300,,المرج الجديدة,New El-Marg,30.1635097,31.338272,subway,station,unknown,,,PHY_01071,False,True,,Metro
+CAI-2e9922a987768c37,Wikipedia,Wikipedia:WIKI-ST-bcdd345a5424c1ef,MATCH-1911,WIKI-T1-R035,Line 1,المرج الجديدة,New El-Marg,30.16333333,31.33833333,subway,station_record,unknown,1999,year,,True,True,,Metro
+CAI-2ea4d29e5a1724d0,OSM,OSM:way_28830231,MATCH-3984,way_28830231,,موقف أوتوبيسات المظلات,El Mazallat bus station,30.1050175,31.2481021,bus,bus_station,unknown,,,PHY_02245,False,True,,Bus
+CAI-2f02260cfd1e4cf9,OSM,OSM:way_1531391171,MATCH-3887,way_1531391171,,,Nozha Al Gadeeda,30.129729,31.3612187,bus,bus_station,unknown,,,PHY_02142,False,True,,Bus
+CAI-3002c9db6adaf4c6,OSM,OSM:way_1531391134,MATCH-3857,way_1531391134,,موقف الفيوم,,29.9298197,30.9146194,bus,bus_station,unknown,,,PHY_02066,False,True,,Bus
+CAI-3052e6bb3d0cb3af,OSM,OSM:node_13923124464,MATCH-0782,node_13923124464,,موقف ارض اللواء الي المترو البحوث و الجيزه و بولاق الدكرور,,30.0551098,31.1908203,bus,bus_stop,unknown,,,PHY_00575,False,True,,Bus
+CAI-307c437b0fa72816,OSM,OSM:way_1531391092,MATCH-3821,way_1531391092,,الكنيسة (الكيان) - العاصمة الإدارية الجديدة,Church (Kayan) - New Administrative Capital,29.930606,31.6226083,bus,bus_station,unknown,,,PHY_02223,False,True,,Bus
+CAI-314c82342aa6925c,OSM,OSM:way_1531391159,MATCH-3877,way_1531391159,,موقف القلعة,Qalaa Bus Station,30.0296908,31.2578472,bus,bus_station,unknown,,,PHY_00190,False,True,,Bus
+CAI-31c0b8c812323d1b,OSM,OSM:node_12799901548,MATCH-0548,node_12799901548,,محطة الدائري,,30.0628856,31.1697833,monorail,station,unknown,,,PHY_00396,False,True,,Monorail
+CAI-31d7ed6853c55fa8,OSM,OSM:node_1099710910,MATCH-0219,node_1099710910,,,High Jet (Hurghada & Sharm el-Sheikh),30.0650292,31.2469461,bus,bus_station,unknown,,,PHY_00133,False,True,,Bus
+CAI-3302a641eafc64ae,OSM,OSM:way_1232415409,MATCH-3751,way_1232415409,,,Al-Andalus,30.0132417,31.5195659,monorail,station,unknown,,,PHY_00315,False,True,,Monorail
+CAI-3333a9c37439a74f,GeoNames,GeoNames:8357679,MATCH-0060,8357679,,الاوبرا,Al Awbrā,30.04197,31.22461,subway,station_record,unknown,,,,True,True,,Metro
+CAI-3333a9c37439a74f,OSM,OSM:node_316632961,MATCH-0060,node_316632961,,الأوبرا,Opera,30.0419584,31.2250592,subway,station,unknown,,,PHY_01046,False,True,,Metro
+CAI-3333a9c37439a74f,OSM,OSM:node_316632961,MATCH-0060,node_4979414360,Line 2,الأوبرا,Opera,30.0419889,31.2251976,subway,stop_position,unknown,,,PHY_01046,False,True,,Metro
+CAI-3333a9c37439a74f,Wikipedia,Wikipedia:WIKI-ST-25598d54f0c62d97,MATCH-0060,WIKI-T2-R009,Line 2,الأوبرا,Opera,30.04194444,31.22527778,subway,station_record,unknown,19 Apr 1999,day,,True,True,,Metro
+CAI-33a6dd4e88547341,OSM,OSM:way_1536109539,MATCH-3935,way_1536109539,,موقف روكسي,,30.0949586,31.3160268,bus,bus_station,unknown,,,PHY_01954,False,True,,Bus
+CAI-34227d41af4d0bc4,OSM,OSM:node_14097348974,MATCH-0973,node_14097348974,,مجمع رمسيس الخدمي,Ramses Service Complex,30.0616169,31.2437893,bus,bus_station,unknown,,,PHY_00719,False,True,,Bus
+CAI-344ae0d7a97e6071,OSM,OSM:node_4567702489,MATCH-1699,node_4567702489,,السقيلي,,30.1629891,31.3105647,bus,bus_stop,unknown,,,PHY_01292,False,True,,Bus
+CAI-3466d77c0c5db17a,OSM,OSM:node_577366433,MATCH-1981,node_577366433,,,,30.0432837,30.9682809,bus,bus_stop,unknown,,,PHY_01432,False,True,,Bus
+CAI-34a8707726934937,OSM,OSM:node_6485674821,MATCH-2480,node_6485674821,,المطحن (أوسيم),El Mat-han (Awsim),30.1219116,31.139477,bus,bus_stop,unknown,,,PHY_00740,False,True,,Bus
+CAI-34ab8e266b5ef7b2,OSM,OSM:node_7255002834,MATCH-3065,node_7255002834,,,,30.0938943,31.6354559,bus,bus_stop,unknown,,,PHY_01963,False,True,,Bus
+CAI-34bd1855e6eca428,OSM,OSM:way_1208206263,MATCH-3720,way_1208206263,,نقطة صعود الحافلات,Bus Embarkment Point,29.9875921,31.4425089,bus,bus_station,unknown,,,PHY_02192,False,True,,Bus
+CAI-352dd8124cd5331c,GeoNames,GeoNames:8357677,MATCH-0059,8357677,,العتبة,Al ‘Atabah,30.05248,31.24709,subway,station_record,unknown,,,,True,True,,Metro
+CAI-352dd8124cd5331c,OSM,OSM:node_5194348149,MATCH-0059,node_317755256,Line 2,العتبة,Attaba,30.0524072,31.246878,subway,stop_position,unknown,,,PHY_01102,False,True,,Metro
+CAI-352dd8124cd5331c,OSM,OSM:node_5194348149,MATCH-0059,node_5194348149,,العتبة,Attaba,30.0524299,31.246899,subway,station,unknown,,,PHY_01102,False,True,,Metro
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T2-R012,Line 2,العتبة,Attaba,30.0525,31.24694444,subway,station_record,unknown,1 Sep 1998,day,,True,True,,Metro
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T3-R019,Line 3,العتبة,Attaba,30.0525,31.24694444,subway,station_record,unknown,1 Sep 1998,day,,True,True,,Metro
+CAI-354292d73717b865,OSM,OSM:node_5194246947,MATCH-1829,node_316388053,Line 1,دار السلام,Dar Al-Salam,29.9819862,31.2421744,subway,stop_position,unknown,,,PHY_01035,False,True,,Metro
+CAI-354292d73717b865,OSM,OSM:node_5194246947,MATCH-1829,node_5194246947,,محطة مترو دار السلام,Dar Al-Salam Metro Station,29.98203,31.2422043,subway,station,unknown,,,PHY_01035,False,True,,Metro
+CAI-354292d73717b865,Wikipedia,Wikipedia:WIKI-ST-be0b14b00b84dadb,MATCH-1829,WIKI-T1-R013,Line 1,دار السلام,Dar El-Salam,29.98194444,31.24222222,subway,station_record,unknown,1988,year,,True,True,,Metro
+CAI-35ad963ea2a71dac,OSM,OSM:node_684536396,MATCH-2921,node_684536396,,,Terminal 3,30.1126698,31.3974336,bus,bus_stop,unknown,,,PHY_01898,False,True,,Bus
+CAI-367160a5bb68f8a5,OSM,OSM:node_484453609,MATCH-1714,node_484453609,,,,30.0588362,31.3103773,bus,bus_stop,unknown,,,PHY_01303,False,True,,Bus
+CAI-36f57066e263af75,OSM,OSM:node_8987141318,MATCH-3460,node_8987141318,,,356 bus to the Airport,30.0501308,31.233898,bus,bus_stop,unknown,,,PHY_00200,False,True,,Bus
+CAI-38650c62de9c050e,OSM,OSM:node_5265581821,MATCH-1873,node_5265581821,,المستقبل,Future,30.1605118,31.5627986,bus,bus_station,unknown,,,PHY_01382,False,True,,Bus
+CAI-38f803da3e7e0124,GeoNames,GeoNames:8134052,MATCH-0047,8134052,,المظلات,Al Maz̧allāt,30.10453,31.24596,subway,station_record,unknown,,,,True,True,,Metro
+CAI-38f803da3e7e0124,OSM,OSM:node_316635179,MATCH-0047,node_316635179,,المظلات,Al-Mezallat,30.1040913,31.2461248,subway,station,unknown,,,PHY_01051,False,True,,Metro
+CAI-38f803da3e7e0124,OSM,OSM:node_316635179,MATCH-0047,node_6288254841,Line 2,المظلات,Al-Mezallat,30.1040835,31.2461636,subway,stop_position,unknown,,,PHY_01051,False,True,,Metro
+CAI-38f803da3e7e0124,Wikipedia,Wikipedia:WIKI-ST-5dd6542b17a7cbad,MATCH-0047,WIKI-T2-R018,Line 2,المظلات,Mezallat,30.105,31.24666667,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-3903cc2fb5ae9de4,OSM,OSM:node_6340753685,MATCH-2169,node_6340753685,,موقف السلام الجديد,,30.1532595,31.4083432,bus,bus_station,unknown,,,PHY_01547,False,True,,Bus
+CAI-3a111be59d14a1fc,OSM,OSM:node_5344953911,MATCH-1887,node_316637584,Line 1,عين حلوان,Ain Helwan,29.8626458,31.3249899,subway,stop_position,unknown,,,PHY_01053,False,True,,Metro
+CAI-3a111be59d14a1fc,OSM,OSM:node_5344953911,MATCH-1887,node_5344953911,,عين حلوان,Ain Helwan,29.8626591,31.3250068,subway,station,unknown,,,PHY_01053,False,True,,Metro
+CAI-3a111be59d14a1fc,Wikipedia,Wikipedia:WIKI-ST-c11981ab9394d852,MATCH-1887,WIKI-T1-R002,Line 1,عين حلوان,Ain Helwan,29.86277778,31.325,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-3a398c1883252910,OSM,OSM:way_1536109489,MATCH-3901,way_1536109489,,,Dar As Salam Bus Stop,29.9840158,31.2382337,bus,bus_station,unknown,,,PHY_01276,False,True,,Bus
+CAI-3ac61cf9e0dc06f8,OSM,OSM:node_14201317431,MATCH-0994,node_14201317431,,,Minibus Station,29.9919914,31.2836606,bus,bus_station,unknown,,,PHY_00736,False,True,,Bus
+CAI-3ae2ed1f1cfedf8a,GeoNames,GeoNames:8357682,MATCH-0061,8357682,,ام المصريين,Umm al Mişrīyīn,30.00526,31.20807,subway,station_record,unknown,,,,True,True,,Metro
+CAI-3ae2ed1f1cfedf8a,OSM,OSM:node_316631605,MATCH-0061,node_316631605,,أم المصريين,Omm El Misryeen,30.0052084,31.2079638,subway,station,unknown,,,PHY_01043,False,True,,Metro
+CAI-3ae2ed1f1cfedf8a,OSM,OSM:node_316631605,MATCH-0061,node_4979416433,Line 2,أم المصريين,Omm El Misryeen,30.0051374,31.2079888,subway,stop_position,unknown,,,PHY_01043,False,True,,Metro
+CAI-3ae2ed1f1cfedf8a,Wikipedia,Wikipedia:WIKI-ST-accb7491cba64765,MATCH-0061,WIKI-T2-R003,Line 2,أم المصريين,Omm El-Masryeen,30.00527778,31.20805556,subway,station_record,unknown,8 Oct 2000,day,,True,True,,Metro
+CAI-3ba707dbc1d76a5d,OSM,OSM:node_2110350259,MATCH-1199,node_2110350259,,محطة مترو حدائق المعادى,Hadayeq El-Maadi Metro Station,29.9701006,31.2506712,subway,station,unknown,,,PHY_00894,False,True,,Metro
+CAI-3ba707dbc1d76a5d,OSM,OSM:node_2110350259,MATCH-1199,node_5348846066,Line 1,مترو حدائق المعادى,Hadayek El Maadi,29.9700863,31.2506475,subway,stop_position,unknown,,,PHY_00894,False,True,,Metro
+CAI-3ba707dbc1d76a5d,Wikipedia,Wikipedia:WIKI-ST-a63cbd2df68c5bf5,MATCH-1199,WIKI-T1-R012,Line 1,حدائق المعادي,Hadayek El-Maadi,29.97,31.25055556,subway,station_record,unknown,1992,year,,True,True,,Metro
+CAI-3c308134aa667f3e,OSM,OSM:way_1436679987,MATCH-3800,way_1436679987,,موقف 6 اكتوبر و الشيخ زايد,6th October & Sheikh Zayed Station,30.0145134,31.2090719,bus,bus_station,unknown,,,PHY_01288,False,True,,Bus
+CAI-3ddab34f4c0d825f,OSM,OSM:way_1232415415,MATCH-3756,node_12206732996,monorail:name:خط مونوريل شرق النيل,جيهان السادات,Jehan el Sadat,30.0392354,31.355478,monorail,stop_position,unknown,,,PHY_00327,False,True,,Monorail
+CAI-3ddab34f4c0d825f,OSM,OSM:way_1232415415,MATCH-3756,way_1232415415,,جيهان السادات,Jehan Sadat,30.0392157,31.3555064,monorail,station,unknown,,,PHY_00327,False,True,,Monorail
+CAI-3ef58912a6dbc3d1,OSM,OSM:way_1531391096,MATCH-3825,way_1531391096,,دولسي,Dolce,29.9357659,30.9246535,bus,bus_station,unknown,,,PHY_01607,False,True,,Bus
+CAI-4091cce630055077,OSM,OSM:way_1319214387,MATCH-3771,way_1319214387,,,Nile University,30.0091477,30.9859886,monorail,station,unknown,,,PHY_00336,False,True,,Monorail
+CAI-4106b469cf8a51a1,OSM,OSM:node_13764384338,MATCH-0670,node_13764384338,,,El-Mosher Tantawy BRT,30.0147774,31.4005937,bus,bus_station,unknown,,,PHY_00488,False,True,,Bus
+CAI-419ad9e67b0ae064,OSM,OSM:node_11345823650,MATCH-0258,node_11345823650,,,,30.085028,31.6424187,bus,bus_station,unknown,,,PHY_00167,False,True,,Bus
+CAI-41bbd26f7bdc3168,OSM,OSM:way_1531391144,MATCH-3864,way_1531391144,,موقف الحي السابع,7th District Bus Stopping Area,30.0434858,31.3291725,bus,bus_station,unknown,,,PHY_00985,False,True,,Bus
+CAI-420d52b5f1174ecd,OSM,OSM:relation_18095189,MATCH-3635,relation_18095189,,,Al-Nafoura,30.0270114,31.5331509,monorail,station,unknown,,,PHY_00314,False,True,,Monorail
+CAI-426f75283dc64883,OSM,OSM:way_1414257449,MATCH-3797,way_1414257449,,موقف ميكروباص هايبر - الشيخ زايد,Hypter One Microbus Station,30.028858,31.0215489,bus,bus_station,unknown,,,PHY_00024,False,True,,Bus
+CAI-42ef280be9e24e71,OSM,OSM:node_10684943905,MATCH-0155,node_10684943905,,جراش المانسترلي,,30.0002905,31.206024,bus,bus_stop,unknown,,,PHY_00082,False,True,,Bus
+CAI-439b2966a7bf93c3,OSM,OSM:way_1531391130,MATCH-3853,way_1531391130,,موقف الملوك,Al Muluk,29.9427317,30.9195439,bus,bus_station,unknown,,,PHY_00246,False,True,,Bus
+CAI-43c69e02fa47192b,OSM,OSM:node_5194348141,MATCH-1838,node_1654760303,Line 3,أرض المعارض,Cairo Fairground,30.0733161,31.3011546,subway,stop_position,unknown,,,PHY_00796,False,True,,Metro
+CAI-43c69e02fa47192b,OSM,OSM:node_5194348141,MATCH-1838,node_5194348141,,أرض المعارض,Cairo Fairground,30.073329,31.3011479,subway,station,unknown,,,PHY_00796,False,True,,Metro
+CAI-43c69e02fa47192b,Wikipedia,Wikipedia:WIKI-ST-3eacc173d0f6c046,MATCH-1838,WIKI-T3-R014,Line 3,أرض المعارض,Fair Zone,30.07333333,31.30111111,subway,station_record,unknown,2014,year,,True,True,,Metro
+CAI-4468003774b3a0e0,OSM,OSM:node_10099279472,MATCH-0092,node_10099279471,Line 3,ماسبيرو,Masbero,30.0554716,31.2322064,subway,stop_position,unknown,,,PHY_00019,False,True,,Metro
+CAI-4468003774b3a0e0,OSM,OSM:node_10099279472,MATCH-0092,node_10099279472,,ماسبيرو,Masbero,30.0554909,31.2322096,subway,station,unknown,,,PHY_00019,False,True,,Metro
+CAI-4468003774b3a0e0,Wikipedia,Wikipedia:WIKI-ST-95eec313a4e58e3e,MATCH-0092,WIKI-T3-R021,Line 3,ماسبيرو,Maspero,30.05555556,31.23222222,subway,station_record,unknown,5 Oct 2022,day,,True,True,,Metro
+CAI-456512bfe3a666a4,OSM,OSM:way_1531391179,MATCH-3894,way_1531391179,,,Daewoo,29.9203931,30.889004,bus,bus_station,unknown,,,PHY_01722,False,True,,Bus
+CAI-4574b71335fcb0ec,OSM,OSM:node_6083379686,MATCH-2014,node_6083379686,,,Blue Bus,30.0172758,31.3898862,bus,bus_stop,unknown,,,PHY_01448,False,True,,Bus
+CAI-4604654ee38933b9,OSM,OSM:node_13326437802,MATCH-0609,node_13326437802,,موقف المنيب (العياط),Al Mounib Bus Station (Al Ayat),29.9865588,31.2099634,bus,bus_station,unknown,,,PHY_00438,False,True,,Bus
+CAI-46138d7ac375b4ba,OSM,OSM:way_1531391140,MATCH-3861,way_1531391140,,موقف ميدان الحرية,Al Horreya Square,29.9595367,31.2539966,bus,bus_station,unknown,,,PHY_01808,False,True,,Bus
+CAI-46c17e1127d1fbca,OSM,OSM:way_1232415406,MATCH-3749,way_1232415406,,الفتاح العليم,Al-Fattah Al-Aleem,30.0247149,31.5988249,monorail,station,unknown,,,PHY_00312,False,True,,Monorail
+CAI-46e12f0808b7555c,OSM,OSM:way_1531391158,MATCH-3876,way_1531391158,,,Industrial Zone 3,29.9297721,30.8922493,bus,bus_station,unknown,,,PHY_00255,False,True,,Bus
+CAI-4759bffdd5890625,OSM,OSM:node_4674898190,MATCH-1707,node_4674898190,,,k21,30.0866114,30.880069,bus,bus_station,unknown,,,PHY_01298,False,True,,Bus
+CAI-476e27841f094dd0,OSM,OSM:way_1531391128,MATCH-3852,way_1531391128,,,Saqr Quraish (Nasr Rd._,29.9857156,31.2885635,bus,bus_station,unknown,,,PHY_00643,False,True,,Bus
+CAI-47bdd1300a67e015,OSM,OSM:way_1531391125,MATCH-3850,way_1531391125,,موقف بدر (الشيخ زايد),Badr (Sheikh Zayed) Terminal,30.055212,30.9593549,bus,bus_station,unknown,,,PHY_01409,False,True,,Bus
+CAI-48113c78d0e2b3e3,OSM,OSM:way_1536109497,MATCH-3907,way_1536109497,,,,30.016319,31.2114061,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-49452f1eedf46976,OSM,OSM:way_1227327402,MATCH-3736,way_1227327402,,,,30.0501493,31.2337188,bus,bus_boarding_platform,unknown,,,PHY_00200,False,True,,Bus
+CAI-4955e1522dbb9c9f,OSM,OSM:node_11345823653,MATCH-0261,node_11345823653,,,,30.0849336,31.6426603,bus,bus_station,unknown,,,PHY_00170,False,True,,Bus
+CAI-4a86f2b49dfb223c,OSM,OSM:way_1226186961,MATCH-3729,way_1226186961,,,,30.0644072,31.2457394,bus,bus_boarding_platform,unknown,,,PHY_00718,False,True,,Bus
+CAI-4ab32f32ff90b6a8,OSM,OSM:way_1319210022,MATCH-3769,way_1319210022,,,Alexandria Desert Road,30.0467722,31.0542393,monorail,station,unknown,,,PHY_00267,False,True,,Monorail
+CAI-4c29c6b8519add7d,OSM,OSM:way_570459265,MATCH-3997,way_570459265,,محطة أتوبيس الزاوية الحمراء,Al Zawya Al Hamra Bus Terminal,30.0985304,31.2625115,bus,bus_station,unknown,,,PHY_01411,False,True,,Bus
+CAI-4c64a530d9801cda,OSM,OSM:way_1536109504,MATCH-3914,way_1536109504,,,,30.0161113,31.2114491,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-4c96e6b31f9d9093,OSM,OSM:way_1531391098,MATCH-3827,way_1531391098,,مدخل الشباب,,29.9864636,31.418407,bus,bus_station,unknown,,,PHY_01630,False,True,,Bus
+CAI-4ec952f510c5ee3c,OSM,OSM:way_1223146766,MATCH-3727,way_1223146766,,,,30.0850578,31.6424247,bus,bus_station,unknown,,,PHY_02196,False,True,,Bus
+CAI-4fd67b3a8890840a,OSM,OSM:way_1536109498,MATCH-3908,way_1536109498,,,,30.0161977,31.2113469,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-5183776cd00b97b8,OSM,OSM:way_1531391132,MATCH-3855,way_1531391132,,موقف الرحاب بوابة ٦,Rehab Gate 6 Bus Stopping Area,30.053063,31.4902115,bus,bus_station,unknown,,,PHY_01544,False,True,,Bus
+CAI-51cff959afe12e7f,OSM,OSM:node_14106859487,MATCH-0976,node_14106859487,,مجمع مواقف النقل الجماعي الف مسكن,Alf Maskan Public Transportation Terminal Complex,30.1208103,31.3425826,bus,bus_station,unknown,,,PHY_00722,False,True,,Bus
+CAI-51d6e3a506ac358b,OSM,OSM:node_1098048879,MATCH-0216,node_1098048879,,أير مول,Air Mall,30.1254015,31.40414,bus,bus_stop,unknown,,,PHY_00130,False,True,,Bus
+CAI-52f5d55a72be27e9,OSM,OSM:way_1536109532,MATCH-3931,way_1536109532,,موقف قسم المرج,,30.1495175,31.3410474,bus,bus_station,unknown,,,PHY_01669,False,True,,Bus
+CAI-5358fdc1db3a09b2,OSM,OSM:way_1531391142,MATCH-3862,way_1531391142,,موقف ميدان الساعة,Al Sa'a Sq. Bus Stopping Area,30.0700931,31.3385392,bus,bus_station,unknown,,,PHY_01399,False,True,,Bus
+CAI-5437633ff5992f2d,OSM,OSM:node_5194348153,MATCH-1845,node_1654760266,Line 3,الإستاد,Stadium,30.0729378,31.3174037,subway,stop_position,unknown,,,PHY_00795,False,True,,Metro
+CAI-5437633ff5992f2d,OSM,OSM:node_5194348153,MATCH-1845,node_5194348153,,الإستاد,Stadium,30.072948,31.3173959,subway,station,unknown,,,PHY_00795,False,True,,Metro
+CAI-5437633ff5992f2d,Wikipedia,Wikipedia:WIKI-ST-53333abc31d50915,MATCH-1845,WIKI-T3-R013,Line 3,الإستاد,Stadium,30.07305556,31.3175,subway,station_record,unknown,2014,year,,True,True,,Metro
+CAI-54760ae0a200bd4a,OSM,OSM:way_1232460463,MATCH-3758,way_1232460463,,موقف الحصري,Al Hossary Terminal,29.9684867,30.9488943,bus,bus_station,unknown,,,PHY_00233,False,True,,Bus
+CAI-558982e4362ecc1b,OSM,OSM:node_12813626020,MATCH-0552,node_12813626020,,,,30.0592238,31.1877505,bus,bus_stop,unknown,,,PHY_00398,False,True,,Bus
+CAI-55bc512d75543f29,OSM,OSM:node_7984340761,MATCH-3277,node_5287067161,monorail:name:minimetro,,TB2 & TB3,30.1122355,31.3984052,monorail,stop_position,unknown,,,PHY_01384,False,True,,Monorail
+CAI-55bc512d75543f29,OSM,OSM:node_7984340761,MATCH-3277,node_7984340761,,,TB2 & TB3,30.1121924,31.3984162,monorail,station,unknown,,,PHY_01384,False,True,,Monorail
+CAI-55c66ee80650e303,OSM,OSM:node_5216248042,MATCH-1864,node_5216248042,,,Panorama,29.9730012,31.1196261,bus,bus_stop,unknown,,,PHY_01377,False,True,,Bus
+CAI-56b90a65ffc8ee45,OSM,OSM:way_1318986789,MATCH-3760,node_12206833925,monorail:name:خط مونوريل شرق النيل,المشير احمد اسماعيل,El Musheer Ahmed Ismail,30.045452,31.3463929,monorail,stop_position,unknown,,,PHY_00332,False,True,,Monorail
+CAI-56b90a65ffc8ee45,OSM,OSM:way_1318986789,MATCH-3760,way_1318986789,,المشير احمد اسماعيل,El Musheer Ahmed Ismail,30.0454824,31.3463944,monorail,station,unknown,,,PHY_00332,False,True,,Monorail
+CAI-56db6e2ecaf8e75f,OSM,OSM:way_1531391113,MATCH-3841,way_1531391113,,,Isaaf,30.0538137,31.237943,bus,bus_station,unknown,,,PHY_00890,False,True,,Bus
+CAI-579befdd3d62f417,GeoNames,GeoNames:8357707,MATCH-0065,8357707,,البحوث,Al Buḩūth,30.03571,31.20043,subway,station_record,unknown,,,,True,True,,Metro
+CAI-579befdd3d62f417,OSM,OSM:node_316632871,MATCH-0065,node_316632871,,البحوث,Behooth,30.0357796,31.2003443,subway,station,unknown,,,PHY_01044,False,True,,Metro
+CAI-579befdd3d62f417,OSM,OSM:node_316632871,MATCH-0065,node_5355866946,Line 2,البحوث,Behooth,30.0357856,31.200307,subway,stop_position,unknown,,,PHY_01044,False,True,,Metro
+CAI-579befdd3d62f417,Wikipedia,Wikipedia:WIKI-ST-73405b7607b4d168,MATCH-0065,WIKI-T2-R007,Line 2,البحوث,El Bohoth,30.03583333,31.20027778,subway,station_record,unknown,19 Apr 1999,day,,True,True,,Metro
+CAI-58264866fbc308de,OSM,OSM:node_5290573521,MATCH-1876,node_5290573521,,,Minibus to Ramses Train Station,29.9884865,31.1395615,bus,bus_stop,unknown,,,PHY_01385,False,True,,Bus
+CAI-584ce3f965ca9517,Wikipedia,Wikipedia:WIKI-ST-296a4faf0ef7497e,MATCH-4008,WIKI-T3-R015,Line 3,العباسية,Abbassia,30.06972222,31.28083333,subway,station_record,unknown,2012,year,,False,True,,Metro
+CAI-5928cde90f36546b,OSM,OSM:node_14128640849,MATCH-0983,node_14128640849,,موقف المنيب,Al Mounib,29.983803,31.2126252,bus,bus_station,unknown,,,PHY_00728,False,True,,Bus
+CAI-5986f27d14ee0a22,OSM,OSM:node_11495611079,MATCH-0324,node_11495611079,,السودان,Sudan,30.0697816,31.2053352,subway,station,unknown,,,PHY_00220,False,True,,Metro
+CAI-5986f27d14ee0a22,OSM,OSM:node_11495611079,MATCH-0324,node_11495611080,Line 3,,Sudan,30.069761,31.2053286,subway,stop_position,unknown,,,PHY_00220,False,True,,Metro
+CAI-5986f27d14ee0a22,Wikipedia,Wikipedia:WIKI-ST-a38f7935d34d7470,MATCH-0324,WIKI-T3-R024,Line 3,السودان,Sudan,30.06972222,31.20527778,subway,station_record,unknown,1 Jan 2024,day,,True,True,,Metro
+CAI-5bfd0cc0e9f3855e,GeoNames,GeoNames:8594184,MATCH-0069,8594184,,جامعة القاهرة,Jāmi‘at al Qāhirah,30.0258,31.20155,subway,station_record,unknown,,,,True,True,,Metro
+CAI-5bfd0cc0e9f3855e,OSM,OSM:node_9162042095,MATCH-0069,node_316632489,Line 2,جامعة القاهرة,Cairo University,30.0259912,31.2011889,subway,stop_position,unknown,,,PHY_00286,False,True,,Metro
+CAI-5bfd0cc0e9f3855e,OSM,OSM:node_9162042095,MATCH-0069,node_9162042095,,جامعة القاهرة,Cairo University,30.0259937,31.2012032,subway,station,unknown,,,PHY_00286,False,True,,Metro
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T2-R006,Line 2,جامعة القاهرة,Cairo University,30.02611111,31.20111111,subway,station_record,unknown,19 Apr 1999,day,,True,True,,Metro
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T3-R034,Line 3,جامعة القاهرة,Cairo University,30.02611111,31.20111111,subway,station_record,unknown,19 Apr 1999,day,,True,True,,Metro
+CAI-5c182b02722e9c81,OSM,OSM:node_11410733472,MATCH-0278,node_11410733472,,ميان ال290 فدان,,29.8585466,31.4170651,bus,bus_station,unknown,,,PHY_00186,False,True,,Bus
+CAI-5c183175e212943b,OSM,OSM:node_6481114894,MATCH-2477,node_6481114894,,أوسيم,Awsim,30.1253034,31.1340289,bus,bus_stop,unknown,,,PHY_01163,False,True,,Bus
+CAI-5c793320c0819dea,OSM,OSM:way_1525633726,MATCH-3820,way_1525633726,,,,30.0241049,31.2634868,bus,bus_station,unknown,,,PHY_02222,False,True,,Bus
+CAI-5c8f2779eb5ab83f,OSM,OSM:way_1531391111,MATCH-3839,way_1531391111,,,Nahda City,30.1708862,31.4388789,bus,bus_station,unknown,,,PHY_01843,False,True,,Bus
+CAI-5e7683868075ad57,OSM,OSM:way_1232415410,MATCH-3752,way_1232415410,,,American University,30.0253517,31.4906729,monorail,station,unknown,,,PHY_00324,False,True,,Monorail
+CAI-5e88914c63c724eb,OSM,OSM:way_244362451,MATCH-3980,way_244362451,,موقف الفيوم,Al Fayoum parking,29.9299728,30.9144743,bus,station,unknown,,,PHY_02066,False,True,,Bus
+CAI-5f000d12f08ab52d,OSM,OSM:way_1536109493,MATCH-3903,way_1536109493,,موقف بيجام للنقل العام,,30.1331615,31.2466263,bus,bus_station,unknown,,,PHY_01646,False,True,,Bus
+CAI-5f02b9000a9f5d7c,OSM,OSM:node_3232969796,MATCH-1466,node_3232969796,,موقف الترجمان,Turgoman Bus Station,30.058162,31.2382295,bus,bus_station,unknown,,,PHY_01128,False,True,,Bus
+CAI-5f8b2ed7ebc988b8,OSM,OSM:node_12250337774,MATCH-0486,node_12206762833,monorail:name:خط مونوريل شرق النيل,المشير طنطاوي,Moushir Tantawi,30.0191612,31.3833071,monorail,stop_position,unknown,,,PHY_00329,False,True,,Monorail
+CAI-5f8b2ed7ebc988b8,OSM,OSM:node_12250337774,MATCH-0486,node_12250337774,,المشير طنطاوي,Moushir Tantawi,30.0192072,31.3833207,monorail,station,unknown,,,PHY_00329,False,True,,Monorail
+CAI-6061766b2fceada2,OSM,OSM:way_1531391118,MATCH-3844,way_1531391118,,,Abou Al Reesh,30.0293434,31.2352852,bus,bus_station,unknown,,,PHY_00152,False,True,,Bus
+CAI-60af37e9b2e99b8c,OSM,OSM:way_1536109490,MATCH-3902,way_1536109490,,موقف الجيزة و الملك الصالح بدار السلام,,29.9846166,31.2423805,bus,bus_station,unknown,,,PHY_01796,False,True,,Bus
+CAI-610bc8418ec09918,OSM,OSM:node_5194348146,MATCH-1841,node_1235803722,Line 3,باب الشعرية,Bab el Shaaria,30.0537014,31.2558868,subway,stop_position,unknown,,,PHY_00351,False,True,,Metro
+CAI-610bc8418ec09918,OSM,OSM:node_5194348146,MATCH-1841,node_5194348146,,باب الشعرية,Bab el Shaaria,30.0537108,31.255875,subway,station,unknown,,,PHY_00351,False,True,,Metro
+CAI-610bc8418ec09918,Wikipedia,Wikipedia:WIKI-ST-2eece25017ee2da8,MATCH-1841,WIKI-T3-R018,Line 3,باب الشعرية,Bab El Shaaria,30.05388889,31.25611111,subway,station_record,unknown,2012,year,,True,True,,Metro
+CAI-61f60df72879482c,OSM,OSM:node_11345823654,MATCH-0262,node_11345823654,,,,30.0848998,31.6427468,bus,bus_station,unknown,,,PHY_00171,False,True,,Bus
+CAI-6369b274b42b86b0,OSM,OSM:node_9159388952,MATCH-3506,node_7559190677,Line 3,هشام بركات‎,Hesham Barakat,30.1309896,31.373079,subway,stop_position,unknown,,,PHY_01975,False,True,,Metro
+CAI-6369b274b42b86b0,OSM,OSM:node_9159388952,MATCH-3506,node_9159388952,,هشام بركات‎,Hesham Barakat,30.1309653,31.3730901,subway,station,unknown,,,PHY_01975,False,True,,Metro
+CAI-6369b274b42b86b0,Wikipedia,Wikipedia:WIKI-ST-89d4fc2cb970a15d,MATCH-3506,WIKI-T3-R005,Line 3,هشام بركات,Hesham Barakat,30.13111111,31.37277778,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-63dd49c758d08696,OSM,OSM:node_12343784336,MATCH-0495,node_12343784336,,,,29.8396595,31.3144133,bus,bus_stop,unknown,,,PHY_00349,False,True,,Bus
+CAI-64b544cafe58ce95,OSM,OSM:node_14124974152,MATCH-0978,node_14124974152,,موقف ١٢٥ زهراء مدينه نصر,,30.0519195,31.4016448,bus,bus_station,unknown,,,PHY_00293,False,True,,Bus
+CAI-6508a6e898d3499c,OSM,OSM:way_1232376776,MATCH-3743,way_1232376776,,شركة شرق الدلتا للنقل والسياحة,East Delta Transport and Tourism Company,30.0907518,31.4432525,bus,bus_station,unknown,,,PHY_02199,False,True,,Bus
+CAI-65a48b4dc91079c8,OSM,OSM:way_1210062064,MATCH-3722,way_1210062064,,,,30.2942591,31.7448888,bus,bus_station,unknown,,,PHY_02193,False,True,,Bus
+CAI-661a3b23c9969c2c,OSM,OSM:node_10099279487,MATCH-0094,node_10099279486,Line 3,الکيت کات,Kit-kat,30.0667647,31.2129696,subway,stop_position,unknown,,,PHY_00021,False,True,,Metro
+CAI-661a3b23c9969c2c,OSM,OSM:node_10099279487,MATCH-0094,node_10099279487,,الکيت کات,Kit-kat,30.0667936,31.2129901,subway,station,unknown,,,PHY_00021,False,True,,Metro
+CAI-661a3b23c9969c2c,Wikipedia,Wikipedia:WIKI-ST-e871d8db57b19402,MATCH-0094,WIKI-T3-R023,Line 3,الكيت كات,Kit Kat,30.06666667,31.21305556,subway,station_record,unknown,5 Oct 2022,day,,True,True,,Metro
+CAI-665c9dd283cbfd0e,OSM,OSM:way_1442096117,MATCH-3801,way_1442096117,,,Adly Mansour BRT Station,30.1480581,31.4199754,bus,bus_station,unknown,,,PHY_00424,False,True,,Bus
+CAI-6747d792e90abe51,OSM,OSM:node_12250242530,MATCH-0483,node_12204326294,monorail:name:خط مونوريل شرق النيل,مسجد مصر,Misr Mosque,29.9952755,31.7500573,monorail,stop_position,unknown,,,PHY_00305,False,True,,Monorail
+CAI-6747d792e90abe51,OSM,OSM:node_12250242530,MATCH-0483,node_12250242530,,مسجد مصر,Misr Mosque,29.9953102,31.750102,monorail,station,unknown,,,PHY_00305,False,True,,Monorail
+CAI-68b26c88e32de85a,OSM,OSM:node_10308012509,MATCH-0112,node_10308012509,,,,30.0090707,31.2002517,bus,bus_stop,unknown,,,PHY_00040,False,True,,Bus
+CAI-68dacf4c909b3c43,OSM,OSM:node_7034033785,MATCH-2965,node_7034033785,,,Nahda Square,30.0282173,31.2163408,bus,bus_station,unknown,,,PHY_00949,False,True,,Bus
+CAI-69e4c1ebc891bca3,OSM,OSM:way_1531391122,MATCH-3848,way_1531391122,,موقف مستشفي الشيخ زايد العام,Sheikh Zayed General Hospital,30.0406298,31.0082442,bus,bus_station,unknown,,,PHY_01417,False,True,,Bus
+CAI-6a353d6d35aafde4,OSM,OSM:node_13336039902,MATCH-0615,node_13336039902,,,minibuses,29.9348765,31.165917,bus,bus_station,unknown,,,PHY_00444,False,True,,Bus
+CAI-6b026a123cbecb19,OSM,OSM:node_9159388948,MATCH-3502,node_7559190648,Line 3,عدلى منصور,Adly Mansour,30.1469763,31.4215953,subway,stop_position,unknown,,,PHY_01971,False,True,,Metro
+CAI-6b026a123cbecb19,OSM,OSM:node_9159388948,MATCH-3502,node_9159388948,,عدلى منصور,Adly Mansour,30.1470316,31.4215168,subway,station,unknown,,,PHY_01971,False,True,,Metro
+CAI-6b026a123cbecb19,Wikipedia,Wikipedia:WIKI-ST-5b6d8c7b7ec3e919,MATCH-3502,WIKI-T3-R001,Line 3,عدلي منصور,Adly Mansour,30.14694444,31.42138889,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-6b05e9e72dfdb68e,OSM,OSM:node_12250242514,MATCH-0482,node_12204710521,monorail:name:خط مونوريل شرق النيل,حي المال والاعمال,Central Business District,30.0172514,31.6891476,monorail,stop_position,unknown,,,PHY_00311,False,True,,Monorail
+CAI-6b05e9e72dfdb68e,OSM,OSM:node_12250242514,MATCH-0482,node_12250242514,,حي المال والأعمال,Central Business District,30.0172912,31.6891649,monorail,station,unknown,,,PHY_00311,False,True,,Monorail
+CAI-6b451158b33390eb,OSM,OSM:way_1536109510,MATCH-3920,way_1536109510,,موقف مترو جامعة القاهرة,,30.0254098,31.2016953,bus,bus_station,unknown,,,PHY_00779,False,True,,Bus
+CAI-6c246c0fd9c1c6f9,OSM,OSM:way_1017502609,MATCH-3637,way_1017502609,,,,30.0302312,31.1879586,bus,bus_boarding_platform,unknown,,,PHY_02173,False,True,,Bus
+CAI-6d0f2fa36a5de743,OSM,OSM:node_14029630797,MATCH-0963,node_14029630797,,محطة نقل ركاب,,30.0701989,31.520401,bus,bus_stop,unknown,,,PHY_00709,False,True,,Bus
+CAI-6d659dfffc04514f,OSM,OSM:node_14128347162,MATCH-0980,node_14128347162,,موقف المنيب (التجمع الخامس),Al Mounib (Al Tagamoa al Khames),29.9854005,31.2137332,bus,bus_station,unknown,,,PHY_00725,False,True,,Bus
+CAI-6dc86d61b871d8d9,OSM,OSM:node_7241951285,MATCH-3061,node_7241951285,,موقف الدير والعرب بشبين القناطر,,30.3141767,31.3135303,bus,bus_stop,unknown,,,PHY_01961,False,True,,Bus
+CAI-6e0088c49eb8d92a,OSM,OSM:node_11432080927,MATCH-0299,node_11432080927,,,,30.0500637,31.233941,bus,bus_stop,unknown,,,PHY_00200,False,True,,Bus
+CAI-6ee04eb2e82c12fc,OSM,OSM:node_11926706145,MATCH-0404,node_11926706145,,جامعة القاهرة,Cairo University,30.0249004,31.2013603,subway,station,unknown,,,PHY_00286,True,True,,Metro
+CAI-6ee04eb2e82c12fc,OSM,OSM:node_11926706145,MATCH-0404,node_11926706152,Line 3,جامعة القاهرة,Cairo University,30.0249062,31.2013811,subway,stop_position,unknown,,,PHY_00286,True,True,,Metro
+CAI-6f79b755f17993f8,OSM,OSM:node_6724838386,MATCH-2823,node_6724838386,,محطة باص B11,B11 Bus Stop,30.075386,31.6575983,bus,bus_stop,unknown,,,PHY_01857,False,True,,Bus
+CAI-6fca337063969731,OSM,OSM:way_1552795642,MATCH-3943,way_1552795642,,موقف السيدة عائشة,,30.0244194,31.2571791,bus,bus_station,unknown,,,PHY_01017,False,True,,Bus
+CAI-6fe316866890f2c7,OSM,OSM:node_775853870,MATCH-3118,node_775853870,,,,30.0306375,31.0225958,bus,bus_stop,unknown,,,PHY_01996,False,True,,Bus
+CAI-7006abfd8ce0621a,OSM,OSM:way_1226186966,MATCH-3733,way_1226186966,,,,30.0646185,31.2462679,bus,bus_boarding_platform,unknown,,,PHY_00718,False,True,,Bus
+CAI-70c4170c0728ad65,OSM,OSM:way_1319205423,MATCH-3767,way_1319205423,,,Mariouteya,30.0654816,31.1311083,monorail,station,unknown,,,PHY_00266,False,True,,Monorail
+CAI-70dc7343ca5f574b,OSM,OSM:node_5070576421,MATCH-1777,node_5070576421,,موقف المنيب (الصعيد),Al Mounib (Upper Egypt),29.9864037,31.2139372,bus,bus_station,unknown,,,PHY_01324,False,True,,Bus
+CAI-718d7c05c0a48788,OSM,OSM:way_1536109531,MATCH-3930,way_1536109531,,موقف اللوتس,,30.0270736,31.4993147,bus,bus_station,unknown,,,PHY_00304,False,True,,Bus
+CAI-71941beadca1eed2,OSM,OSM:relation_16822065,MATCH-3634,relation_16822065,,موقف عبد المنعم رياض,Abd El Moniem Riad Station,30.0497091,31.2328896,bus,bus_station,unknown,,,PHY_02172,False,True,,Bus
+CAI-71a6d70723122345,OSM,OSM:node_13764454107,MATCH-0672,node_13764454107,,,,30.0552383,31.4122095,bus,bus_stop,unknown,,,PHY_00490,False,True,,Bus
+CAI-7320e12ccb852671,OSM,OSM:node_14097786341,MATCH-0974,node_14097786341,,موقف المؤسسة,Al Mo'asasa,30.1213939,31.2450954,bus,bus_station,unknown,,,PHY_00720,False,True,,Bus
+CAI-74424cbc978b5285,OSM,OSM:way_1232415411,MATCH-3753,node_12206666397,monorail:name:خط مونوريل شرق النيل,النرجس,El Narges,30.0255253,31.459916,monorail,stop_position,unknown,,,PHY_00325,False,True,,Monorail
+CAI-74424cbc978b5285,OSM,OSM:way_1232415411,MATCH-3753,way_1232415411,,النرجس,El Narges,30.0254902,31.459874,monorail,station,unknown,,,PHY_00325,False,True,,Monorail
+CAI-74a57d5970a30f54,OSM,OSM:node_5194246950,MATCH-1832,node_493207780,Line 1,الزهراء,Al-Zahraa,29.9954263,31.2313392,subway,stop_position,unknown,,,PHY_01309,False,True,,Metro
+CAI-74a57d5970a30f54,OSM,OSM:node_5194246950,MATCH-1832,node_5194246950,,محطة مترو الزهراء,Al-Zahraa,29.9954381,31.2313586,subway,station,unknown,,,PHY_01309,False,True,,Metro
+CAI-74a57d5970a30f54,Wikipedia,Wikipedia:WIKI-ST-62ad046b6e797cfc,MATCH-1832,WIKI-T1-R014,Line 1,الزهراء,El-Zahraa',29.99527778,31.23166667,subway,station_record,unknown,1997,year,,True,True,,Metro
+CAI-750839c4d0fecd26,OSM,OSM:way_1318991494,MATCH-3763,way_1318991494,,هشام بركات,Hesham Barakat,30.063482,31.321839,monorail,station,unknown,,,PHY_00477,False,True,,Monorail
+CAI-76ff58ea6099c1aa,OSM,OSM:node_14084549504,MATCH-0970,node_14084549504,,موقف سوزوكي,Suzuki,30.0259014,31.475182,bus,bus_station,unknown,,,PHY_00716,False,True,,Bus
+CAI-77200f9ec50ee211,OSM,OSM:node_9937805722,MATCH-3629,node_9937805722,,,,30.0495195,31.2328754,bus,bus_station,unknown,,,PHY_02169,False,True,,Bus
+CAI-773d3d92b9a27d62,OSM,OSM:node_14084430757,MATCH-0969,node_14084430757,,موقف سوزوكي,Suzuki,30.053632,31.4149755,bus,bus_station,unknown,,,PHY_00715,False,True,,Bus
+CAI-7770fb0c62302675,OSM,OSM:node_5164576121,MATCH-1827,node_5164576121,,موقف العاشر,alasher bus station,30.1479631,31.4177501,bus,bus_station,unknown,,,PHY_01364,False,True,,Bus
+CAI-7794ba4afc33adb4,OSM,OSM:node_12799901547,MATCH-0547,node_12799901547,,محطة الدائري,,30.0628697,31.1697811,monorail,station,unknown,,,PHY_00396,False,True,,Monorail
+CAI-77d880f2edf44ccd,GeoNames,GeoNames:8357683,MATCH-0062,8357683,,الجيزة,Al Jīzah,30.01055,31.20718,subway,station_record,unknown,,,,True,True,,Metro
+CAI-77d880f2edf44ccd,OSM,OSM:node_9162042097,MATCH-0062,node_316631600,Line 2,جيزة,Giza,30.0105673,31.2071014,subway,stop_position,unknown,,,PHY_01042,False,True,,Metro
+CAI-77d880f2edf44ccd,OSM,OSM:node_9162042097,MATCH-0062,node_9162042097,,جيزة,Giza,30.0105702,31.2071246,subway,station,unknown,,,PHY_01042,False,True,,Metro
+CAI-77d880f2edf44ccd,Wikipedia,Wikipedia:WIKI-ST-e78dc6f274fed3de,MATCH-0062,WIKI-T2-R004,Line 2,الجيزة,Giza station,30.01055556,31.20694444,subway,station_record,unknown,8 Oct 2000,day,,True,True,,Metro
+CAI-781b85d609986e50,OSM,OSM:way_1467251302,MATCH-3803,way_1467251302,,,,29.9910393,31.1330039,bus,bus_stop,unknown,,,PHY_02071,False,True,,Bus
+CAI-78312551c1bd962b,OSM,OSM:way_1536109505,MATCH-3915,way_1536109505,,,,30.0162566,31.2116654,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-78be9d5a03ecd21f,OSM,OSM:way_1210062063,MATCH-3721,way_1210062063,,,,30.2942354,31.7447861,bus,bus_station,unknown,,,PHY_01743,False,True,,Bus
+CAI-78c16d89ec6c2d4b,OSM,OSM:node_2524217819,MATCH-1256,node_2524217819,,موقف ميكروباص خطوط داخل المدينة,,30.2957236,31.7439952,bus,bus_stop,unknown,,,PHY_00940,False,True,,Bus
+CAI-78ee36e4709b788c,GeoNames,GeoNames:8134054,MATCH-0049,8134054,,مبارك,Mubārak,30.06068,31.24604,subway,station_record,unknown,,,,True,True,,Metro
+CAI-79e416438d1c8855,OSM,OSM:node_14184084759,MATCH-0990,node_14184084759,,موقف طريق القاهرة الاسكندرية الصحراوي,Cairo - Alexandria Desert Road,30.048038,31.0527881,bus,bus_station,unknown,,,PHY_00094,False,True,,Bus
+CAI-7a0b7f7ef7919ce9,OSM,OSM:node_5194295702,MATCH-1836,node_5194295698,Line 1,الشهداء,Shuhada,30.0617735,31.2465521,subway,stop_position,unknown,,,PHY_01365,True,True,,Metro
+CAI-7a0b7f7ef7919ce9,OSM,OSM:node_5194295702,MATCH-1836,node_5194295702,,الشهداء,Shuhada,30.061851,31.2460174,subway,station,unknown,,,PHY_01365,True,True,,Metro
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T1-R022,Line 1,الشهداء,Al-Shohadaa,30.06194444,31.24611111,subway,station_record,unknown,26 Sep 1987,day,,True,True,,Metro
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T2-R013,Line 2,الشهداء,Al-Shohadaa,30.06194444,31.24611111,subway,station_record,unknown,26 Sep 1987,day,,True,True,,Metro
+CAI-7a1fc7ede7aadc7f,OSM,OSM:node_4576879789,MATCH-1700,node_4576879789,,جزيرة النجدى,Qezerat Elnagdey,30.2680209,31.2588515,bus,bus_station,unknown,,,PHY_01293,False,True,,Bus
+CAI-7a640cc13fa575a5,OSM,OSM:node_5296568621,MATCH-1878,node_5296568621,,شارع الاقصر,,30.0838674,31.2090039,bus,bus_stop,unknown,,,PHY_01387,False,True,,Bus
+CAI-7a8e674519912826,OSM,OSM:way_1210062066,MATCH-3724,way_1210062066,,,,30.2943196,31.7451062,bus,bus_station,unknown,,,PHY_00496,False,True,,Bus
+CAI-7aa3b3362444ca2c,OSM,OSM:node_7255002833,MATCH-3064,node_7255002833,,,,30.093814,31.6351069,bus,bus_stop,unknown,,,PHY_01962,False,True,,Bus
+CAI-7aa8b3a86aba467f,OSM,OSM:node_1640389008,MATCH-1061,node_1640389008,,,Terminal 1,30.1284275,31.4020792,bus,bus_stop,unknown,,,PHY_00785,False,True,,Bus
+CAI-7ba9bec563c03ac9,OSM,OSM:way_94512675,MATCH-4001,way_94512675,,,Cairo Airport Company Bus Station,30.1259259,31.3992699,bus,bus_station,unknown,,,PHY_02255,False,True,,Bus
+CAI-7c3059341d62b849,OSM,OSM:way_1531391103,MATCH-3832,way_1531391103,,موقف القرية الذكية ال,Smart Village Bus Stopping Area,30.0641867,31.0241285,bus,bus_station,unknown,,,PHY_00613,False,True,,Bus
+CAI-7c38503ca612b692,OSM,OSM:way_248165305,MATCH-3981,way_248165305,,موقف الميكروباص الجديد,New microbus station,29.9684773,30.9376385,bus,bus_station,unknown,,,PHY_02242,False,True,,Bus
+CAI-7c75e9cb699d9740,OSM,OSM:way_151415463,MATCH-3819,way_151415463,,الدمرداش,Al-Demerdash,30.0772832,31.2778134,subway,station,unknown,,,PHY_00793,True,True,,Metro
+CAI-7df9fe3550e5ea2f,OSM,OSM:way_1531391104,MATCH-3833,way_1531391104,,موقف الحي العاشر بستة اكتوبر,10th District (6th of October) Bus Stopping Area,29.9637491,30.9145202,bus,bus_station,unknown,,,PHY_00239,False,True,,Bus
+CAI-7e038ebf396535d5,OSM,OSM:node_11495591819,MATCH-0320,node_11495591819,,الطريق الدائري,Ring Road,30.0964108,31.1995819,subway,station,unknown,,,PHY_00216,False,True,,Metro
+CAI-7e038ebf396535d5,OSM,OSM:node_11495591819,MATCH-0320,node_11495591821,Line 3,,Ring Road,30.0963844,31.1995707,subway,stop_position,unknown,,,PHY_00216,False,True,,Metro
+CAI-7e038ebf396535d5,Wikipedia,Wikipedia:WIKI-ST-758f06c7a6169f52,MATCH-0320,WIKI-T3-R028,Line 3,الطريق الدائري,Ring Road,30.09638889,31.19972222,subway,station_record,unknown,1 Jan 2024,day,,True,True,,Metro
+CAI-7e91b942513f93ee,OSM,OSM:way_1552795672,MATCH-3947,way_1552795672,,موقف هرم مشعل,Haram Mashaal Bus Stopping Area,29.9869331,31.1410885,bus,bus_station,unknown,,,PHY_00957,False,True,,Bus
+CAI-7ed3c0cbb4325017,OSM,OSM:node_13923144276,MATCH-0783,node_13923144276,,موقف ميكروباصات فيصل,,30.0549156,31.19068,bus,bus_stop,unknown,,,PHY_00575,False,True,,Bus
+CAI-7fa123bdc9a8d0fa,OSM,OSM:way_1231111107,MATCH-3739,way_1231111107,,,,30.0495812,31.2321516,bus,bus_boarding_platform,unknown,,,PHY_02198,False,True,,Bus
+CAI-7fb1d0947c657617,OSM,OSM:way_1536109545,MATCH-3940,way_1536109545,,موقف ارض اللواء (شارع السودان),,30.0550517,31.1908957,bus,bus_station,unknown,,,PHY_00575,False,True,,Bus
+CAI-80bfdce1924bda19,OSM,OSM:node_12250242532,MATCH-0485,node_12204679331,monorail:name:خط مونوريل شرق النيل,مدينة الفنون والثقافة,Art and Culture City,30.0081125,31.7255822,monorail,stop_position,unknown,,,PHY_00307,False,True,,Monorail
+CAI-80bfdce1924bda19,OSM,OSM:node_12250242532,MATCH-0485,node_12250242532,,مدينة الفنون و الثقافة,Arts and Culture City,30.0080729,31.7255853,monorail,station,unknown,,,PHY_00307,False,True,,Monorail
+CAI-812aa2576e178747,OSM,OSM:way_1531391182,MATCH-3897,way_1531391182,,,Masaken Othman (6th of October),29.9186955,30.9392457,bus,bus_station,unknown,,,PHY_00658,False,True,,Bus
+CAI-812ba091e48fc6c9,OSM,OSM:node_7027687285,MATCH-2962,node_7027687285,,محطة الجامعة الأمريكية,AUC Terminal,30.0132222,31.50272,bus,bus_station,unknown,,,PHY_01457,False,True,,Bus
+CAI-81aca567d616b282,Wikipedia,Wikipedia:WIKI-ST-abea54e670fa74b4,MATCH-4011,WIKI-T3-R029,Line 3,محور روض الفرج,Rod al-Farag Corridor,30.10194444,31.18416667,subway,station_record,unknown,1 Jan 2024,day,,False,True,,Metro
+CAI-81f053fe89aa355d,OSM,OSM:way_1552795663,MATCH-3946,way_1552795663,,موقف سيارات الاقاليم عين حلوان,Ain Helwan Intercity Terminal,29.8639414,31.3235295,bus,bus_station,unknown,,,PHY_00124,False,True,,Bus
+CAI-8222ca99175ab832,OSM,OSM:node_13177652104,MATCH-0580,node_13177652104,,,,30.0386485,31.2349045,bus,bus_stop,unknown,,,PHY_00418,False,True,,Bus
+CAI-8257d5b02603c353,OSM,OSM:way_1536109503,MATCH-3913,way_1536109503,,,,30.01599,31.21139,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-8318287e297a4e16,OSM,OSM:node_14138495208,MATCH-0988,node_14138495208,,موقف ميني باص ارض اللواء و بولاق الدكرور و مترو محطه البحوث و امبابه و جراچ و الدقي,,30.0157232,31.2122751,bus,bus_stop,unknown,,,PHY_00732,False,True,,Bus
+CAI-835866b5b567b8fa,OSM,OSM:way_1531391187,MATCH-3900,way_1531391187,,موقف عرب المعادي,Arab Maadi Terminal,29.9703046,31.2697259,bus,bus_station,unknown,,,PHY_01805,False,True,,Bus
+CAI-840128a464968aac,OSM,OSM:way_1531391167,MATCH-3884,way_1531391167,,موقف المطبعة (دار السلام),Al Matbaa (Dar Al Salam) Terminal,29.9739323,31.2468493,bus,bus_station,unknown,,,PHY_01109,False,True,,Bus
+CAI-8480f2542fb7cbc9,OSM,OSM:way_1531391163,MATCH-3881,way_1531391163,,,15th of May,29.8110814,31.3783586,bus,bus_station,unknown,,,PHY_00798,False,True,,Bus
+CAI-849858a5c374f03e,OSM,OSM:node_484453616,MATCH-1715,node_484453616,,,,30.0604717,31.308995,bus,bus_stop,unknown,,,PHY_01304,False,True,,Bus
+CAI-854fc78d37e53ad7,OSM,OSM:way_1536109501,MATCH-3911,way_1536109501,,,,30.0164519,31.2114588,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-855b26255159e88c,OSM,OSM:way_1319215906,MATCH-3772,way_1319215906,,جامعة مصر للعلوم والتكنولوجيا,MISR University of Science and Technology,29.9980272,30.9654897,monorail,station,unknown,,,PHY_00337,False,True,,Monorail
+CAI-856728ba0044d78e,OSM,OSM:node_1057826588,MATCH-0131,node_1057826588,,,,30.0496867,31.3393171,bus,bus_stop,unknown,,,PHY_00058,False,True,,Bus
+CAI-8581007085f2c881,OSM,OSM:node_563641105,MATCH-1961,node_563641105,,,,30.0532804,30.9888267,bus,bus_stop,unknown,,,PHY_01421,False,True,,Bus
+CAI-8591c5f3f17c56d5,OSM,OSM:way_1531391136,MATCH-3859,way_1531391136,,موقف زايد ٢٠٠٠,Zayed 2000 Bus Stopping Area,30.0196541,31.0068433,bus,bus_station,unknown,,,PHY_01389,False,True,,Bus
+CAI-86c1b6e5f1e504d8,OSM,OSM:node_13665150701,MATCH-0653,node_13665150701,,,Giza train station,30.0092473,31.208,bus,bus_station,unknown,,,PHY_00476,False,True,,Bus
+CAI-88d745efd5608459,OSM,OSM:way_1536109540,MATCH-3936,way_1536109540,,موقف روكسي (شاؤع القبة),,30.0933935,31.3146609,bus,bus_station,unknown,,,PHY_01320,False,True,,Bus
+CAI-892fddbc7219d6ca,OSM,OSM:way_1536109547,MATCH-3942,way_1536109547,,موقف العريش المرج,,30.16304,31.3372287,bus,bus_station,unknown,,,PHY_00484,False,True,,Bus
+CAI-897b52de82538477,OSM,OSM:node_8829658217,MATCH-3428,node_8829658217,,,West midle delta,30.0507642,31.2338909,bus,bus_station,unknown,,,PHY_00200,False,True,,Bus
+CAI-89af8351cc102e1b,OSM,OSM:node_5007646022,MATCH-1766,node_1654764997,Line 3,كلية البنات,Koleyet El Banat,30.0836641,31.3288288,subway,stop_position,unknown,,,PHY_00797,False,True,,Metro
+CAI-89af8351cc102e1b,OSM,OSM:node_5007646022,MATCH-1766,node_5007646022,,محطة مترو كلية البنات,Koleyet El Banat subway station,30.0843667,31.3292503,subway,station,unknown,,,PHY_00797,False,True,,Metro
+CAI-89af8351cc102e1b,Wikipedia,Wikipedia:WIKI-ST-402a58160c2f2d48,MATCH-1766,WIKI-T3-R012,Line 3,كلية البنات,Koleyet El-Banat,30.08361111,31.32888889,subway,station_record,unknown,2014,year,,True,True,,Metro
+CAI-89b352bb55f02fef,OSM,OSM:way_1536109494,MATCH-3904,way_1536109494,,موقف اتوبيس شارع جامعه القاهره بميدان الجيزة,,30.0174282,31.2119442,bus,bus_station,unknown,,,PHY_00592,False,True,,Bus
+CAI-8b328ab07d35e994,OSM,OSM:way_1531391165,MATCH-3883,way_1531391165,,موقف اتوبيس الشروق,Al Shorouq Bus Terminal,30.1619206,31.6216058,bus,bus_station,unknown,,,PHY_00623,False,True,,Bus
+CAI-8b86951f7365bb8e,OSM,OSM:way_1536109507,MATCH-3917,way_1536109507,,,,30.0160139,31.2115555,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-8c1002981e85911a,OSM,OSM:way_1536109495,MATCH-3905,way_1536109495,,,,30.0164169,31.2113058,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-8c9e2e18476dc272,OSM,OSM:node_4584818902,MATCH-1702,node_4584818902,,موقف الاتوبيس,,30.1695065,31.4447681,bus,bus_stop,unknown,,,PHY_01295,False,True,,Bus
+CAI-8d463c7ef72334fb,OSM,OSM:way_183754579,MATCH-3972,way_183754579,,موقف النقل الجماعى بمدينة السادس من أكتوبر,Mass transit stop in 6th of October City,29.9685608,30.9336411,bus,bus_station,unknown,,,PHY_02239,False,True,,Bus
+CAI-8d7f4681c89a0cfd,GeoNames,GeoNames:8134058,MATCH-0052,8134058,,سعد زغلول,Sā‘d Zaghlūl,30.03696,31.23822,subway,station_record,unknown,,,,True,True,,Metro
+CAI-8d7f4681c89a0cfd,OSM,OSM:node_5349031086,MATCH-0052,node_5349031084,Line 1,سعد زغلول,Saad Zaghloul,30.0365602,31.2381056,subway,stop_position,unknown,,,PHY_01391,False,True,,Metro
+CAI-8d7f4681c89a0cfd,OSM,OSM:node_5349031086,MATCH-0052,node_5349031086,,سعد زغلول,Saad Zaghloul,30.036568,31.2380818,subway,station,unknown,,,PHY_01391,False,True,,Metro
+CAI-8d7f4681c89a0cfd,Wikipedia,Wikipedia:WIKI-ST-1da835dbaac2df88,MATCH-0052,WIKI-T1-R018,Line 1,سعد زغلول,Saad Zaghloul,30.03666667,31.23805556,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-8eaf6a41678db028,OSM,OSM:way_1536109541,MATCH-3937,way_1536109541,,موقف التعمير باعمرانيه الغربيه,,29.9944446,31.1981921,bus,bus_station,unknown,,,PHY_01461,False,True,,Bus
+CAI-8eecfd6913efe9fa,OSM,OSM:node_13764358788,MATCH-0669,node_13764358788,,,Adly Mansour BRT (eastbound),30.1491553,31.4182628,bus,bus_station,unknown,,,PHY_00004,False,True,,Bus
+CAI-8f60f76df6cfe139,OSM,OSM:node_5784653139,MATCH-1986,node_5784653139,,,High Jet (Hurghada & Sharm el-Sheikh),30.0582499,31.3015861,bus,bus_station,unknown,,,PHY_01280,False,True,,Bus
+CAI-8fc8da94c8bae66f,OSM,OSM:way_1536109524,MATCH-3924,way_1536109524,,موقف أتوبيس المماليك,,30.0095988,31.2259817,bus,bus_station,unknown,,,PHY_02012,False,True,,Bus
+CAI-8fcc7ff92cadd19c,OSM,OSM:way_1531391172,MATCH-3888,way_1531391172,,العباسية,Al Abbasiyya,30.0724206,31.2843316,bus,bus_station,unknown,,,PHY_01026,False,True,,Bus
+CAI-8ffc3532dd656056,OSM,OSM:node_5349031077,MATCH-1900,node_316642888,Line 1,منشية الصدر,Manshiet Al-Sadr,30.0821976,31.287851,subway,stop_position,unknown,,,PHY_01062,False,True,,Metro
+CAI-8ffc3532dd656056,OSM,OSM:node_5349031077,MATCH-1900,node_5349031077,,منشية الصدر,Manshiet Al-Sadr,30.0822064,31.2878414,subway,station,unknown,,,PHY_01062,False,True,,Metro
+CAI-8ffc3532dd656056,Wikipedia,Wikipedia:WIKI-ST-e815a28b3bc1f0b8,MATCH-1900,WIKI-T1-R025,Line 1,منشية الصدر,Manshiet El-Sadr,30.08222222,31.28777778,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-9176bfed44bc9d32,OSM,OSM:way_538994541,MATCH-3993,way_538994541,,,,29.9643209,31.1095797,bus,bus_station,unknown,,,PHY_02251,False,True,,Bus
+CAI-91c83a8ecd0258b5,OSM,OSM:way_1318988507,MATCH-3761,node_12206826987,monorail:name:خط مونوريل شرق النيل,الحي السابع,The Seventh District,30.0437679,31.3309116,monorail,stop_position,unknown,,,PHY_00331,False,True,,Monorail
+CAI-91c83a8ecd0258b5,OSM,OSM:way_1318988507,MATCH-3761,way_1318988507,,الحي السابع,7th District,30.0437902,31.3309098,monorail,station,unknown,,,PHY_00331,False,True,,Monorail
+CAI-91e8abff80c362bc,OSM,OSM:node_11923472283,MATCH-0392,node_11923472281,Line 3,جامعة الدول,Gamet El Dowel,30.0509454,31.199704,subway,stop_position,unknown,,,PHY_00274,False,True,,Metro
+CAI-91e8abff80c362bc,OSM,OSM:node_11923472283,MATCH-0392,node_11923472283,,جامعة الدول,Gamet El Dowel,30.0509547,31.1996873,subway,station,unknown,,,PHY_00274,False,True,,Metro
+CAI-91e8abff80c362bc,Wikipedia,Wikipedia:WIKI-ST-2c85ecae616db6ad,MATCH-0392,WIKI-T3-R032,Line 3,جامعة الدول العربية,Gamat El Dowal,30.05083333,31.19972222,subway,station_record,unknown,15 May 2024,day,,True,True,,Metro
+CAI-922a9d3448eb8a2b,OSM,OSM:way_1536109514,MATCH-3921,way_1536109514,,موقف كارفور المعادي,,29.9837953,31.316703,bus,bus_station,unknown,,,PHY_02231,False,True,,Bus
+CAI-927d47ec98b87bb0,OSM,OSM:node_5349031096,MATCH-1910,node_316638638,Line 1,طرة البلد,Tora El-Balad,29.9462853,31.2735537,subway,stop_position,unknown,,,PHY_01059,False,True,,Metro
+CAI-927d47ec98b87bb0,OSM,OSM:node_5349031096,MATCH-1910,node_5349031096,,طرة البلد,Tora El-Balad,29.9463299,31.2735808,subway,station,unknown,,,PHY_01059,False,True,,Metro
+CAI-927d47ec98b87bb0,Wikipedia,Wikipedia:WIKI-ST-c6935c7a1911c3bc,MATCH-1910,WIKI-T1-R009,Line 1,طرة البلد,Tora El-Balad,29.94638889,31.27361111,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-94810bb5053f6c03,OSM,OSM:way_97391895,MATCH-4002,way_97391895,,السيدة زينب,,30.0290401,31.2362758,bus,bus_station,unknown,,,PHY_02256,False,True,,Bus
+CAI-94d68c477f1492ce,OSM,OSM:node_316634158,MATCH-1389,node_316634158,,مسره,Massara,30.0711007,31.2450193,subway,station,unknown,,,PHY_01048,False,True,,Metro
+CAI-94d68c477f1492ce,OSM,OSM:node_316634158,MATCH-1389,node_4978060988,Line 2,مسره,Massara,30.0710389,31.2449826,subway,stop_position,unknown,,,PHY_01048,False,True,,Metro
+CAI-94d68c477f1492ce,Wikipedia,Wikipedia:WIKI-ST-e5325064d81bb4ba,MATCH-1389,WIKI-T2-R014,Line 2,مسرة,Masarra,30.07111111,31.245,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-953b0598b15ee8b9,OSM,OSM:way_1319200091,MATCH-3765,node_11807617874,,محطة مونوريل وادي النيل,Wadi El Nile,30.0604413,31.1996752,monorail,stop_position,unknown,,,PHY_00268,False,True,,Monorail
+CAI-953b0598b15ee8b9,OSM,OSM:way_1319200091,MATCH-3765,way_1319200091,,,Wadi El Nil,30.0604439,31.1997127,monorail,station,unknown,,,PHY_00268,False,True,,Monorail
+CAI-96130370b355e37f,OSM,OSM:way_1531391109,MATCH-3837,way_1531391109,,موقف ميدان مجدة,Magda Square Stopping Area,29.9754286,30.9424418,bus,bus_station,unknown,,,PHY_00436,False,True,,Bus
+CAI-9674ab9e6c2c65ff,OSM,OSM:node_13863503085,MATCH-0681,node_13863503085,,امواج ترافيل[مراد](مكتب حجز و موقف رئيسي),Amwaj Travel,30.0178145,31.2149683,bus,bus_stop,unknown,,,PHY_00499,False,True,,Bus
+CAI-9684f3e59e6d10f0,OSM,OSM:node_13509921001,MATCH-0645,node_13509921001,,,Visitor Center,29.9662362,31.1132861,bus,bus_stop,unknown,,,PHY_00198,False,True,,Bus
+CAI-96eceb0558cb1528,OSM,OSM:way_1232415412,MATCH-3754,node_12206697336,monorail:name:خط مونوريل شرق النيل,المستشفى الجوي,Air Force Hospital,30.0163218,31.4338853,monorail,stop_position,unknown,,,PHY_00326,False,True,,Monorail
+CAI-96eceb0558cb1528,OSM,OSM:way_1232415412,MATCH-3754,way_1232415412,,المستشفى الجوي,Airforce Hospital,30.0162732,31.4338857,monorail,station,unknown,,,PHY_00326,False,True,,Monorail
+CAI-96fc5db1fb1efc8b,OSM,OSM:way_1382513317,MATCH-3795,way_1382513317,,محطة الدائري [تحت الانشاء],,30.0628808,31.1697802,monorail,station,unknown,,,PHY_02218,False,True,,Monorail
+CAI-970e0a337302d54f,OSM,OSM:node_5349031073,MATCH-1899,node_316643077,Line 1,حدائق الزيتون,Hadayeq Al-Zaitoun,30.1051939,31.309954,subway,stop_position,unknown,,,PHY_01066,False,True,,Metro
+CAI-970e0a337302d54f,OSM,OSM:node_5349031073,MATCH-1899,node_5349031073,,حدائق الزيتون,Hadayeq Al-Zaitoun,30.1051989,31.3099368,subway,station,unknown,,,PHY_01066,False,True,,Metro
+CAI-970e0a337302d54f,Wikipedia,Wikipedia:WIKI-ST-6a5c6b4de9cde38c,MATCH-1899,WIKI-T1-R029,Line 1,حدائق الزيتون,Hadayeq El-Zaitoun,30.10527778,31.31,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-97a5282976080dda,OSM,OSM:node_5349031078,MATCH-1901,node_5349031078,,الدمرداش,Al-Demerdash,30.0772574,31.2778133,subway,station,unknown,,,PHY_00793,True,True,,Metro
+CAI-98301acfdcf928d8,OSM,OSM:way_1531391164,MATCH-3882,way_1531391164,,,Hamada Emam,29.909363,30.8943748,bus,bus_station,unknown,,,PHY_01726,False,True,,Bus
+CAI-988fdfe8c69612f5,OSM,OSM:node_11210315600,MATCH-0232,node_11210315600,,,,30.2942533,31.7449878,bus,bus_station,unknown,,,PHY_00144,False,True,,Bus
+CAI-99e7e750e9f0f8cc,OSM,OSM:node_9160333614,MATCH-3508,node_1131555201,Line 2,المنيب,Al-Mounib,29.9811114,31.2119042,subway,stop_position,unknown,,,PHY_00159,False,True,,Metro
+CAI-99e7e750e9f0f8cc,OSM,OSM:node_9160333614,MATCH-3508,node_9160333614,,المنيب,Al-Mounib,29.9811369,31.2119674,subway,station,unknown,,,PHY_00159,False,True,,Metro
+CAI-99e7e750e9f0f8cc,Wikipedia,Wikipedia:WIKI-ST-0eff7408d023472d,MATCH-3508,WIKI-T2-R001,Line 2,المنيب,El-Mounib,29.98138889,31.21194444,subway,station_record,unknown,17 Jan 2005,day,,True,True,,Metro
+CAI-9a0d321e28271335,OSM,OSM:way_1232415404,MATCH-3747,node_12204707225,monorail:name:خط مونوريل شرق النيل,الحي R2,R2,30.0183234,31.6633573,monorail,stop_position,unknown,,,PHY_00309,False,True,,Monorail
+CAI-9a0d321e28271335,OSM,OSM:way_1232415404,MATCH-3747,way_1232415404,,,R2,30.0182763,31.6633526,monorail,station,unknown,,,PHY_00309,False,True,,Monorail
+CAI-9a4fe0f3ef6be280,OSM,OSM:way_1536109496,MATCH-3906,way_1536109496,,,,30.0162989,31.2112531,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-9ab6a75247cb5942,OSM,OSM:node_573760471,MATCH-1977,node_573760471,,,,30.0383279,31.0049791,bus,bus_stop,unknown,,,PHY_01429,False,True,,Bus
+CAI-9ae8d77610782940,OSM,OSM:way_1531391178,MATCH-3893,way_1531391178,,موقف ميدان المطرية,,30.1156306,31.3048293,bus,bus_station,unknown,,,PHY_02229,False,True,,Bus
+CAI-9afbd8536bd089c5,OSM,OSM:way_1531391157,MATCH-3875,way_1531391157,,موقف اتوبيس مساكن شيراتون,Masaken Sheraton Bus Terminal,30.1055689,31.3854216,bus,bus_station,unknown,,,PHY_01754,False,True,,Bus
+CAI-9b200fe3d94bfdcd,OSM,OSM:way_1536109508,MATCH-3918,way_1536109508,,موقف البوابة جامعة القاهرة الرئيسية,,30.027642,31.210693,bus,bus_station,unknown,,,PHY_01284,False,True,,Bus
+CAI-9bb360f320ee2e1e,OSM,OSM:node_10310474009,MATCH-0113,node_10310474009,,,"M7, 2002 to Tahrir, Giza metro",29.9871395,31.1424897,bus,bus_stop,unknown,,,PHY_00041,False,True,,Bus
+CAI-9be9920e530741c1,OSM,OSM:way_1531391112,MATCH-3840,way_1531391112,,موقف الاسمارات,Asmarrat,29.9910175,31.3444657,bus,bus_station,unknown,,,PHY_01487,False,True,,Bus
+CAI-9c8dd7751e2324ed,OSM,OSM:way_1531391105,MATCH-3834,way_1531391105,,محطة الشروق,Al Shorouq Terminal,30.138946,31.6539396,bus,bus_station,unknown,,,PHY_02026,False,True,,Bus
+CAI-9e24c599243dd540,OSM,OSM:node_11923472313,MATCH-0394,node_11923472302,Line 3,محطة مترو بولاق الدكرور,Bulaq Al-Dakrour,30.0375352,31.1954864,subway,stop_position,unknown,,,PHY_00275,False,True,,Metro
+CAI-9e24c599243dd540,OSM,OSM:node_11923472313,MATCH-0394,node_11923472313,,محطة مترو بولاق الدكرور,Bulaq El-Dakroor,30.0375445,31.1955031,subway,station,unknown,,,PHY_00275,False,True,,Metro
+CAI-9e24c599243dd540,Wikipedia,Wikipedia:WIKI-ST-12ceb99907feadbd,MATCH-0394,WIKI-T3-R033,Line 3,بولاق الدكرور,Boulak El Dakrour,30.03611111,31.19638889,subway,station_record,unknown,15 May 2024,day,,True,True,,Metro
+CAI-9e74616ca12a3f93,OSM,OSM:node_2265685744,MATCH-1220,node_2265685744,,بولاق الدكرور,Bulaq El Dakrour,30.0407685,31.1943884,bus,bus_station,unknown,,,PHY_00914,False,True,,Bus
+CAI-9f6eba29d3d6830a,OSM,OSM:node_3157884693,MATCH-1372,node_3157884693,,,,30.0902691,31.348297,bus,bus_stop,unknown,,,PHY_01027,False,True,,Bus
+CAI-9fa3ed96fdd9339e,OSM,OSM:node_13167210248,MATCH-0579,node_13167210248,,,,29.9657747,30.9659634,bus,bus_stop,unknown,,,PHY_00350,False,True,,Bus
+CAI-9fcf85ed669a67a1,GeoNames,GeoNames:8357703,MATCH-0063,8357703,,فيصل,Fayşal,30.01727,31.20396,subway,station_record,unknown,,,,True,True,,Metro
+CAI-9fcf85ed669a67a1,OSM,OSM:node_9162042096,MATCH-0063,node_316631596,Line 2,فيصل,Faisal,30.0172901,31.2040068,subway,stop_position,unknown,,,PHY_01041,False,True,,Metro
+CAI-9fcf85ed669a67a1,OSM,OSM:node_9162042096,MATCH-0063,node_9162042096,,فيصل,Faisal,30.0172948,31.2040345,subway,station,unknown,,,PHY_01041,False,True,,Metro
+CAI-9fcf85ed669a67a1,Wikipedia,Wikipedia:WIKI-ST-52a54b32161fe8ab,MATCH-0063,WIKI-T2-R005,Line 2,فيصل,Faisal,30.01722222,31.20388889,subway,station_record,unknown,8 Oct 2000,day,,True,True,,Metro
+CAI-9fde5b3fbee715aa,OSM,OSM:way_1531391114,MATCH-3842,way_1531391114,,محطة أتوبيس التجمع الثالث,Third Settlement Bus Terminal,29.9835165,31.442737,bus,bus_station,unknown,,,PHY_01628,False,True,,Bus
+CAI-a05aa0d8f19f651b,OSM,OSM:way_1531391120,MATCH-3846,way_1531391120,,موقف بوابات ١٢،١٣ الرحاب,Rehab Gate 13-12 Bus Stopping Area,30.0647088,31.4752174,bus,bus_station,unknown,,,PHY_00405,False,True,,Bus
+CAI-a0a9d58487d09c1a,OSM,OSM:node_11345823655,MATCH-0263,node_11345823655,,,,30.084865,31.6428358,bus,bus_station,unknown,,,PHY_00172,False,True,,Bus
+CAI-a0b42984f1bbb007,OSM,OSM:way_1226186962,MATCH-3730,way_1226186962,,,,30.0644026,31.2456629,bus,bus_boarding_platform,unknown,,,PHY_00718,False,True,,Bus
+CAI-a1ca6df9a1c8b78e,OSM,OSM:node_9788704498,MATCH-3586,node_9788704498,,شركة النقل العربى (سوبر جيت),,30.0177691,31.2139352,bus,bus_station,unknown,,,PHY_01684,False,True,,Bus
+CAI-a3e07d0b8fd194a0,OSM,OSM:way_1536109500,MATCH-3910,way_1536109500,,,,30.0162327,31.2114999,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-a3f84257f56ed95f,OSM,OSM:node_14041091101,MATCH-0965,node_14041091101,,موقف اطلس و مايو,,29.8497956,31.3348141,bus,bus_stop,unknown,,,PHY_00711,False,True,,Bus
+CAI-a43af177f0d03ada,OSM,OSM:node_5134665946,MATCH-1803,node_5134665946,,,,30.0563688,31.3613295,bus,bus_station,unknown,,,PHY_01344,False,True,,Bus
+CAI-a45234cf8af61648,OSM,OSM:way_1223169219,MATCH-3728,way_1223169219,,جو باص مدينة نصر,GoBus Nasr City,30.0466972,31.3186667,bus,bus_station,unknown,,,PHY_02197,False,True,,Bus
+CAI-a49805a33bc0f1c5,OSM,OSM:way_1531391117,MATCH-3843,way_1531391117,,موقف الدراسة,Al Darrasa Terminal,30.0474146,31.2700479,bus,bus_station,unknown,,,PHY_01928,False,True,,Bus
+CAI-a530f4b48399392e,OSM,OSM:way_1321707344,MATCH-3777,way_1321707344,,,,29.9616554,31.3155041,bus,bus_station,unknown,,,PHY_02202,False,True,,Bus
+CAI-a5590cb1612b4fa1,OSM,OSM:way_1354601903,MATCH-3792,way_1354601903,,موقف ارض اللواء الجديد,,30.0560235,31.189295,bus,bus_station,unknown,,,PHY_02215,False,True,,Bus
+CAI-a55aca537b7942e5,GeoNames,GeoNames:8594177,MATCH-0068,8594177,,محطة شبرا الخيمة,Maḩaţţat Shubrā al Khaymah,30.12399,31.24342,subway,station_record,unknown,,,,True,True,,Metro
+CAI-a55aca537b7942e5,OSM,OSM:node_9164359293,MATCH-0068,node_1641694433,Line 2,شبرا الخيمة,Shobra Al-Kheima,30.1241026,31.2435209,subway,stop_position,unknown,,,PHY_00788,False,True,,Metro
+CAI-a55aca537b7942e5,OSM,OSM:node_9164359293,MATCH-0068,node_9164359293,,شبرا الخيمة,Shobra Al-Kheima,30.1240927,31.2434932,subway,station,unknown,,,PHY_00788,False,True,,Metro
+CAI-a55aca537b7942e5,Wikipedia,Wikipedia:WIKI-ST-23d3d631a5a2a6a0,MATCH-0068,WIKI-T2-R020,Line 2,شبرا الخيمة,Shubra El-Kheima,30.1225,31.24472222,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-a578d5c0901a0f16,OSM,OSM:node_7153613350,MATCH-3006,node_7153613350,,مترو ألف مسكن,Alf Maskan,30.1180729,31.3398266,subway,station,unknown,,,PHY_01936,False,True,,Metro
+CAI-a578d5c0901a0f16,OSM,OSM:node_7153613350,MATCH-3006,node_7153641095,Line 3,محطة مترو ألف مسكن,Alf Maskan subway station,30.1180545,31.3398748,subway,stop_position,unknown,,,PHY_01936,False,True,,Metro
+CAI-a578d5c0901a0f16,Wikipedia,Wikipedia:WIKI-ST-632af30d2e2df4c1,MATCH-3006,WIKI-T3-R008,Line 3,ألف مسكن,Alf Maskan,30.11805556,31.33972222,subway,station_record,unknown,2019,year,,True,True,,Metro
+CAI-a96d3d1db49b5b10,OSM,OSM:node_13439398211,MATCH-0623,node_13439398211,,,King Menkaure,29.9762007,31.1253374,bus,bus_station,unknown,,,PHY_00451,False,True,,Bus
+CAI-a9a3141c2628164a,OSM,OSM:node_312555676,MATCH-1361,node_2208367184,Line 1,المعادى,Maadi,29.959836,31.2580577,subway,stop_position,unknown,,,PHY_00906,False,True,,Metro
+CAI-a9a3141c2628164a,OSM,OSM:node_312555676,MATCH-1361,node_312555676,,المعادى,Maadi,29.9598395,31.2580736,subway,station,unknown,,,PHY_00906,False,True,,Metro
+CAI-a9a3141c2628164a,Wikipedia,Wikipedia:WIKI-ST-d9b70f63764b9b80,MATCH-1361,WIKI-T1-R011,Line 1,المعادي,Maadi,29.95972222,31.25805556,subway,station_record,unknown,1995,year,,True,True,,Metro
+CAI-aa453d06cd085298,OSM,OSM:node_14137168897,MATCH-0985,node_14137168897,,موقف التجنيد رقم الاتوبيسات و ميني باصات(٢٠٠٢)(٢٠٠١)(٣٣٣)(١٢),,29.9809379,31.1124333,bus,bus_stop,unknown,,,PHY_00730,False,True,,Bus
+CAI-aaca5d501306e41a,OSM,OSM:way_1319201202,MATCH-3766,way_1319201202,,بشتيل,Bashteel,30.0620854,31.1872512,monorail,station,unknown,,,PHY_00265,False,True,,Monorail
+CAI-ab617aa22127b646,OSM,OSM:way_1536109509,MATCH-3919,way_1536109509,,موقف السيدة زينب و السيدة عائشة,,30.0274969,31.2120342,bus,bus_station,unknown,,,PHY_02230,False,True,,Bus
+CAI-acb62d7625bdfa7d,OSM,OSM:node_1742859463,MATCH-1121,node_1742859463,,,,30.0871421,31.2894901,bus,bus_stop,unknown,,,PHY_00837,False,True,,Bus
+CAI-acbbf0ac61b0b32a,OSM,OSM:node_11345823651,MATCH-0259,node_11345823651,,,,30.0849959,31.6425009,bus,bus_station,unknown,,,PHY_00168,False,True,,Bus
+CAI-ad089c1c66a344c0,OSM,OSM:node_5105686332,MATCH-1784,node_5105686332,,سوق الخميس,,30.1199913,31.3028472,bus,bus_station,unknown,,,PHY_01331,False,True,,Bus
+CAI-ad80c923fa393418,OSM,OSM:node_14128561729,MATCH-0981,node_14128561729,,موقف المنيب (محافظات),Al Mounib (Governorates),29.9827605,31.2116546,bus,bus_station,unknown,,,PHY_00726,False,True,,Bus
+CAI-ada6bc1328020f93,GeoNames,GeoNames:352755,MATCH-0008,352755,,ماري جرجس,Mārī Jirjis,30.00596,31.22954,subway,station_record,unknown,,,,True,True,,Metro
+CAI-ada6bc1328020f93,OSM,OSM:node_5218109287,MATCH-0008,node_316388031,Line 1,مار جرجس,Mar Girgis,30.0058512,31.2294978,subway,stop_position,unknown,,,PHY_01034,False,True,,Metro
+CAI-ada6bc1328020f93,OSM,OSM:node_5218109287,MATCH-0008,node_5218109287,,محطة مترو مار جرجس,Mar Girgis,30.0058496,31.2295229,subway,station,unknown,,,PHY_01034,False,True,,Metro
+CAI-ada6bc1328020f93,Wikipedia,Wikipedia:WIKI-ST-f63d3fb386b6b7cd,MATCH-0008,WIKI-T1-R015,Line 1,مار جرجس,Mar Girgis,30.00583333,31.22944444,subway,station_record,unknown,1992,year,,True,True,,Metro
+CAI-adb5e63853a1dfef,OSM,OSM:way_1232415413,MATCH-3755,node_12206733004,monorail:name:خط مونوريل شرق النيل,وان ناينتي (1 - 90),One Ninety (1 - 90),30.0162766,31.4089713,monorail,stop_position,unknown,,,PHY_00328,False,True,,Monorail
+CAI-adb5e63853a1dfef,OSM,OSM:way_1232415413,MATCH-3755,way_1232415413,,وان ناينتي (1 - 90),One Ninety (1 - 90),30.0162466,31.4089881,monorail,station,unknown,,,PHY_00328,False,True,,Monorail
+CAI-ae43161cf851b181,OSM,OSM:node_14099038156,MATCH-0975,node_14099038156,,موقف ترسا,Tersa,30.0360074,31.2117224,bus,bus_station,unknown,,,PHY_00721,False,True,,Bus
+CAI-ae8353e449981fc7,OSM,OSM:way_1531391094,MATCH-3823,way_1531391094,,عزبة خيرالله,Ezbat Khairallah,29.9921996,31.2516542,bus,bus_station,unknown,,,PHY_02225,False,True,,Bus
+CAI-af22bee199625a76,OSM,OSM:node_14128596408,MATCH-0982,node_14128596408,,موقف المنيب (شبرامنت وابو النمرس),Al Mounib (Shabramant and Abu al Nomros),29.9807842,31.2110304,bus,bus_station,unknown,,,PHY_00727,False,True,,Bus
+CAI-af39466258870541,OSM,OSM:way_1124302344,MATCH-3641,way_1124302344,,محطة الحافلات الدولية,International Bus Station,30.0900443,31.3480048,bus,bus_station,unknown,,,PHY_01027,False,True,,Bus
+CAI-b0fdd9722e41e910,OSM,OSM:node_1386290136,MATCH-0678,node_1386290136,,,shark el delta,30.294388,31.745092,bus,bus_stop,unknown,,,PHY_00496,False,True,,Bus
+CAI-b11702e98b8a8a03,OSM,OSM:node_9788718325,MATCH-3587,node_9788718325,,شركة النقل العربى (سوبر جيت),,30.0176842,31.2139169,bus,bus_stop,unknown,,,PHY_01684,False,True,,Bus
+CAI-b27d299fa261faf0,OSM,OSM:node_8329476517,MATCH-3340,node_8329476517,,,Métro Ataba,30.0536259,31.2486106,bus,bus_station,unknown,,,PHY_01851,False,True,,Bus
+CAI-b2bcd65b4d441667,OSM,OSM:node_316638605,MATCH-1391,node_316638605,,طرة الأسمنت,Tora El-Asmant,29.9258484,31.2876941,subway,station,unknown,,,PHY_01057,False,True,,Metro
+CAI-b2bcd65b4d441667,OSM,OSM:node_316638605,MATCH-1391,node_5344953917,Line 1,طرا الأسمنت,Tora El-Asmant,29.9258553,31.2877081,subway,stop_position,unknown,,,PHY_01057,False,True,,Metro
+CAI-b2bcd65b4d441667,Wikipedia,Wikipedia:WIKI-ST-b4db8c1148601a82,MATCH-1391,WIKI-T1-R007,Line 1,طرة الأسمنت,Tora El-Asmant,29.92583333,31.28777778,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-b32598ce6aca8aee,OSM,OSM:node_9159388950,MATCH-3504,node_7559190666,Line 3,عمر بن الخطاب‎,Omar Ebn Elkhatab,30.1404326,31.3944754,subway,stop_position,unknown,,,PHY_01973,False,True,,Metro
+CAI-b32598ce6aca8aee,OSM,OSM:node_9159388950,MATCH-3504,node_9159388950,,عمر بن الخطاب‎,Omar Ebn Elkhatab,30.1404081,31.39448,subway,station,unknown,,,PHY_01973,False,True,,Metro
+CAI-b32598ce6aca8aee,Wikipedia,Wikipedia:WIKI-ST-2f699e14f657ecab,MATCH-3504,WIKI-T3-R003,Line 3,عمر بن الخطاب,Omar Ibn El-Khattab,30.14055556,31.39416667,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-b414b541e2b46271,OSM,OSM:way_1226186963,MATCH-3731,way_1226186963,,,,30.0644004,31.2455826,bus,bus_boarding_platform,unknown,,,PHY_00718,False,True,,Bus
+CAI-b42982ebc760ec6c,OSM,OSM:way_1531391168,MATCH-3885,way_1531391168,,,Masallah Al Gadeda (Matareyya),30.1280508,31.3007717,bus,bus_station,unknown,,,PHY_02228,False,True,,Bus
+CAI-b432007d6f014e92,OSM,OSM:way_1319221112,MATCH-3774,way_1319221112,,,Dar El Fouad,29.9632995,30.9260745,monorail,station,unknown,,,PHY_00340,False,True,,Monorail
+CAI-b6200811c6eb7a34,OSM,OSM:node_4458692907,MATCH-1683,node_4458692907,,,"N20, 21",29.9866363,31.1416711,bus,bus_stop,unknown,,,PHY_00957,False,True,,Bus
+CAI-b6a91fada1a29504,OSM,OSM:node_7294283286,MATCH-3073,node_7294283286,,بوابة 1,Gate 1,30.0241804,31.4995234,bus,bus_stop,unknown,,,PHY_01968,False,True,,Bus
+CAI-b790c5f0a17bc5f1,OSM,OSM:node_4539309890,MATCH-1690,node_4539309890,,محطة المفارق,Junctions station,29.9949667,31.2428406,bus,bus_stop,unknown,,,PHY_01286,False,True,,Bus
+CAI-b7a8d940e68b66e3,OSM,OSM:way_1232428774,MATCH-3757,way_1232428774,,,,30.0499678,31.233747,bus,bus_boarding_platform,unknown,,,PHY_02172,False,True,,Bus
+CAI-b906cbd2efc04912,OSM,OSM:node_13980177451,MATCH-0961,node_13980177451,,موقف ميكروباص(حصري/هايبر/مول العرب),,30.0593087,31.1907658,bus,bus_station,unknown,,,PHY_00707,False,True,,Bus
+CAI-b9347e59da403a4c,GeoNames,GeoNames:8134055,MATCH-0050,8134055,,عبد الناصر,‘Abd an Nāşir,30.05366,31.23836,subway,station_record,unknown,,,,True,True,,Metro
+CAI-b9347e59da403a4c,OSM,OSM:node_5349031081,MATCH-0050,node_10099279467,Line 3,ناصر,Nasser,30.0534366,31.2387797,subway,stop_position,unknown,,,PHY_00018,False,True,,Metro
+CAI-b9347e59da403a4c,OSM,OSM:node_5349031081,MATCH-0050,node_5349031081,,ناصر,Nasser,30.0535567,31.2388016,subway,station,unknown,,,PHY_00018,False,True,,Metro
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T1-R020,Line 1,جمال عبدالناصر,Nasser,30.05361111,31.23888889,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T3-R020,Line 3,جمال عبدالناصر,Nasser,30.05361111,31.23888889,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-ba1f1b189b11c922,OSM,OSM:node_573794412,MATCH-1979,node_573794412,,,,30.0627262,31.0980527,bus,bus_stop,unknown,,,PHY_01431,False,True,,Bus
+CAI-ba600e871fb45349,OSM,OSM:node_316638613,MATCH-1392,node_316638613,,كوتسكا,Kozzika,29.9361514,31.2817074,subway,station,unknown,,,PHY_01058,False,True,,Metro
+CAI-ba600e871fb45349,OSM,OSM:node_316638613,MATCH-1392,node_5194246943,Line 1,كوتسكا,Kozzika,29.9361426,31.2816895,subway,stop_position,unknown,,,PHY_01058,False,True,,Metro
+CAI-ba600e871fb45349,Wikipedia,Wikipedia:WIKI-ST-2edd9b885a55f684,MATCH-1392,WIKI-T1-R008,Line 1,كوتسيكا,Kozzika,29.93611111,31.28166667,subway,station_record,unknown,1993,year,,True,True,,Metro
+CAI-ba8e6ac629a314af,OSM,OSM:node_7241951185,MATCH-3060,node_7241951185,,موقف بنها وطوخ بشبين القناطر,Mawqaf Banha Shibin Elqanater,30.3145199,31.3134685,bus,bus_station,unknown,,,PHY_01961,False,True,,Bus
+CAI-bb03b4511dc1d7f7,OSM,OSM:way_1536109499,MATCH-3909,way_1536109499,,,,30.016354,31.211559,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-bb0e7dd43e4f722b,OSM,OSM:way_1531391101,MATCH-3830,way_1531391101,,موقف الف مصنع,Alf Masnaa Stopping Area,29.9757318,31.479428,bus,bus_station,unknown,,,PHY_01633,False,True,,Bus
+CAI-bb142094e07e904d,OSM,OSM:node_583587542,MATCH-1988,node_583587542,,محطة صقر قرش,Saqer Qoresh Bus Station,29.9853899,31.2885315,bus,bus_station,unknown,,,PHY_01437,False,True,,Bus
+CAI-bb84445c8e1c6b61,OSM,OSM:node_1386290145,MATCH-0679,node_1386290145,,ميكروباص خطوط الاقاليم,,30.29537,31.7445448,bus,bus_stop,unknown,,,PHY_00497,False,True,,Bus
+CAI-bd9432363e2d6c4c,OSM,OSM:node_13336041801,MATCH-0617,node_13336041801,,,minibuses,29.9519256,31.156563,bus,bus_stop,unknown,,,PHY_00446,False,True,,Bus
+CAI-bee2f24638866fab,OSM,OSM:node_4539310991,MATCH-1691,node_4539310991,,محطة أثر النبي,Athar Al Nabi Station,29.988752,31.2347932,bus,bus_station,unknown,,,PHY_01287,False,True,,Bus
+CAI-bfa18e6d8bf0bdce,OSM,OSM:way_1536109526,MATCH-3926,way_1536109526,,موقف الكيت كات,,30.0660775,31.2133342,bus,bus_station,unknown,,,PHY_01440,False,True,,Bus
+CAI-c0dd53fb6164ee8b,OSM,OSM:node_5344953909,MATCH-1885,node_316637588,Line 1,وادي حوف,Wadi Hof,29.8794305,31.3133885,subway,stop_position,unknown,,,PHY_01054,False,True,,Metro
+CAI-c0dd53fb6164ee8b,OSM,OSM:node_5344953909,MATCH-1885,node_5344953909,,وادي حوف,Wadi Hof,29.8794379,31.3134042,subway,station,unknown,,,PHY_01054,False,True,,Metro
+CAI-c0dd53fb6164ee8b,Wikipedia,Wikipedia:WIKI-ST-a9beccac30471a7f,MATCH-1885,WIKI-T1-R004,Line 1,وادي حوف,Wadi Hof,29.87944444,31.31333333,subway,station_record,unknown,1995,year,,True,True,,Metro
+CAI-c0dea7701bbfe083,OSM,OSM:node_11431881642,MATCH-0297,node_11431881642,,,,30.0502942,31.2337932,bus,bus_stop,unknown,,,PHY_00200,False,True,,Bus
+CAI-c1691a85c5acba15,OSM,OSM:way_1378376554,MATCH-3793,way_1378376554,,,Mwasalat Misr Zayed Terminal,30.0375614,31.0102889,bus,bus_station,unknown,,,PHY_02216,False,True,,Bus
+CAI-c1e5ae241809f4d2,OSM,OSM:node_14350425599,MATCH-1013,node_14350425599,,موقف ميكروباص الجيزه,,30.0294369,31.177175,bus,bus_stop,unknown,,,PHY_00749,False,True,,Bus
+CAI-c246a596f9f418ed,OSM,OSM:way_1531391138,MATCH-3860,way_1531391138,,موقف المتميز,Al Motamayez Bus Stopping Area,29.9823929,30.9789698,bus,bus_station,unknown,,,PHY_01701,False,True,,Bus
+CAI-c44dac5ba604fdac,OSM,OSM:node_316633428,MATCH-1388,node_316633428,,السادات,Sadat,30.0439485,31.2353785,subway,station,unknown,,,PHY_01047,False,True,,Metro
+CAI-c44dac5ba604fdac,OSM,OSM:node_316633428,MATCH-1388,node_5194295704,Line 1,السادات,Sadat,30.0443604,31.235563,subway,stop_position,unknown,,,PHY_01047,False,True,,Metro
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T1-R019,Line 1,السادات,Sadat,30.04444444,31.23555556,subway,station_record,unknown,26 Sep 1987,day,,True,True,,Metro
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T2-R010,Line 2,السادات,Sadat,30.04444444,31.23555556,subway,station_record,unknown,26 Sep 1987,day,,True,True,,Metro
+CAI-c474f6d6a1f73aa4,Wikipedia,Wikipedia:WIKI-ST-8c74aeefe62fffec,MATCH-4010,WIKI-T1-R003,Line 1,جامعة العاصمة,Capital University metro station,29.86888889,31.32027778,subway,station_record,unknown,2002,year,,False,True,,Metro
+CAI-c54c69bdb686fec0,OSM,OSM:node_13863499676,MATCH-0680,node_13863499676,,موقف ميكروباص حلوان,,30.0156889,31.2170267,bus,bus_stop,unknown,,,PHY_00498,False,True,,Bus
+CAI-c5716b5266f000ed,OSM,OSM:way_60101353,MATCH-3998,way_60101353,,محطة أتوبيس دوران شبرا,Dawaran Shubra Terminal,30.0805284,31.2458708,bus,bus_station,unknown,,,PHY_01313,False,True,,Bus
+CAI-c61d7c8a0eb09248,GeoNames,GeoNames:8357704,MATCH-0064,8357704,,الدقي,Ad Duqqī,30.03856,31.21289,subway,station_record,unknown,,,,True,True,,Metro
+CAI-c61d7c8a0eb09248,OSM,OSM:node_316632940,MATCH-0064,node_316632940,,الدقى,Dokki,30.0382224,31.2120446,subway,station,unknown,,,PHY_01045,False,True,,Metro
+CAI-c61d7c8a0eb09248,OSM,OSM:node_316632940,MATCH-0064,node_9076904709,Line 2,الدقى,Dokki,30.0381895,31.2120231,subway,stop_position,unknown,,,PHY_01045,False,True,,Metro
+CAI-c61d7c8a0eb09248,Wikipedia,Wikipedia:WIKI-ST-43fce54c3eb2663e,MATCH-0064,WIKI-T2-R008,Line 2,الدقي,Dokki,30.03833333,31.21194444,subway,station_record,unknown,19 Apr 1999,day,,True,True,,Metro
+CAI-c6479f74bb3c119d,OSM,OSM:way_1531391170,MATCH-3886,way_1531391170,,النزهة الجديدة (جراج جسر السويس),Al Nozha Al Gadida,30.125324,31.363537,bus,bus_station,unknown,,,PHY_01468,False,True,,Bus
+CAI-c6607202fedc35ee,OSM,OSM:node_5105685779,MATCH-1783,node_5105685779,,محطة اتوبيس الرشاح,Elrshah bus station,30.1260286,31.2981418,bus,bus_station,unknown,,,PHY_01330,False,True,,Bus
+CAI-c67afae99d9734a6,OSM,OSM:node_13974868201,MATCH-0960,node_13974868201,,موقف اللوتس,,30.0170355,31.5184655,bus,bus_stop,unknown,,,PHY_00706,False,True,,Bus
+CAI-c71802f04b50e169,OSM,OSM:node_7153613352,MATCH-3008,node_7153613352,,هارون,Haroun,30.1011092,31.332762,subway,station,unknown,,,PHY_01938,False,True,,Metro
+CAI-c71802f04b50e169,OSM,OSM:node_7153613352,MATCH-3008,node_7308408910,Line 3,هارون,Haroun,30.1011332,31.3327178,subway,stop_position,unknown,,,PHY_01938,False,True,,Metro
+CAI-c71802f04b50e169,Wikipedia,Wikipedia:WIKI-ST-c86ada4c9bc7294c,MATCH-3008,WIKI-T3-R010,Line 3,هارون,Haroun,30.10111111,31.33277778,subway,station_record,unknown,2019,year,,True,True,,Metro
+CAI-c73e3a7fe98eb264,OSM,OSM:node_11393655863,MATCH-0270,node_11393655863,,,Sphinx,29.9754831,31.1402132,bus,bus_station,unknown,,,PHY_00178,False,True,,Bus
+CAI-c75593c0d3645e43,OSM,OSM:way_1536109546,MATCH-3941,way_1536109546,,موقف المرج الدديدة,,30.1636607,31.3393462,bus,bus_station,unknown,,,PHY_00483,False,True,,Bus
+CAI-c7613ac99122e880,OSM,OSM:node_14107180933,MATCH-0977,node_14107180933,,جامعة حلوان,Helwan University,29.8690198,31.3203657,subway,station,unknown,,,PHY_00723,False,True,,Metro
+CAI-c7613ac99122e880,OSM,OSM:node_14107180933,MATCH-0977,node_316637586,Line 1,جامعة حلوان,Helwan University,29.8690253,31.320377,subway,stop_position,unknown,,,PHY_00723,False,True,,Metro
+CAI-c8e4785d9ca7b731,OSM,OSM:node_5134667330,MATCH-1805,node_5134667330,,,,30.0561636,31.36178,bus,bus_station,unknown,,,PHY_01346,False,True,,Bus
+CAI-ca4b8116d681658f,OSM,OSM:node_6123242594,MATCH-2042,node_6123242594,,موقف المعادى حلوان,,30.0153857,31.2148172,bus,bus_stop,unknown,,,PHY_01467,False,True,,Bus
+CAI-ca61bf125ec08e55,OSM,OSM:node_5291320758,MATCH-1877,node_5291320758,,,Egyptian Airport,30.111688,31.3946963,bus,bus_station,unknown,,,PHY_01386,False,True,,Bus
+CAI-ca9ad89c1dd89746,OSM,OSM:node_13764445479,MATCH-0671,node_13764445479,,,,30.0794467,31.4353499,bus,bus_station,unknown,,,PHY_00489,False,True,,Bus
+CAI-cac74df4ad4a330d,OSM,OSM:node_13330232101,MATCH-0611,node_13330232101,,,minibuses,29.8917686,31.2197847,bus,bus_station,unknown,,,PHY_00440,False,True,,Bus
+CAI-cb4e44496844f6ab,OSM,OSM:way_1536109502,MATCH-3912,way_1536109502,,,,30.0160914,31.2112962,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-cb5952b145708f6d,OSM,OSM:way_538579546,MATCH-3992,way_538579546,,,,30.0781975,31.2177901,bus,bus_station,unknown,,,PHY_01193,False,True,,Bus
+CAI-cbc99def3924afa4,OSM,OSM:node_11431849132,MATCH-0295,node_11431849132,,,Visitor Center,29.9662765,31.1136316,bus,bus_stop,unknown,,,PHY_00198,False,True,,Bus
+CAI-ccd4309c8bf9b785,OSM,OSM:node_5194348148,MATCH-1842,node_2400937187,Line 3,الاهرام,Al Ahram,30.0913265,31.3265175,subway,stop_position,unknown,,,PHY_00929,False,True,,Metro
+CAI-ccd4309c8bf9b785,OSM,OSM:node_5194348148,MATCH-1842,node_5194348148,,الاهرام,Al Ahram,30.0913176,31.3264965,subway,station,unknown,,,PHY_00929,False,True,,Metro
+CAI-ccd4309c8bf9b785,Wikipedia,Wikipedia:WIKI-ST-421a3f97e518cae0,MATCH-1842,WIKI-T3-R011,Line 3,الأهرام,Al-Ahram,30.09138889,31.32638889,subway,station_record,unknown,2014,year,,True,True,,Metro
+CAI-cd04fbfa3e1f9fc5,GeoNames,GeoNames:8134053,MATCH-0048,8134053,,محطة سانت تريزا,Maḩaţţat Sānt Tirīzā,30.08913,31.24543,subway,station_record,unknown,,,,True,True,,Metro
+CAI-cd04fbfa3e1f9fc5,OSM,OSM:node_316634831,MATCH-0048,node_316634831,,سانت تيريزا,Sainte Teresa,30.0883026,31.2454098,subway,station,unknown,,,PHY_01050,False,True,,Metro
+CAI-cd04fbfa3e1f9fc5,OSM,OSM:node_316634831,MATCH-0048,node_4978060976,Line 2,سانت تيريزا,Sainte Teresa,30.0883471,31.2453432,subway,stop_position,unknown,,,PHY_01050,False,True,,Metro
+CAI-cd04fbfa3e1f9fc5,Wikipedia,Wikipedia:WIKI-ST-405b0da26ffa151b,MATCH-0048,WIKI-T2-R016,Line 2,سانتا تريزا,St. Teresa,30.08833333,31.24555556,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-cdeb7f3346856024,OSM,OSM:node_4567702389,MATCH-1698,node_4567702389,,,,30.1628496,31.3094329,bus,bus_station,unknown,,,PHY_01291,False,True,,Bus
+CAI-ce78e0f3fb82cf68,OSM,OSM:way_1536109522,MATCH-3923,way_1536109522,,,,29.981929,31.2121413,bus,bus_station,unknown,,,PHY_01394,False,True,,Bus
+CAI-ce8524c1178a4406,OSM,OSM:node_9159388953,MATCH-3507,node_7559205785,Line 3,مترو النزهة,,30.1281362,31.3605164,subway,stop_position,unknown,,,PHY_01976,False,True,,Metro
+CAI-ce8524c1178a4406,OSM,OSM:node_9159388953,MATCH-3507,node_9159388953,,النزهة‎,El Nozha,30.1281171,31.3605199,subway,station,unknown,,,PHY_01976,False,True,,Metro
+CAI-ce8524c1178a4406,Wikipedia,Wikipedia:WIKI-ST-230822921e48d3f8,MATCH-3507,WIKI-T3-R006,Line 3,النزهة,El-Nozha,30.12833333,31.36,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-ced00fcb828baadb,OSM,OSM:node_13439398247,MATCH-0624,node_13439398247,,,,29.9660784,31.1138951,bus,bus_station,unknown,,,PHY_00198,False,True,,Bus
+CAI-cfbbb56227581fc3,OSM,OSM:node_11345823649,MATCH-0257,node_11345823649,,,,30.0847246,31.6425116,bus,bus_stop,unknown,,,PHY_00166,False,True,,Bus
+CAI-cfc7faffa8e73ed1,OSM,OSM:node_13330333001,MATCH-0612,node_13330333001,,,,29.895601,31.2278539,bus,bus_stop,unknown,,,PHY_00441,False,True,,Bus
+CAI-d033537d67276265,OSM,OSM:node_563641120,MATCH-1962,node_563641120,,,,30.0553882,30.9963744,bus,bus_stop,unknown,,,PHY_01422,False,True,,Bus
+CAI-d03366a34156b012,OSM,OSM:node_9172627017,MATCH-3516,node_9172627017,,موقف سيارات مدينة بدر,,30.1354733,31.7351227,bus,bus_stop,unknown,,,PHY_02125,False,True,,Bus
+CAI-d08c6c1a3d091165,OSM,OSM:way_1531391150,MATCH-3869,way_1531391150,,,Masaken Al Wehda,30.1201984,31.2584116,bus,bus_station,unknown,,,PHY_01362,False,True,,Bus
+CAI-d18d1802e0567166,GeoNames,GeoNames:8134056,MATCH-0051,8134056,,محمد نجيب,Muḩammad Najīb,30.04505,31.24387,subway,station_record,unknown,,,,True,True,,Metro
+CAI-d18d1802e0567166,OSM,OSM:node_329978615,MATCH-0051,node_329978615,,محمد نجيب,Mohamed Naguib,30.0453923,31.244276,subway,station,unknown,,,PHY_01153,False,True,,Metro
+CAI-d18d1802e0567166,OSM,OSM:node_329978615,MATCH-0051,node_9076939018,Line 2,محمد نجيب,Mohamed Naguib,30.0454058,31.2443542,subway,stop_position,unknown,,,PHY_01153,False,True,,Metro
+CAI-d18d1802e0567166,Wikipedia,Wikipedia:WIKI-ST-86eab055bc3eb99d,MATCH-0051,WIKI-T2-R011,Line 2,محمد نجيب,Mohamed Naguib,30.04527778,31.24416667,subway,station_record,unknown,Sep 1998,month,,True,True,,Metro
+CAI-d22cc88589ed1571,OSM,OSM:node_13330223903,MATCH-0610,node_13330223903,,,minibuses,29.8505608,31.2416039,bus,bus_station,unknown,,,PHY_00439,False,True,,Bus
+CAI-d39abe2e48ce256e,OSM,OSM:node_11926766474,MATCH-0407,node_11926766472,Line 3,التوفيقية,Al-Tawfikia,30.0650897,31.2021241,subway,stop_position,unknown,,,PHY_00287,False,True,,Metro
+CAI-d39abe2e48ce256e,OSM,OSM:node_11926766474,MATCH-0407,node_11926766474,,التوفيقية,Al-Tawfikia,30.0650735,31.2021562,subway,station,unknown,,,PHY_00287,False,True,,Metro
+CAI-d39abe2e48ce256e,Wikipedia,Wikipedia:WIKI-ST-ff84f58a25b252c9,MATCH-0407,WIKI-T3-R030,Line 3,التوفيقية,Tawfikia,30.06527778,31.2025,subway,station_record,unknown,15 May 2024,day,,True,True,,Metro
+CAI-d3e98b6d89c6d7af,OSM,OSM:way_1210062067,MATCH-3725,way_1210062067,,,,30.2943494,31.745216,bus,bus_station,unknown,,,PHY_01426,False,True,,Bus
+CAI-d3f8ed5fb7d6692d,OSM,OSM:node_14184579078,MATCH-0991,node_14184579078,,موقف ميكروباصات,,30.0461504,31.0520838,bus,bus_station,unknown,,,PHY_00495,False,True,,Bus
+CAI-d453946d5a7c4c3c,OSM,OSM:way_1536109506,MATCH-3916,way_1536109506,,,,30.0161353,31.2116146,bus,bus_boarding_platform,unknown,,,PHY_00732,False,True,,Bus
+CAI-d4d5b8dea074b98b,OSM,OSM:way_1531391176,MATCH-3892,way_1531391176,,موقف قليوب,Qalyoub Bus Station,30.1810539,31.1997797,bus,bus_station,unknown,,,PHY_01397,False,True,,Bus
+CAI-d63e6808a9f62849,OSM,OSM:way_1531391100,MATCH-3829,way_1531391100,,موقف الشباب (العبور),Al Obour Shabab Stop Area,30.2728673,31.4847741,bus,bus_station,unknown,,,PHY_01550,False,True,,Bus
+CAI-d649ba83eea7dacb,OSM,OSM:node_5348846068,MATCH-1894,node_316638531,Line 1,المعصرة,Al-Maasara,29.9060831,31.2996691,subway,stop_position,unknown,,,PHY_01056,False,True,,Metro
+CAI-d649ba83eea7dacb,OSM,OSM:node_5348846068,MATCH-1894,node_5348846068,,المعصرة,Al-Maasara,29.9061043,31.2997264,subway,station,unknown,,,PHY_01056,False,True,,Metro
+CAI-d649ba83eea7dacb,Wikipedia,Wikipedia:WIKI-ST-536fd1da0d3503e7,MATCH-1894,WIKI-T1-R006,Line 1,المعصرة,El-Maasara,29.90611111,31.29972222,subway,station_record,unknown,26 Sep 1987,day,,True,True,,Metro
+CAI-d653d31584de2463,OSM,OSM:node_7264909244,MATCH-3069,node_7264909244,,,King Khufu,29.9810987,31.13491,bus,bus_station,unknown,,,PHY_01966,False,True,,Bus
+CAI-d738f73c8e8bd38e,OSM,OSM:node_11495591793,MATCH-0318,node_11495591793,,محطه مترو محور الضبعة  (محور روض الفرج),El-Dabaa Axis Metro Station (Rod El-Farag Axis),30.1018837,31.1841656,subway,station,unknown,,,PHY_00163,False,True,,Metro
+CAI-d7c0a71d7fd1f5fc,OSM,OSM:way_1531391173,MATCH-3889,way_1531391173,,,,30.0729087,31.2859133,bus,bus_station,unknown,,,PHY_01315,False,True,,Bus
+CAI-d83a9492f8d6509a,OSM,OSM:node_4386923200,MATCH-1680,node_4386923200,,,,30.0776925,31.21005,bus,bus_stop,unknown,,,PHY_01279,False,True,,Bus
+CAI-d83c0fce7dfa0dc1,GeoNames,GeoNames:8357672,MATCH-0058,8357672,,روض الفرج,Rawḑ al Faraj,30.07938,31.24417,subway,station_record,unknown,,,,True,True,,Metro
+CAI-d83c0fce7dfa0dc1,OSM,OSM:node_316634715,MATCH-0058,node_316634715,,محطة مترو روض الفرج,Rawd El-Farag,30.0805647,31.245351,subway,station,unknown,,,PHY_01049,False,True,,Metro
+CAI-d83c0fce7dfa0dc1,OSM,OSM:node_316634715,MATCH-0058,node_4978060979,Line 2,روض الفرج,Rawd El-Farag,30.0805735,31.2452966,subway,stop_position,unknown,,,PHY_01049,False,True,,Metro
+CAI-d83c0fce7dfa0dc1,Wikipedia,Wikipedia:WIKI-ST-95d6e6830309916e,MATCH-0058,WIKI-T2-R015,Line 2,روض الفرج,Road El-Farag,30.08055556,31.24555556,subway,station_record,unknown,1 Oct 1996,day,,True,True,,Metro
+CAI-d900d6e9b6874d12,OSM,OSM:node_570066406,MATCH-1973,node_570066406,,,Al Ordoniya,30.2950824,31.7452257,bus,bus_stop,unknown,,,PHY_01426,False,True,,Bus
+CAI-d9f9d954ba02c83b,OSM,OSM:way_1232410839,MATCH-3744,way_1232410839,,,,30.0502666,31.2337295,bus,bus_boarding_platform,unknown,,,PHY_00200,False,True,,Bus
+CAI-d9fcb2665a8668e6,GeoNames,GeoNames:359542,MATCH-0021,359542,,عين شمس,‘Ayn Shams,30.131,31.31911,subway,station_record,unknown,,,,True,True,,Metro
+CAI-d9fcb2665a8668e6,OSM,OSM:node_5349031069,MATCH-0021,node_1642286403,Line 1,عين شمس,Ain Shams,30.1310105,31.319109,subway,stop_position,unknown,,,PHY_00791,False,True,,Metro
+CAI-d9fcb2665a8668e6,OSM,OSM:node_5349031069,MATCH-0021,node_5349031069,,عين شمس,Ain Shams,30.1310378,31.3190751,subway,station,unknown,,,PHY_00791,False,True,,Metro
+CAI-d9fcb2665a8668e6,Wikipedia,Wikipedia:WIKI-ST-066a734a1ef4cf6e,MATCH-0021,WIKI-T1-R032,Line 1,عين شمس,Ain Shams,30.13111111,31.31916667,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-da9ba6d7a6c4d14c,OSM,OSM:node_14138467055,MATCH-0987,node_14138467055,,اتوبيسات هضبه الهرم,,29.9809374,31.1125344,bus,bus_stop,unknown,,,PHY_00731,False,True,,Bus
+CAI-dc84d3f381089d8b,OSM,OSM:node_1099710905,MATCH-0218,node_1099710905,,,High Jet,30.0603712,31.24369,bus,bus_station,unknown,,,PHY_00132,False,True,,Bus
+CAI-dcc9cbc6c59431bd,OSM,OSM:node_5451349021,MATCH-1932,node_5451349021,,,Giza to Cairo bus Stop,29.9846167,31.1353556,bus,bus_stop,unknown,,,PHY_01406,False,True,,Bus
+CAI-dd68b555c7fb2d6f,OSM,OSM:way_1531391107,MATCH-3836,way_1531391107,,موقف ميدان العمال,Ommal Square Stopping Area,29.9970605,31.432172,bus,bus_station,unknown,,,PHY_01376,False,True,,Bus
+CAI-ddadc94b955885d9,OSM,OSM:way_1531391099,MATCH-3828,way_1531391099,,مجمع مواقف النقل الجماعي الف مسكن,Public Transportation Terminal Complex,30.1209219,31.3426812,bus,bus_station,unknown,,,PHY_00722,False,True,,Bus
+CAI-de88970cffc2171a,OSM,OSM:node_12250242531,MATCH-0484,node_12204679423,monorail:name:خط مونوريل شرق النيل,الحي الحكومي,Governmental District,30.0080177,31.7448163,monorail,stop_position,unknown,,,PHY_00308,False,True,,Monorail
+CAI-de88970cffc2171a,OSM,OSM:node_12250242531,MATCH-0484,node_12250242531,,الحي الحكومي,Governmental District,30.0079754,31.7448167,monorail,station,unknown,,,PHY_00308,False,True,,Monorail
+CAI-dea9f55c476baaa9,OSM,OSM:way_1531391124,MATCH-3849,way_1531391124,,موقف ميدان ركن الفاروق,Rokn Al Farouq Sq.,29.8467388,31.2955781,bus,bus_station,unknown,,,PHY_02130,False,True,,Bus
+CAI-df182af82d3c1bb4,OSM,OSM:node_7984340768,MATCH-3279,node_1097799466,monorail:name:minimetro,,Car Park,30.1164212,31.4014035,monorail,stop_position,unknown,,,PHY_00127,False,True,,Monorail
+CAI-df182af82d3c1bb4,OSM,OSM:node_7984340768,MATCH-3279,node_7984340768,,,Car Park,30.1164661,31.4013746,monorail,station,unknown,,,PHY_00127,False,True,,Monorail
+CAI-dfb98c69d863301b,GeoNames,GeoNames:8356594,MATCH-0054,8356594,,المطرية,Al Maţarīyah,30.12134,31.31388,subway,station_record,unknown,,,,True,True,,Metro
+CAI-dfb98c69d863301b,OSM,OSM:node_5349031070,MATCH-0054,node_316643099,Line 1,المطرية,El-Matareyya,30.1213759,31.3139785,subway,stop_position,unknown,,,PHY_01068,False,True,,Metro
+CAI-dfb98c69d863301b,OSM,OSM:node_5349031070,MATCH-0054,node_5349031070,,المطرية,El-Matareyya,30.1213801,31.3139749,subway,station,unknown,,,PHY_01068,False,True,,Metro
+CAI-dfb98c69d863301b,Wikipedia,Wikipedia:WIKI-ST-74292f971df44938,MATCH-0054,WIKI-T1-R031,Line 1,المطرية,El-Matareyya,30.12138889,31.31388889,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-dfbe0975a8ad3d90,OSM,OSM:node_10592172407,MATCH-0149,node_10592172407,,شارع عمر بن الخطاب,,30.0493463,31.3885233,bus,bus_stop,unknown,,,PHY_00076,False,True,,Bus
+CAI-e0f92a645065e9fc,OSM,OSM:node_7021887787,MATCH-2959,node_7021887787,,,East Delta Travel Co,30.0604924,31.2433781,bus,bus_stop,unknown,,,PHY_00132,False,True,,Bus
+CAI-e1bcbd786a9d8ac3,OSM,OSM:node_13863516507,MATCH-0682,node_13863516507,,Go Bus(المكتب الرئيسي)(مراد),,30.0184628,31.214553,bus,bus_stop,unknown,,,PHY_00499,False,True,,Bus
+CAI-e289884772640e95,GeoNames,GeoNames:8537455,MATCH-0066,8537455,,السيدة زينب,As Sayyidah Zaynab,30.02916,31.23545,subway,station_record,unknown,,,,True,True,,Metro
+CAI-e289884772640e95,OSM,OSM:node_5349031090,MATCH-0066,node_316639686,Line 1,السيدة زينب,Sayyeda Zeinab,30.0292919,31.2353264,subway,stop_position,unknown,,,PHY_01060,False,True,,Metro
+CAI-e289884772640e95,OSM,OSM:node_5349031090,MATCH-0066,node_5349031090,,السيدة زينب,Sayyeda Zeinab,30.0292488,31.2353861,subway,station,unknown,,,PHY_01060,False,True,,Metro
+CAI-e289884772640e95,Wikipedia,Wikipedia:WIKI-ST-b44c563e7c01e8f5,MATCH-0066,WIKI-T1-R017,Line 1,السيدة زينب,Al-Sayeda Zeinab,30.02916667,31.23527778,subway,station_record,unknown,1987,year,,True,True,,Metro
+CAI-e3995cfffd10688c,OSM,OSM:node_7153613351,MATCH-3007,node_7153613351,,نادي الشمس‎,El Shams Club,30.1223062,31.3439721,subway,station,unknown,,,PHY_01937,False,True,,Metro
+CAI-e3995cfffd10688c,OSM,OSM:node_7153613351,MATCH-3007,node_7302135245,Line 3,نادي الشمس‎,El Shams Club,30.1223389,31.3439452,subway,stop_position,unknown,,,PHY_01937,False,True,,Metro
+CAI-e3995cfffd10688c,Wikipedia,Wikipedia:WIKI-ST-7acf56e1c25a671e,MATCH-3007,WIKI-T3-R007,Line 3,نادي الشمس,Nadi El-Shams,30.12222222,31.34388889,subway,station_record,unknown,2019,year,,True,True,,Metro
+CAI-e3fa32276deff0be,OSM,OSM:way_1536109525,MATCH-3925,way_1536109525,,موقف كوبري عرابي,,30.1218288,31.2503927,bus,bus_station,unknown,,,PHY_00827,False,True,,Bus
+CAI-e4633a9d76b5569a,OSM,OSM:way_1231111105,MATCH-3737,way_1231111105,,,Microbus Station,30.0495899,31.232329,bus,bus_station,unknown,,,PHY_02198,False,True,,Bus
+CAI-e4d725300d1366b7,OSM,OSM:node_2657950548,MATCH-1262,node_2657950548,,,,30.0181958,31.4990642,bus,bus_stop,unknown,,,PHY_00944,False,True,,Bus
+CAI-e55b021419d083b5,OSM,OSM:node_573760476,MATCH-1978,node_573760476,,,,30.0393593,31.0143429,bus,bus_stop,unknown,,,PHY_01430,False,True,,Bus
+CAI-e7a33bf943a747e8,OSM,OSM:way_1531391180,MATCH-3895,way_1531391180,,موقف مساكن عين شمس,Masaken Ain Shams Terminal,30.1356015,31.349919,bus,bus_station,unknown,,,PHY_01415,False,True,,Bus
+CAI-e85638cf394a9fc8,OSM,OSM:node_4357477196,MATCH-1679,node_4357477196,,جو باص,Go Bus,30.0583089,31.3015364,bus,bus_station,unknown,,,PHY_01278,False,True,,Bus
+CAI-e85f9303389303d5,OSM,OSM:node_9160395525,MATCH-3509,node_9076904698,Line 2,ساقية مكي,Sakiat Mekki,29.9954876,31.2086404,subway,stop_position,unknown,,,PHY_02118,False,True,,Metro
+CAI-e85f9303389303d5,OSM,OSM:node_9160395525,MATCH-3509,node_9160395525,,ساقية مكي,Sakiat Mekki,29.9954853,31.208614,subway,station,unknown,,,PHY_02118,False,True,,Metro
+CAI-e85f9303389303d5,Wikipedia,Wikipedia:WIKI-ST-6208b78580bb5522,MATCH-3509,WIKI-T2-R002,Line 2,ساقية مكي,Sakiat Mekky,29.99555556,31.20861111,subway,station_record,unknown,17 Jan 2005,day,,True,True,,Metro
+CAI-e8a6f9e6f85067b3,OSM,OSM:way_1531391184,MATCH-3898,way_1531391184,,موقف داندي مول,Dandy Mall Terminal,30.0604545,31.0290635,bus,bus_station,unknown,,,PHY_00692,False,True,,Bus
+CAI-e8b433a8e34298e7,OSM,OSM:way_1504131492,MATCH-3818,way_1504131492,,,,30.0555177,31.4124778,bus,bus_station,unknown,,,PHY_00490,False,True,,Bus
+CAI-e975eb9c3b418326,OSM,OSM:way_1531391152,MATCH-3870,way_1531391152,,موقف مساكن زينهم,Masaken Zeinhom,30.0227387,31.2443749,bus,bus_station,unknown,,,PHY_01030,False,True,,Bus
+CAI-e9a0591e533df226,OSM,OSM:way_1188364879,MATCH-3719,way_1188364879,,,Mini Bus Station,30.1073487,30.8864963,bus,bus_station,unknown,,,PHY_02191,False,True,,Bus
+CAI-e9a14ff1637cefdb,OSM,OSM:way_1531391155,MATCH-3873,way_1531391155,,,7th District (6th of October),29.9832537,30.9393994,bus,bus_station,unknown,,,PHY_01413,False,True,,Bus
+CAI-e9b0ceff552ba025,OSM,OSM:node_11495591841,MATCH-0321,node_11495591840,Line 3,,Al-Kawmeiah,30.0931687,31.20887,subway,stop_position,unknown,,,PHY_00217,False,True,,Metro
+CAI-e9b0ceff552ba025,OSM,OSM:node_11495591841,MATCH-0321,node_11495591841,,القومية,Al-Kawmeiah,30.0932033,31.2088797,subway,station,unknown,,,PHY_00217,False,True,,Metro
+CAI-e9b0ceff552ba025,Wikipedia,Wikipedia:WIKI-ST-c2d1afe59b4271af,MATCH-0321,WIKI-T3-R027,Line 3,القومية,El-Qawmia,30.09333333,31.20888889,subway,station_record,unknown,1 Jan 2024,day,,True,True,,Metro
+CAI-ea951b38e5863c4d,OSM,OSM:node_8777099717,MATCH-3419,node_8777099717,,,Al Galaa Club,30.0978125,31.3472092,bus,bus_stop,unknown,,,PHY_02104,False,True,,Bus
+CAI-eac6dd658428f28a,OSM,OSM:node_10676144205,MATCH-0152,node_10676144205,,,,30.0346777,31.2377587,bus,bus_stop,unknown,,,PHY_00079,False,True,,Bus
+CAI-eae81f2b1cf6cc9d,OSM,OSM:way_1531391135,MATCH-3858,way_1531391135,,موقف توشكى حلوان,,29.8537386,31.3317535,bus,bus_station,unknown,,,PHY_00937,False,True,,Bus
+CAI-eb23d17cc2002fce,OSM,OSM:node_14127998448,MATCH-0979,node_14127998448,,موقف 28,28 Bus Station,29.9909044,31.1333275,bus,bus_station,unknown,,,PHY_00724,False,True,,Bus
+CAI-ebc61b7ae0fe559b,OSM,OSM:node_331946468,MATCH-1513,node_331946468,,,,30.0783604,31.2174016,bus,bus_station,unknown,,,PHY_01162,False,True,,Bus
+CAI-ed5ed8aacca9d764,OSM,OSM:node_11328539169,MATCH-0253,node_11328539169,,محطه مترو محور الضبعة  (محور روض الفرج),El-Dabaa Axis Metro Station (Rod El-Farag Axis),30.1022462,31.1842088,subway,station,unknown,,,PHY_00163,False,True,,Metro
+CAI-ef155d4c13433910,OSM,OSM:node_11923457960,MATCH-0390,node_11923457958,Line 3,وادي النيل,Wadi El Nile,30.0584594,31.2009903,subway,stop_position,unknown,,,PHY_00273,False,True,,Metro
+CAI-ef155d4c13433910,OSM,OSM:node_11923457960,MATCH-0390,node_11923457960,,وادي النيل,Wadi El Nile,30.0584617,31.2010183,subway,station,unknown,,,PHY_00273,False,True,,Metro
+CAI-ef155d4c13433910,Wikipedia,Wikipedia:WIKI-ST-fb83110cbed973ab,MATCH-0390,WIKI-T3-R031,Line 3,وادي النيل,Wadi El Nile,30.05833333,31.20111111,subway,station_record,unknown,15 May 2024,day,,True,True,,Metro
+CAI-efc33b94ebb3eb41,OSM,OSM:way_1531391119,MATCH-3845,way_1531391119,,موقف ابو الريش,Abou Al Reesh,30.0283522,31.2372835,bus,bus_station,unknown,,,PHY_02227,False,True,,Bus
+CAI-f04e77c2c9358ca8,OSM,OSM:way_1536109538,MATCH-3934,way_1536109538,,موقف الدقي,,30.0376243,31.2113155,bus,bus_station,unknown,,,PHY_00447,False,True,,Bus
+CAI-f0d90cf9a174e514,OSM,OSM:node_14350442123,MATCH-1014,node_14350442123,,موقف ميكروباصات المترو (جامعه القاهره),,30.0296392,31.1777383,bus,bus_stop,unknown,,,PHY_00750,False,True,,Bus
+CAI-f0de54f0d5c33b70,OSM,OSM:node_8777090818,MATCH-3418,node_8777090818,,,Le Meridien Hotal,30.0915511,31.3361469,bus,bus_stop,unknown,,,PHY_02103,False,True,,Bus
+CAI-f168fef824bfc39d,OSM,OSM:way_1210062065,MATCH-3723,way_1210062065,,,,30.2942941,31.7450016,bus,bus_station,unknown,,,PHY_02194,False,True,,Bus
+CAI-f18f2b4aa18a3004,OSM,OSM:node_5344953908,MATCH-1884,node_316638393,Line 1,حدائق حلوان,Hadayeq Helwan,29.8971768,31.3040386,subway,stop_position,unknown,,,PHY_01055,False,True,,Metro
+CAI-f18f2b4aa18a3004,OSM,OSM:node_5344953908,MATCH-1884,node_5344953908,,حدائق حلوان,Hadayeq Helwan,29.8971871,31.3040668,subway,station,unknown,,,PHY_01055,False,True,,Metro
+CAI-f18f2b4aa18a3004,Wikipedia,Wikipedia:WIKI-ST-f28cf5b184280247,MATCH-1884,WIKI-T1-R005,Line 1,حدائق حلوان,Hadayek Helwan,29.89722222,31.30416667,subway,station_record,unknown,1997,year,,True,True,,Metro
+CAI-f192a76267942ef3,OSM,OSM:node_11379652507,MATCH-0266,node_11379652507,,,,30.0736156,31.5026213,bus,bus_stop,unknown,,,PHY_00175,False,True,,Bus
+CAI-f1cbca0b8124c22b,OSM,OSM:way_93178286,MATCH-4000,way_93178286,,محطة الاتوبيس,Cairo Airport Terminal (CTA),30.1190007,31.3983401,bus,bus_station,unknown,,,PHY_01206,False,True,,Bus
+CAI-f1d71d3f787170eb,OSM,OSM:way_1318989136,MATCH-3762,node_12206848818,monorail:name:خط مونوريل شرق النيل,جامعة الازهر,El Azhar University,30.0537765,31.3247217,monorail,stop_position,unknown,,,PHY_00333,False,True,,Monorail
+CAI-f1d71d3f787170eb,OSM,OSM:way_1318989136,MATCH-3762,way_1318989136,,جامعة الأزهر,Al-Azhar University,30.0537446,31.3247554,monorail,station,unknown,,,PHY_00333,False,True,,Monorail
+CAI-f25e8a8828d156c8,OSM,OSM:node_8329475730,MATCH-3339,node_8329475730,,,Métro/tramway to City center (Ataba),30.1474668,31.4209078,bus,bus_station,unknown,,,PHY_02073,False,True,,Bus
+CAI-f301a695fdb879c7,OSM,OSM:way_1531391175,MATCH-3891,way_1531391175,,موقف كوبري العباسية,,30.0733285,31.2849147,bus,bus_station,unknown,,,PHY_00980,False,True,,Bus
+CAI-f3421bb0293c669c,OSM,OSM:node_12346009077,MATCH-0496,node_12346009077,,محطة أتوبيسات مواصلات مصر أكتوبر,Mwasalat Misr Bus October Terminal,29.9658659,30.9659603,bus,bus_station,unknown,,,PHY_00350,False,True,,Bus
+CAI-f428a4678ae80e33,OSM,OSM:way_1227305591,MATCH-3734,way_1227305591,,محطة الأتوبيس الرئيسية الرحاب الجديدة,El Rehab New Main Bus Station,30.0735985,31.503263,bus,bus_station,unknown,,,PHY_00175,False,True,,Bus
+CAI-f45fa51a365fc19f,Wikipedia,Wikipedia:WIKI-ST-2a7ac8e399c6e37e,MATCH-4009,WIKI-T1-R024,Line 1,الدمرداش,El-Demerdash,30.07722222,31.27777778,subway,station_record,unknown,Apr 1989,month,,True,True,,Metro
+CAI-f50737ed3f7505ea,OSM,OSM:node_7984340765,MATCH-3278,node_7984340765,,,Air Mall,30.1248681,31.4030778,monorail,station,unknown,,,PHY_02053,False,True,,Monorail
+CAI-f50737ed3f7505ea,OSM,OSM:node_7984340765,MATCH-3278,node_7984340766,monorail:name:minimetro,,Air Mall,30.1248714,31.4029523,monorail,stop_position,unknown,,,PHY_02053,False,True,,Monorail
+CAI-f524a5718f16ee47,OSM,OSM:way_1531391147,MATCH-3867,way_1531391147,,موقف الاباجية,Al Abageyah Terminal,30.0241221,31.2635577,bus,bus_station,unknown,,,PHY_01369,False,True,,Bus
+CAI-f57b55850fd52370,GeoNames,GeoNames:8356732,MATCH-0056,8356732,,غمرة,Ghamrah,30.06889,31.26475,subway,station_record,unknown,,,,True,True,,Metro
+CAI-f57b55850fd52370,OSM,OSM:node_5349031080,MATCH-0056,node_316642043,Line 1,الغمرة,Ghamra,30.0689464,31.264684,subway,stop_position,unknown,,,PHY_01061,False,True,,Metro
+CAI-f57b55850fd52370,OSM,OSM:node_5349031080,MATCH-0056,node_5349031080,,الغمرة,Ghamra,30.068964,31.2646738,subway,station,unknown,,,PHY_01061,False,True,,Metro
+CAI-f57b55850fd52370,Wikipedia,Wikipedia:WIKI-ST-e32b32ac0766b0a6,MATCH-0056,WIKI-T1-R023,Line 1,غمرة,Ghamra,30.06888889,31.26472222,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-f6174b4d7a7e693f,GeoNames,GeoNames:356209,MATCH-0015,356209,,حمامات القبة,Ḩammāmāt al Qubbah,30.09118,31.29905,subway,station_record,unknown,,,,True,True,,Metro
+CAI-f6174b4d7a7e693f,OSM,OSM:node_5349031075,MATCH-0015,node_316643069,Line 1,حمامات القبة,Hammamat Al-Qobba,30.0903238,31.2981183,subway,stop_position,unknown,,,PHY_01064,False,True,,Metro
+CAI-f6174b4d7a7e693f,OSM,OSM:node_5349031075,MATCH-0015,node_5349031075,,حمامات القبة,Hammamat Al-Qobba,30.0903392,31.2981109,subway,station,unknown,,,PHY_01064,False,True,,Metro
+CAI-f6174b4d7a7e693f,Wikipedia,Wikipedia:WIKI-ST-8175c4f63a5460d7,MATCH-0015,WIKI-T1-R027,Line 1,حمامات القبة,Hammamat El-Qobba,30.09027778,31.29805556,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-f6182da93ed137a6,OSM,OSM:way_1531391153,MATCH-3871,way_1531391153,,,Imbaba Police Station,30.0750772,31.2222399,bus,bus_station,unknown,,,PHY_00955,False,True,,Bus
+CAI-f6c6a0a8103c0f7b,GeoNames,GeoNames:349582,MATCH-0005,349582,,سراي القبة,Sarāy al Qubbah,30.09789,31.3048,subway,station_record,unknown,,,,True,True,,Metro
+CAI-f6c6a0a8103c0f7b,OSM,OSM:node_5349031074,MATCH-0005,node_316643073,Line 1,سراي القبة,Saray Al-Qobba,30.0980536,31.3047806,subway,stop_position,unknown,,,PHY_01065,False,True,,Metro
+CAI-f6c6a0a8103c0f7b,OSM,OSM:node_5349031074,MATCH-0005,node_5349031074,,سراي القبة,Saray Al-Qobba,30.0980698,31.3047494,subway,station,unknown,,,PHY_01065,False,True,,Metro
+CAI-f6c6a0a8103c0f7b,Wikipedia,Wikipedia:WIKI-ST-5e3ec6586ec7d101,MATCH-0005,WIKI-T1-R028,Line 1,ساراي القبة,Saray El-Qobba,30.09805556,31.30472222,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-fab81ce992bd74e2,OSM,OSM:way_1436679983,MATCH-3799,way_1436679983,,موقف الجيزة,El Giza Station,30.0160523,31.2114821,bus,bus_station,unknown,,,PHY_00732,False,True,,Bus
+CAI-fad72479b4151cbf,OSM,OSM:node_5267638421,MATCH-1874,node_5267638421,,موقف الخانكه,,30.2235106,31.3600799,bus,bus_station,unknown,,,PHY_01383,False,True,,Bus
+CAI-fbc7082c5649102c,OSM,OSM:node_14350425591,MATCH-1012,node_14350425591,,موقف ميكروباصات الصفط تحت المحور,,30.0269729,31.2004701,bus,bus_stop,unknown,,,PHY_00748,False,True,,Bus
+CAI-fbea8005bc2b4779,OSM,OSM:way_1536109533,MATCH-3932,way_1536109533,,موقف مستشفى احمد ماهر,,30.0395472,31.2500904,bus,bus_station,unknown,,,PHY_00756,False,True,,Bus
+CAI-fc3142dfc73c039d,GeoNames,GeoNames:8537461,MATCH-0067,8537461,,الملك الصالح,Al Malik aş Şāliḩ,30.01767,31.23123,subway,station_record,unknown,,,,True,True,,Multimodal
+CAI-fc3142dfc73c039d,OSM,OSM:node_5349031092,MATCH-0067,node_5349031092,,الملك الصالح,Al-Malek Al-Saleh,30.0176827,31.2312066,subway|train,station,unknown,,,PHY_01392,False,True,,Multimodal
+CAI-fc3142dfc73c039d,Wikipedia,Wikipedia:WIKI-ST-997a45e7207a7ffe,MATCH-0067,WIKI-T1-R016,Line 1,الملك الصالح,El-Malek El-Saleh,30.01694444,31.23083333,subway,station_record,unknown,1995,year,,True,True,,Multimodal
+CAI-fcf41c98536f266f,OSM,OSM:node_5394515621,MATCH-1922,node_5394515621,,,Go Bus Giza Station,30.0181661,31.2148094,bus,bus_station,unknown,,,PHY_00499,False,True,,Bus
+CAI-fd36c9296ce4fdd0,OSM,OSM:way_1531391181,MATCH-3896,way_1531391181,,موقف اسبيكو,Isbiko Terminal,30.1808094,31.4126233,bus,bus_station,unknown,,,PHY_01809,False,True,,Bus
+CAI-fd61807260fab135,OSM,OSM:way_1319219238,MATCH-3773,way_1319219238,,,El Hosary,29.9748059,30.9418693,monorail,station,unknown,,,PHY_00338,False,True,,Monorail
+CAI-fd9320a42f93ee21,OSM,OSM:node_9159388949,MATCH-3503,node_7559190660,Line 3,محطة مترو الهايكستب ‎,El Haykestep,30.1439091,31.4048415,subway,stop_position,unknown,,,PHY_01972,False,True,,Metro
+CAI-fd9320a42f93ee21,OSM,OSM:node_9159388949,MATCH-3503,node_9159388949,,الهايكستب‎,El Haykestep,30.1438828,31.4048488,subway,station,unknown,,,PHY_01972,False,True,,Metro
+CAI-fd9320a42f93ee21,Wikipedia,Wikipedia:WIKI-ST-0fa84c37ae7aae93,MATCH-3503,WIKI-T3-R002,Line 3,الهايكستب,El Haykestep,30.14388889,31.40472222,subway,station_record,unknown,2020,year,,True,True,,Metro
+CAI-fdcf2a8bf311c4f0,OSM,OSM:node_5134666153,MATCH-1804,node_5134666153,,,,30.0559756,31.3574523,bus,bus_station,unknown,,,PHY_01345,False,True,,Bus
+CAI-fe0e6924477349eb,OSM,OSM:way_1536109535,MATCH-3933,way_1536109535,,موقف محطة مترو عين شمس,,30.1310746,31.3194405,bus,bus_station,unknown,,,PHY_00077,False,True,,Bus
+CAI-fe65cc92fdb137b0,OSM,OSM:node_14167896603,MATCH-0989,node_14167896603,,موقف ميكروباصات,,30.0107796,31.1419223,bus,bus_station,unknown,,,PHY_00733,False,True,,Bus
+CAI-fea7233ff50764fc,OSM,OSM:node_11495591842,MATCH-0322,node_11495591842,,البوهي,Al-Bohy,30.0821151,31.2104856,subway,station,unknown,,,PHY_00218,False,True,,Metro
+CAI-fea7233ff50764fc,OSM,OSM:node_11495591842,MATCH-0322,node_11495591843,Line 3,,Al-Bohy,30.0821212,31.2104581,subway,stop_position,unknown,,,PHY_00218,False,True,,Metro
+CAI-fea7233ff50764fc,Wikipedia,Wikipedia:WIKI-ST-075893eb06b10e6b,MATCH-0322,WIKI-T3-R026,Line 3,البوهي,El-Bohy,30.08222222,31.21055556,subway,station_record,unknown,1 Jan 2024,day,,True,True,,Metro
+CAI-fecf476c3adc9aeb,GeoNames,GeoNames:8356680,MATCH-0055,8356680,,كوبري القبة,Kūbrī al Qubbah,30.08722,31.29422,subway,station_record,unknown,,,,True,True,,Metro
+CAI-fecf476c3adc9aeb,OSM,OSM:node_5349031076,MATCH-0055,node_316643067,Line 1,كوبري القبة,Kobri Al-Qobba,30.0869499,31.2938354,subway,stop_position,unknown,,,PHY_01063,False,True,,Metro
+CAI-fecf476c3adc9aeb,OSM,OSM:node_5349031076,MATCH-0055,node_5349031076,,كوبري القبة,Kobri Al-Qobba,30.0869694,31.2938181,subway,station,unknown,,,PHY_01063,False,True,,Metro
+CAI-fecf476c3adc9aeb,Wikipedia,Wikipedia:WIKI-ST-13520393f4a0129b,MATCH-0055,WIKI-T1-R026,Line 1,كوبري القبة,Kobri El-Qobba,30.08694444,31.29388889,subway,station_record,unknown,1989,year,,True,True,,Metro
+CAI-fee4c39641fca299,OSM,OSM:way_1531391143,MATCH-3863,way_1531391143,,,7th District (Nasr City - Abd Allah Al Arabi St.),30.0416809,31.3295704,bus,bus_station,unknown,,,PHY_00609,False,True,,Bus

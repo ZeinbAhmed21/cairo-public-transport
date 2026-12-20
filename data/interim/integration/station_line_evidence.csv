@@ -1,0 +1,323 @@
+﻿station_id,source,source_entity_id,cleaning_group_id,source_record_id,source_line,line_id,source_line_id,opening_date_raw,opening_date,opening_date_precision
+CAI-0144944eedb961bd,Wikipedia,Wikipedia:WIKI-ST-0260f2c5e8a5c58b,MATCH-3567,WIKI-T3-R017,Line 3,Line 3,Line 3,2012,2012,year
+CAI-0144944eedb961bd,OSM,OSM:node_9710900077,MATCH-3567,node_1235803723,Line 3,Line 3,subway:ref:3,,,
+CAI-d9fcb2665a8668e6,Wikipedia,Wikipedia:WIKI-ST-066a734a1ef4cf6e,MATCH-0021,WIKI-T1-R032,Line 1,Line 1,Line 1,1989,1989,year
+CAI-d9fcb2665a8668e6,OSM,OSM:node_5349031069,MATCH-0021,node_1642286403,Line 1,Line 1,subway:ref:1,,,
+CAI-fea7233ff50764fc,Wikipedia,Wikipedia:WIKI-ST-075893eb06b10e6b,MATCH-0322,WIKI-T3-R026,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-fea7233ff50764fc,OSM,OSM:node_11495591842,MATCH-0322,node_11495591843,Line 3,Line 3,subway:ref:3,,,
+CAI-99e7e750e9f0f8cc,Wikipedia,Wikipedia:WIKI-ST-0eff7408d023472d,MATCH-3508,WIKI-T2-R001,Line 2,Line 2,Line 2,17 Jan 2005,2005-01-17,day
+CAI-99e7e750e9f0f8cc,OSM,OSM:node_9160333614,MATCH-3508,node_1131555201,Line 2,Line 2,subway:ref:2,,,
+CAI-fd9320a42f93ee21,Wikipedia,Wikipedia:WIKI-ST-0fa84c37ae7aae93,MATCH-3503,WIKI-T3-R002,Line 3,Line 3,Line 3,2020,2020,year
+CAI-fd9320a42f93ee21,OSM,OSM:node_9159388949,MATCH-3503,node_7559190660,Line 3,Line 3,subway:ref:3,,,
+CAI-07adfca2c167062b,Wikipedia,Wikipedia:WIKI-ST-11a1a131ffe5cdc4,MATCH-3505,WIKI-T3-R004,Line 3,Line 3,Line 3,2020,2020,year
+CAI-07adfca2c167062b,OSM,OSM:node_9159388951,MATCH-3505,node_7559190674,Line 3,Line 3,subway:ref:3,,,
+CAI-9e24c599243dd540,Wikipedia,Wikipedia:WIKI-ST-12ceb99907feadbd,MATCH-0394,WIKI-T3-R033,Line 3,Line 3,Line 3,15 May 2024,2024-05-15,day
+CAI-9e24c599243dd540,OSM,OSM:node_11923472313,MATCH-0394,node_11923472302,Line 3,Line 3,subway:ref:3,,,
+CAI-fecf476c3adc9aeb,Wikipedia,Wikipedia:WIKI-ST-13520393f4a0129b,MATCH-0055,WIKI-T1-R026,Line 1,Line 1,Line 1,1989,1989,year
+CAI-fecf476c3adc9aeb,OSM,OSM:node_5349031076,MATCH-0055,node_316643067,Line 1,Line 1,subway:ref:1,,,
+CAI-8d7f4681c89a0cfd,Wikipedia,Wikipedia:WIKI-ST-1da835dbaac2df88,MATCH-0052,WIKI-T1-R018,Line 1,Line 1,Line 1,1987,1987,year
+CAI-8d7f4681c89a0cfd,OSM,OSM:node_5349031086,MATCH-0052,node_5349031084,Line 1,Line 1,subway:ref:1,,,
+CAI-ce8524c1178a4406,Wikipedia,Wikipedia:WIKI-ST-230822921e48d3f8,MATCH-3507,WIKI-T3-R006,Line 3,Line 3,Line 3,2020,2020,year
+CAI-ce8524c1178a4406,OSM,OSM:node_9159388953,MATCH-3507,node_7559205785,Line 3,Line 3,subway:ref:3,,,
+CAI-a55aca537b7942e5,Wikipedia,Wikipedia:WIKI-ST-23d3d631a5a2a6a0,MATCH-0068,WIKI-T2-R020,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-a55aca537b7942e5,OSM,OSM:node_9164359293,MATCH-0068,node_1641694433,Line 2,Line 2,subway:ref:2,,,
+CAI-3333a9c37439a74f,Wikipedia,Wikipedia:WIKI-ST-25598d54f0c62d97,MATCH-0060,WIKI-T2-R009,Line 2,Line 2,Line 2,19 Apr 1999,1999-04-19,day
+CAI-3333a9c37439a74f,OSM,OSM:node_316632961,MATCH-0060,node_4979414360,Line 2,Line 2,subway:ref:2,,,
+CAI-2c2973d6e2409bb7,Wikipedia,Wikipedia:WIKI-ST-28c19cd8be3ed3aa,MATCH-1390,WIKI-T1-R001,Line 1,Line 1,Line 1,1987,1987,year
+CAI-2c2973d6e2409bb7,OSM,OSM:node_316636980,MATCH-1390,node_3755981998,Line 1,Line 1,subway:ref:1,,,
+CAI-584ce3f965ca9517,Wikipedia,Wikipedia:WIKI-ST-296a4faf0ef7497e,MATCH-4008,WIKI-T3-R015,Line 3,Line 3,Line 3,2012,2012,year
+CAI-f45fa51a365fc19f,Wikipedia,Wikipedia:WIKI-ST-2a7ac8e399c6e37e,MATCH-4009,WIKI-T1-R024,Line 1,Line 1,Line 1,Apr 1989,1989-04,month
+CAI-91e8abff80c362bc,Wikipedia,Wikipedia:WIKI-ST-2c85ecae616db6ad,MATCH-0392,WIKI-T3-R032,Line 3,Line 3,Line 3,15 May 2024,2024-05-15,day
+CAI-91e8abff80c362bc,OSM,OSM:node_11923472283,MATCH-0392,node_11923472281,Line 3,Line 3,subway:ref:3,,,
+CAI-ba600e871fb45349,Wikipedia,Wikipedia:WIKI-ST-2edd9b885a55f684,MATCH-1392,WIKI-T1-R008,Line 1,Line 1,Line 1,1993,1993,year
+CAI-ba600e871fb45349,OSM,OSM:node_316638613,MATCH-1392,node_5194246943,Line 1,Line 1,subway:ref:1,,,
+CAI-610bc8418ec09918,Wikipedia,Wikipedia:WIKI-ST-2eece25017ee2da8,MATCH-1841,WIKI-T3-R018,Line 3,Line 3,Line 3,2012,2012,year
+CAI-610bc8418ec09918,OSM,OSM:node_5194348146,MATCH-1841,node_1235803722,Line 3,Line 3,subway:ref:3,,,
+CAI-b32598ce6aca8aee,Wikipedia,Wikipedia:WIKI-ST-2f699e14f657ecab,MATCH-3504,WIKI-T3-R003,Line 3,Line 3,Line 3,2020,2020,year
+CAI-b32598ce6aca8aee,OSM,OSM:node_9159388950,MATCH-3504,node_7559190666,Line 3,Line 3,subway:ref:3,,,
+CAI-43c69e02fa47192b,Wikipedia,Wikipedia:WIKI-ST-3eacc173d0f6c046,MATCH-1838,WIKI-T3-R014,Line 3,Line 3,Line 3,2014,2014,year
+CAI-43c69e02fa47192b,OSM,OSM:node_5194348141,MATCH-1838,node_1654760303,Line 3,Line 3,subway:ref:3,,,
+CAI-89af8351cc102e1b,Wikipedia,Wikipedia:WIKI-ST-402a58160c2f2d48,MATCH-1766,WIKI-T3-R012,Line 3,Line 3,Line 3,2014,2014,year
+CAI-89af8351cc102e1b,OSM,OSM:node_5007646022,MATCH-1766,node_1654764997,Line 3,Line 3,subway:ref:3,,,
+CAI-cd04fbfa3e1f9fc5,Wikipedia,Wikipedia:WIKI-ST-405b0da26ffa151b,MATCH-0048,WIKI-T2-R016,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-cd04fbfa3e1f9fc5,OSM,OSM:node_316634831,MATCH-0048,node_4978060976,Line 2,Line 2,subway:ref:2,,,
+CAI-ccd4309c8bf9b785,Wikipedia,Wikipedia:WIKI-ST-421a3f97e518cae0,MATCH-1842,WIKI-T3-R011,Line 3,Line 3,Line 3,2014,2014,year
+CAI-ccd4309c8bf9b785,OSM,OSM:node_5194348148,MATCH-1842,node_2400937187,Line 3,Line 3,subway:ref:3,,,
+CAI-c61d7c8a0eb09248,Wikipedia,Wikipedia:WIKI-ST-43fce54c3eb2663e,MATCH-0064,WIKI-T2-R008,Line 2,Line 2,Line 2,19 Apr 1999,1999-04-19,day
+CAI-c61d7c8a0eb09248,OSM,OSM:node_316632940,MATCH-0064,node_9076904709,Line 2,Line 2,subway:ref:2,,,
+CAI-2df368a5312170f4,Wikipedia,Wikipedia:WIKI-ST-49a59f1ae012864a,MATCH-0093,WIKI-T3-R022,Line 3,Line 3,Line 3,5 Oct 2022,2022-10-05,day
+CAI-2df368a5312170f4,OSM,OSM:node_10099279485,MATCH-0093,node_10099279483,Line 3,Line 3,subway:ref:3,,,
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T2-R006,Line 2,Line 2,Line 2,19 Apr 1999,1999-04-19,day
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T3-R034,Line 3,Line 3,Line 3,19 Apr 1999,1999-04-19,day
+CAI-5bfd0cc0e9f3855e,OSM,OSM:node_9162042095,MATCH-0069,node_316632489,Line 2,Line 2,subway:ref:2,,,
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T1-R022,Line 1,Line 1,Line 1,26 Sep 1987,1987-09-26,day
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T2-R013,Line 2,Line 2,Line 2,26 Sep 1987,1987-09-26,day
+CAI-7a0b7f7ef7919ce9,OSM,OSM:node_5194295702,MATCH-1836,node_5194295698,Line 1,Line 1,subway:ref:1,,,
+CAI-2a738a30114c5ae7,Wikipedia,Wikipedia:WIKI-ST-50de99b5e0666b53,MATCH-3009,WIKI-T3-R009,Line 3,Line 3,Line 3,2019,2019,year
+CAI-2a738a30114c5ae7,OSM,OSM:node_7153613353,MATCH-3009,node_7302135248,Line 3,Line 3,subway:ref:3,,,
+CAI-9fcf85ed669a67a1,Wikipedia,Wikipedia:WIKI-ST-52a54b32161fe8ab,MATCH-0063,WIKI-T2-R005,Line 2,Line 2,Line 2,8 Oct 2000,2000-10-08,day
+CAI-9fcf85ed669a67a1,OSM,OSM:node_9162042096,MATCH-0063,node_316631596,Line 2,Line 2,subway:ref:2,,,
+CAI-5437633ff5992f2d,Wikipedia,Wikipedia:WIKI-ST-53333abc31d50915,MATCH-1845,WIKI-T3-R013,Line 3,Line 3,Line 3,2014,2014,year
+CAI-5437633ff5992f2d,OSM,OSM:node_5194348153,MATCH-1845,node_1654760266,Line 3,Line 3,subway:ref:3,,,
+CAI-d649ba83eea7dacb,Wikipedia,Wikipedia:WIKI-ST-536fd1da0d3503e7,MATCH-1894,WIKI-T1-R006,Line 1,Line 1,Line 1,26 Sep 1987,1987-09-26,day
+CAI-d649ba83eea7dacb,OSM,OSM:node_5348846068,MATCH-1894,node_316638531,Line 1,Line 1,subway:ref:1,,,
+CAI-6b026a123cbecb19,Wikipedia,Wikipedia:WIKI-ST-5b6d8c7b7ec3e919,MATCH-3502,WIKI-T3-R001,Line 3,Line 3,Line 3,2020,2020,year
+CAI-6b026a123cbecb19,OSM,OSM:node_9159388948,MATCH-3502,node_7559190648,Line 3,Line 3,subway:ref:3,,,
+CAI-38f803da3e7e0124,Wikipedia,Wikipedia:WIKI-ST-5dd6542b17a7cbad,MATCH-0047,WIKI-T2-R018,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-38f803da3e7e0124,OSM,OSM:node_316635179,MATCH-0047,node_6288254841,Line 2,Line 2,subway:ref:2,,,
+CAI-f6c6a0a8103c0f7b,Wikipedia,Wikipedia:WIKI-ST-5e3ec6586ec7d101,MATCH-0005,WIKI-T1-R028,Line 1,Line 1,Line 1,1989,1989,year
+CAI-f6c6a0a8103c0f7b,OSM,OSM:node_5349031074,MATCH-0005,node_316643073,Line 1,Line 1,subway:ref:1,,,
+CAI-1fe7f7e673a44604,Wikipedia,Wikipedia:WIKI-ST-5f8895491723948b,MATCH-1393,WIKI-T1-R010,Line 1,Line 1,Line 1,1992,1992,year
+CAI-1fe7f7e673a44604,OSM,OSM:node_316638736,MATCH-1393,node_2208367177,Line 1,Line 1,subway:ref:1,,,
+CAI-e85f9303389303d5,Wikipedia,Wikipedia:WIKI-ST-6208b78580bb5522,MATCH-3509,WIKI-T2-R002,Line 2,Line 2,Line 2,17 Jan 2005,2005-01-17,day
+CAI-e85f9303389303d5,OSM,OSM:node_9160395525,MATCH-3509,node_9076904698,Line 2,Line 2,subway:ref:2,,,
+CAI-74a57d5970a30f54,Wikipedia,Wikipedia:WIKI-ST-62ad046b6e797cfc,MATCH-1832,WIKI-T1-R014,Line 1,Line 1,Line 1,1997,1997,year
+CAI-74a57d5970a30f54,OSM,OSM:node_5194246950,MATCH-1832,node_493207780,Line 1,Line 1,subway:ref:1,,,
+CAI-a578d5c0901a0f16,Wikipedia,Wikipedia:WIKI-ST-632af30d2e2df4c1,MATCH-3006,WIKI-T3-R008,Line 3,Line 3,Line 3,2019,2019,year
+CAI-a578d5c0901a0f16,OSM,OSM:node_7153613350,MATCH-3006,node_7153641095,Line 3,Line 3,subway:ref:3,,,
+CAI-020e73fa2a442de8,Wikipedia,Wikipedia:WIKI-ST-6a460a4129cb06f7,MATCH-0323,WIKI-T3-R025,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-020e73fa2a442de8,OSM,OSM:node_11495591853,MATCH-0323,node_11495591856,Line 3,Line 3,subway:ref:3,,,
+CAI-970e0a337302d54f,Wikipedia,Wikipedia:WIKI-ST-6a5c6b4de9cde38c,MATCH-1899,WIKI-T1-R029,Line 1,Line 1,Line 1,1989,1989,year
+CAI-970e0a337302d54f,OSM,OSM:node_5349031073,MATCH-1899,node_316643077,Line 1,Line 1,subway:ref:1,,,
+CAI-579befdd3d62f417,Wikipedia,Wikipedia:WIKI-ST-73405b7607b4d168,MATCH-0065,WIKI-T2-R007,Line 2,Line 2,Line 2,19 Apr 1999,1999-04-19,day
+CAI-579befdd3d62f417,OSM,OSM:node_316632871,MATCH-0065,node_5355866946,Line 2,Line 2,subway:ref:2,,,
+CAI-dfb98c69d863301b,Wikipedia,Wikipedia:WIKI-ST-74292f971df44938,MATCH-0054,WIKI-T1-R031,Line 1,Line 1,Line 1,1989,1989,year
+CAI-dfb98c69d863301b,OSM,OSM:node_5349031070,MATCH-0054,node_316643099,Line 1,Line 1,subway:ref:1,,,
+CAI-7e038ebf396535d5,Wikipedia,Wikipedia:WIKI-ST-758f06c7a6169f52,MATCH-0320,WIKI-T3-R028,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-7e038ebf396535d5,OSM,OSM:node_11495591819,MATCH-0320,node_11495591821,Line 3,Line 3,subway:ref:3,,,
+CAI-e3995cfffd10688c,Wikipedia,Wikipedia:WIKI-ST-7acf56e1c25a671e,MATCH-3007,WIKI-T3-R007,Line 3,Line 3,Line 3,2019,2019,year
+CAI-e3995cfffd10688c,OSM,OSM:node_7153613351,MATCH-3007,node_7302135245,Line 3,Line 3,subway:ref:3,,,
+CAI-218606e8b3762f4d,Wikipedia,Wikipedia:WIKI-ST-7f63331cec9e40bd,MATCH-3511,WIKI-T2-R019,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-218606e8b3762f4d,OSM,OSM:node_9164359294,MATCH-3511,node_1641694429,Line 2,Line 2,subway:ref:2,,,
+CAI-f6174b4d7a7e693f,Wikipedia,Wikipedia:WIKI-ST-8175c4f63a5460d7,MATCH-0015,WIKI-T1-R027,Line 1,Line 1,Line 1,1989,1989,year
+CAI-f6174b4d7a7e693f,OSM,OSM:node_5349031075,MATCH-0015,node_316643069,Line 1,Line 1,subway:ref:1,,,
+CAI-d18d1802e0567166,Wikipedia,Wikipedia:WIKI-ST-86eab055bc3eb99d,MATCH-0051,WIKI-T2-R011,Line 2,Line 2,Line 2,Sep 1998,1998-09,month
+CAI-d18d1802e0567166,OSM,OSM:node_329978615,MATCH-0051,node_9076939018,Line 2,Line 2,subway:ref:2,,,
+CAI-6369b274b42b86b0,Wikipedia,Wikipedia:WIKI-ST-89d4fc2cb970a15d,MATCH-3506,WIKI-T3-R005,Line 3,Line 3,Line 3,2020,2020,year
+CAI-6369b274b42b86b0,OSM,OSM:node_9159388952,MATCH-3506,node_7559190677,Line 3,Line 3,subway:ref:3,,,
+CAI-c474f6d6a1f73aa4,Wikipedia,Wikipedia:WIKI-ST-8c74aeefe62fffec,MATCH-4010,WIKI-T1-R003,Line 1,Line 1,Line 1,2002,2002,year
+CAI-2604f696829c6c85,Wikipedia,Wikipedia:WIKI-ST-8d03eca9a028fbb8,MATCH-0032,WIKI-T1-R030,Line 1,Line 1,Line 1,1989,1989,year
+CAI-2604f696829c6c85,OSM,OSM:node_316643091,MATCH-0032,node_5349031071,Line 1,Line 1,subway:ref:1,,,
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T1-R020,Line 1,Line 1,Line 1,1987,1987,year
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T3-R020,Line 3,Line 3,Line 3,1987,1987,year
+CAI-b9347e59da403a4c,OSM,OSM:node_5349031081,MATCH-0050,node_10099279467,Line 3,Line 3,subway:ref:3,,,
+CAI-d83c0fce7dfa0dc1,Wikipedia,Wikipedia:WIKI-ST-95d6e6830309916e,MATCH-0058,WIKI-T2-R015,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-d83c0fce7dfa0dc1,OSM,OSM:node_316634715,MATCH-0058,node_4978060979,Line 2,Line 2,subway:ref:2,,,
+CAI-4468003774b3a0e0,Wikipedia,Wikipedia:WIKI-ST-95eec313a4e58e3e,MATCH-0092,WIKI-T3-R021,Line 3,Line 3,Line 3,5 Oct 2022,2022-10-05,day
+CAI-4468003774b3a0e0,OSM,OSM:node_10099279472,MATCH-0092,node_10099279471,Line 3,Line 3,subway:ref:3,,,
+CAI-fc3142dfc73c039d,Wikipedia,Wikipedia:WIKI-ST-997a45e7207a7ffe,MATCH-0067,WIKI-T1-R016,Line 1,Line 1,Line 1,1995,1995,year
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T1-R019,Line 1,Line 1,Line 1,26 Sep 1987,1987-09-26,day
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T2-R010,Line 2,Line 2,Line 2,26 Sep 1987,1987-09-26,day
+CAI-c44dac5ba604fdac,OSM,OSM:node_316633428,MATCH-1388,node_5194295704,Line 1,Line 1,subway:ref:1,,,
+CAI-5986f27d14ee0a22,Wikipedia,Wikipedia:WIKI-ST-a38f7935d34d7470,MATCH-0324,WIKI-T3-R024,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-5986f27d14ee0a22,OSM,OSM:node_11495611079,MATCH-0324,node_11495611080,Line 3,Line 3,subway:ref:3,,,
+CAI-3ba707dbc1d76a5d,Wikipedia,Wikipedia:WIKI-ST-a63cbd2df68c5bf5,MATCH-1199,WIKI-T1-R012,Line 1,Line 1,Line 1,1992,1992,year
+CAI-3ba707dbc1d76a5d,OSM,OSM:node_2110350259,MATCH-1199,node_5348846066,Line 1,Line 1,subway:ref:1,,,
+CAI-c0dd53fb6164ee8b,Wikipedia,Wikipedia:WIKI-ST-a9beccac30471a7f,MATCH-1885,WIKI-T1-R004,Line 1,Line 1,Line 1,1995,1995,year
+CAI-c0dd53fb6164ee8b,OSM,OSM:node_5344953909,MATCH-1885,node_316637588,Line 1,Line 1,subway:ref:1,,,
+CAI-81aca567d616b282,Wikipedia,Wikipedia:WIKI-ST-abea54e670fa74b4,MATCH-4011,WIKI-T3-R029,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-3ae2ed1f1cfedf8a,Wikipedia,Wikipedia:WIKI-ST-accb7491cba64765,MATCH-0061,WIKI-T2-R003,Line 2,Line 2,Line 2,8 Oct 2000,2000-10-08,day
+CAI-3ae2ed1f1cfedf8a,OSM,OSM:node_316631605,MATCH-0061,node_4979416433,Line 2,Line 2,subway:ref:2,,,
+CAI-18b34d4258d381d2,Wikipedia,Wikipedia:WIKI-ST-acdbdd66665cdf2b,MATCH-1897,WIKI-T1-R033,Line 1,Line 1,Line 1,1989,1989,year
+CAI-18b34d4258d381d2,OSM,OSM:node_5349031067,MATCH-1897,node_316643111,Line 1,Line 1,subway:ref:1,,,
+CAI-e289884772640e95,Wikipedia,Wikipedia:WIKI-ST-b44c563e7c01e8f5,MATCH-0066,WIKI-T1-R017,Line 1,Line 1,Line 1,1987,1987,year
+CAI-e289884772640e95,OSM,OSM:node_5349031090,MATCH-0066,node_316639686,Line 1,Line 1,subway:ref:1,,,
+CAI-b2bcd65b4d441667,Wikipedia,Wikipedia:WIKI-ST-b4db8c1148601a82,MATCH-1391,WIKI-T1-R007,Line 1,Line 1,Line 1,1987,1987,year
+CAI-b2bcd65b4d441667,OSM,OSM:node_316638605,MATCH-1391,node_5344953917,Line 1,Line 1,subway:ref:1,,,
+CAI-03eb79e9d29994f3,Wikipedia,Wikipedia:WIKI-ST-b85fef703f343103,MATCH-0053,WIKI-T1-R021,Line 1,Line 1,Line 1,1987,1987,year
+CAI-03eb79e9d29994f3,OSM,OSM:node_5353485467,MATCH-0053,node_5353485468,Line 1,Line 1,subway:ref:1,,,
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T2-R012,Line 2,Line 2,Line 2,1 Sep 1998,1998-09-01,day
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T3-R019,Line 3,Line 3,Line 3,1 Sep 1998,1998-09-01,day
+CAI-352dd8124cd5331c,OSM,OSM:node_5194348149,MATCH-0059,node_317755256,Line 2,Line 2,subway:ref:2,,,
+CAI-12d98ea796ce4e32,Wikipedia,Wikipedia:WIKI-ST-bc9aa512bc07329c,MATCH-1840,WIKI-T3-R016,Line 3,Line 3,Line 3,2012,2012,year
+CAI-12d98ea796ce4e32,OSM,OSM:node_5194348143,MATCH-1840,node_1235803732,Line 3,Line 3,subway:ref:3,,,
+CAI-2e9922a987768c37,Wikipedia,Wikipedia:WIKI-ST-bcdd345a5424c1ef,MATCH-1911,WIKI-T1-R035,Line 1,Line 1,Line 1,1999,1999,year
+CAI-2e9922a987768c37,OSM,OSM:node_5353444300,MATCH-1911,node_316643127,Line 1,Line 1,subway:ref:1,,,
+CAI-354292d73717b865,Wikipedia,Wikipedia:WIKI-ST-be0b14b00b84dadb,MATCH-1829,WIKI-T1-R013,Line 1,Line 1,Line 1,1988,1988,year
+CAI-354292d73717b865,OSM,OSM:node_5194246947,MATCH-1829,node_316388053,Line 1,Line 1,subway:ref:1,,,
+CAI-3a111be59d14a1fc,Wikipedia,Wikipedia:WIKI-ST-c11981ab9394d852,MATCH-1887,WIKI-T1-R002,Line 1,Line 1,Line 1,1987,1987,year
+CAI-3a111be59d14a1fc,OSM,OSM:node_5344953911,MATCH-1887,node_316637584,Line 1,Line 1,subway:ref:1,,,
+CAI-e9b0ceff552ba025,Wikipedia,Wikipedia:WIKI-ST-c2d1afe59b4271af,MATCH-0321,WIKI-T3-R027,Line 3,Line 3,Line 3,1 Jan 2024,2024-01-01,day
+CAI-e9b0ceff552ba025,OSM,OSM:node_11495591841,MATCH-0321,node_11495591840,Line 3,Line 3,subway:ref:3,,,
+CAI-927d47ec98b87bb0,Wikipedia,Wikipedia:WIKI-ST-c6935c7a1911c3bc,MATCH-1910,WIKI-T1-R009,Line 1,Line 1,Line 1,1987,1987,year
+CAI-927d47ec98b87bb0,OSM,OSM:node_5349031096,MATCH-1910,node_316638638,Line 1,Line 1,subway:ref:1,,,
+CAI-c71802f04b50e169,Wikipedia,Wikipedia:WIKI-ST-c86ada4c9bc7294c,MATCH-3008,WIKI-T3-R010,Line 3,Line 3,Line 3,2019,2019,year
+CAI-c71802f04b50e169,OSM,OSM:node_7153613352,MATCH-3008,node_7308408910,Line 3,Line 3,subway:ref:3,,,
+CAI-a9a3141c2628164a,Wikipedia,Wikipedia:WIKI-ST-d9b70f63764b9b80,MATCH-1361,WIKI-T1-R011,Line 1,Line 1,Line 1,1995,1995,year
+CAI-a9a3141c2628164a,OSM,OSM:node_312555676,MATCH-1361,node_2208367184,Line 1,Line 1,subway:ref:1,,,
+CAI-02bc13b97ca8f01d,Wikipedia,Wikipedia:WIKI-ST-da1f91898a165161,MATCH-0057,WIKI-T2-R017,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-02bc13b97ca8f01d,OSM,OSM:node_2181318225,MATCH-0057,node_316634827,Line 2,Line 2,subway:ref:2,,,
+CAI-1bbf6e73712062d6,Wikipedia,Wikipedia:WIKI-ST-e06672214a9d90fa,MATCH-1896,WIKI-T1-R034,Line 1,Line 1,Line 1,5 Apr 1989,1989-04-05,day
+CAI-1bbf6e73712062d6,OSM,OSM:node_5349031066,MATCH-1896,node_316643120,Line 1,Line 1,subway:ref:1,,,
+CAI-f57b55850fd52370,Wikipedia,Wikipedia:WIKI-ST-e32b32ac0766b0a6,MATCH-0056,WIKI-T1-R023,Line 1,Line 1,Line 1,1989,1989,year
+CAI-f57b55850fd52370,OSM,OSM:node_5349031080,MATCH-0056,node_316642043,Line 1,Line 1,subway:ref:1,,,
+CAI-94d68c477f1492ce,Wikipedia,Wikipedia:WIKI-ST-e5325064d81bb4ba,MATCH-1389,WIKI-T2-R014,Line 2,Line 2,Line 2,1 Oct 1996,1996-10-01,day
+CAI-94d68c477f1492ce,OSM,OSM:node_316634158,MATCH-1389,node_4978060988,Line 2,Line 2,subway:ref:2,,,
+CAI-77d880f2edf44ccd,Wikipedia,Wikipedia:WIKI-ST-e78dc6f274fed3de,MATCH-0062,WIKI-T2-R004,Line 2,Line 2,Line 2,8 Oct 2000,2000-10-08,day
+CAI-77d880f2edf44ccd,OSM,OSM:node_9162042097,MATCH-0062,node_316631600,Line 2,Line 2,subway:ref:2,,,
+CAI-8ffc3532dd656056,Wikipedia,Wikipedia:WIKI-ST-e815a28b3bc1f0b8,MATCH-1900,WIKI-T1-R025,Line 1,Line 1,Line 1,1989,1989,year
+CAI-8ffc3532dd656056,OSM,OSM:node_5349031077,MATCH-1900,node_316642888,Line 1,Line 1,subway:ref:1,,,
+CAI-661a3b23c9969c2c,Wikipedia,Wikipedia:WIKI-ST-e871d8db57b19402,MATCH-0094,WIKI-T3-R023,Line 3,Line 3,Line 3,5 Oct 2022,2022-10-05,day
+CAI-661a3b23c9969c2c,OSM,OSM:node_10099279487,MATCH-0094,node_10099279486,Line 3,Line 3,subway:ref:3,,,
+CAI-f18f2b4aa18a3004,Wikipedia,Wikipedia:WIKI-ST-f28cf5b184280247,MATCH-1884,WIKI-T1-R005,Line 1,Line 1,Line 1,1997,1997,year
+CAI-f18f2b4aa18a3004,OSM,OSM:node_5344953908,MATCH-1884,node_316638393,Line 1,Line 1,subway:ref:1,,,
+CAI-ada6bc1328020f93,Wikipedia,Wikipedia:WIKI-ST-f63d3fb386b6b7cd,MATCH-0008,WIKI-T1-R015,Line 1,Line 1,Line 1,1992,1992,year
+CAI-ada6bc1328020f93,OSM,OSM:node_5218109287,MATCH-0008,node_316388031,Line 1,Line 1,subway:ref:1,,,
+CAI-ef155d4c13433910,Wikipedia,Wikipedia:WIKI-ST-fb83110cbed973ab,MATCH-0390,WIKI-T3-R031,Line 3,Line 3,Line 3,15 May 2024,2024-05-15,day
+CAI-ef155d4c13433910,OSM,OSM:node_11923457960,MATCH-0390,node_11923457958,Line 3,Line 3,subway:ref:3,,,
+CAI-d39abe2e48ce256e,Wikipedia,Wikipedia:WIKI-ST-ff84f58a25b252c9,MATCH-0407,WIKI-T3-R030,Line 3,Line 3,Line 3,15 May 2024,2024-05-15,day
+CAI-d39abe2e48ce256e,OSM,OSM:node_11926766474,MATCH-0407,node_11926766472,Line 3,Line 3,subway:ref:3,,,
+CAI-ecc1f363b70f2bf2,OSM,OSM:node_10099279469,MATCH-0091,node_10099279469,Line 3,Line 3,subway:ref:3,,,
+CAI-826045af48538f73,OSM,OSM:node_11495591794,MATCH-0319,node_11495591794,Line 3,Line 3,subway:ref:3,,,
+CAI-5153330a86b6ca67,OSM,OSM:node_11923457959,MATCH-0389,node_11923457959,Line 3,Line 3,subway:ref:3,,,
+CAI-fe36a6f737110d22,OSM,OSM:node_11923472282,MATCH-0391,node_11923472282,Line 3,Line 3,subway:ref:3,,,
+CAI-5956df8837190ddf,OSM,OSM:node_11923472312,MATCH-0393,node_11923472312,Line 3,Line 3,subway:ref:3,,,
+CAI-6ee04eb2e82c12fc,OSM,OSM:node_11926706145,MATCH-0404,node_11926706152,Line 3,Line 3,subway:ref:3,,,
+CAI-cc675ef023e42fd1,OSM,OSM:node_11926706153,MATCH-0405,node_11926706153,Line 3,Line 3,subway:ref:3,,,
+CAI-c1b724db67f462e8,OSM,OSM:node_11926766473,MATCH-0406,node_11926766473,Line 3,Line 3,subway:ref:3,,,
+CAI-106292d32ba34419,OSM,OSM:node_12204326295,MATCH-0432,node_12204326295,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-30190eb63b7741eb,OSM,OSM:node_12204707793,MATCH-0433,node_12204707793,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-cccb56f1fba07b7a,OSM,OSM:node_12204710522,MATCH-0434,node_12204710522,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-0b62f7e4619e6723,OSM,OSM:node_12204760499,MATCH-0435,node_12204760499,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-34366cedfc31caa7,OSM,OSM:node_12204760500,MATCH-0436,node_12204760500,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-db29d1a36e3537da,OSM,OSM:node_12204780997,MATCH-0437,node_12204780997,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-e574d5f0505a0390,OSM,OSM:node_12204780998,MATCH-0438,node_12204780998,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-e8be0b94c120408d,OSM,OSM:node_12204802780,MATCH-0439,node_12204802780,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-82a416c39c84b271,OSM,OSM:node_12204802781,MATCH-0440,node_12204802781,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-c4559b9ad6455a32,OSM,OSM:node_12204816177,MATCH-0441,node_12204816177,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-99a69e82e99b8d28,OSM,OSM:node_12204816178,MATCH-0442,node_12204816178,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-9f6e6d17f48f5197,OSM,OSM:node_12206658462,MATCH-0452,node_12206658462,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-db016ce41f781215,OSM,OSM:node_12206658463,MATCH-0453,node_12206658463,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-fac6415c32e1349c,OSM,OSM:node_12206666398,MATCH-0454,node_12206666398,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-ca8bc07df1544bae,OSM,OSM:node_12206732997,MATCH-0455,node_12206732997,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-b24d335a7d2de382,OSM,OSM:node_12206733005,MATCH-0456,node_12206733005,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-1f1227278ac04dfb,OSM,OSM:node_12206759934,MATCH-0457,node_12206759934,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-7654cf7ff99de305,OSM,OSM:node_12206762834,MATCH-0458,node_12206762834,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-58c33d90bba9451c,OSM,OSM:node_12206826988,MATCH-0460,node_12206826988,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-9f31be208b1071b7,OSM,OSM:node_12206833926,MATCH-0461,node_12206833926,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-c55ee92ef8d9b414,OSM,OSM:node_12206848819,MATCH-0462,node_12206848819,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-2fdbfb1019e3a830,OSM,OSM:node_12206899290,MATCH-0463,node_12206899290,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-6b05e9e72dfdb68e,OSM,OSM:node_12250242514,MATCH-0482,node_12204710521,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-6747d792e90abe51,OSM,OSM:node_12250242530,MATCH-0483,node_12204326294,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-de88970cffc2171a,OSM,OSM:node_12250242531,MATCH-0484,node_12204679423,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-80bfdce1924bda19,OSM,OSM:node_12250242532,MATCH-0485,node_12204679331,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-5f8b2ed7ebc988b8,OSM,OSM:node_12250337774,MATCH-0486,node_12206762833,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-3776e3ebbeb5c49a,OSM,OSM:node_13691445046,MATCH-0655,node_13691445046,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-32b0fe63920ac699,OSM,OSM:node_13691445047,MATCH-0656,node_13691445047,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-c7613ac99122e880,OSM,OSM:node_14107180933,MATCH-0977,node_316637586,Line 1,Line 1,subway:ref:1,,,
+CAI-2815a218822444a8,OSM,OSM:node_1642383282,MATCH-1065,node_1642383282,Line 1,Line 1,subway:ref:1,,,
+CAI-e24c953d210d9fab,OSM,OSM:node_2460595904,MATCH-1246,node_2460595904,Line 1,Line 1,subway:ref:1,,,
+CAI-9f2170e1266f76cb,OSM,OSM:node_316641712,MATCH-1394,node_316641712,Line 1,Line 1,subway:ref:1,,,
+CAI-416d4f8d3dfeb606,OSM,OSM:node_3759917281,MATCH-1569,node_3759917281,Line 2,Line 2,subway:ref:2,,,
+CAI-129b96b12793f92a,OSM,OSM:node_4978060958,MATCH-1733,node_4978060958,Line 2,Line 2,subway:ref:2,,,
+CAI-d0d1eaa6b020c73e,OSM,OSM:node_4978060972,MATCH-1734,node_4978060972,Line 2,Line 2,subway:ref:2,,,
+CAI-fcaaba31e0c3f647,OSM,OSM:node_4978062099,MATCH-1735,node_4978062099,Line 1,Line 1,subway:ref:1,,,
+CAI-bf5845971247504b,OSM,OSM:node_4978062181,MATCH-1736,node_4978062181,Line 1,Line 1,subway:ref:1,,,
+CAI-5eff6db4225814e5,OSM,OSM:node_4979331190,MATCH-1737,node_4979331190,Line 1,Line 1,subway:ref:1,,,
+CAI-e41774dc7779b520,OSM,OSM:node_4979331196,MATCH-1738,node_4979331196,Line 1,Line 1,subway:ref:1,,,
+CAI-8229ed0a62884472,OSM,OSM:node_4979331198,MATCH-1739,node_4979331198,Line 1,Line 1,subway:ref:1,,,
+CAI-69cf9517ee42ba94,OSM,OSM:node_4979331199,MATCH-1740,node_4979331199,Line 1,Line 1,subway:ref:1,,,
+CAI-0fc55c4fef4f08fc,OSM,OSM:node_4979331202,MATCH-1741,node_4979331202,Line 1,Line 1,subway:ref:1,,,
+CAI-59c44ca5689dc70c,OSM,OSM:node_4979331206,MATCH-1742,node_4979331206,Line 1,Line 1,subway:ref:1,,,
+CAI-1fc246d1b492adb3,OSM,OSM:node_4979331216,MATCH-1743,node_4979331216,Line 1,Line 1,subway:ref:1,,,
+CAI-c0729c47a2d9d8b2,OSM,OSM:node_4979331217,MATCH-1744,node_4979331217,Line 1,Line 1,subway:ref:1,,,
+CAI-55022e9961201689,OSM,OSM:node_4979331220,MATCH-1745,node_4979331220,Line 1,Line 1,subway:ref:1,,,
+CAI-7b303d15649ff5be,OSM,OSM:node_4979331528,MATCH-1746,node_4979331528,Line 1,Line 1,subway:ref:1,,,
+CAI-0b02580dc7964555,OSM,OSM:node_4979331537,MATCH-1747,node_4979331537,Line 1,Line 1,subway:ref:1,,,
+CAI-5479c8e6e332f85b,OSM,OSM:node_4979414356,MATCH-1748,node_4979414356,Line 2,Line 2,subway:ref:2,,,
+CAI-93f59b50d830837a,OSM,OSM:node_4979483234,MATCH-1749,node_4979483234,Line 3,Line 3,subway:ref:3,,,
+CAI-19eeae95f7d7b8e9,OSM,OSM:node_4979483237,MATCH-1750,node_4979483237,Line 3,Line 3,subway:ref:3,,,
+CAI-de486462e6828ac2,OSM,OSM:node_4979483239,MATCH-1751,node_4979483239,Line 3,Line 3,subway:ref:3,,,
+CAI-13f9ba99313f83aa,OSM,OSM:node_4979483242,MATCH-1752,node_4979483242,Line 3,Line 3,subway:ref:3,,,
+CAI-2632ba8eeb7ed3db,OSM,OSM:node_4979483255,MATCH-1753,node_4979483255,Line 3,Line 3,subway:ref:3,,,
+CAI-3e95284ffadd8dea,OSM,OSM:node_4979511765,MATCH-1754,node_4979511765,Line 3,Line 3,subway:ref:3,,,
+CAI-5eff1e9669103c92,OSM,OSM:node_4979511774,MATCH-1755,node_4979511774,Line 3,Line 3,subway:ref:3,,,
+CAI-b9c50825c3fb1ed6,OSM,OSM:node_4979511781,MATCH-1756,node_4979511781,Line 3,Line 3,subway:ref:3,,,
+CAI-fdc3ca8498e871b6,OSM,OSM:node_5194246944,MATCH-1828,node_5194246944,Line 1,Line 1,subway:ref:1,,,
+CAI-8a5c818f55059f7c,OSM,OSM:node_5194246948,MATCH-1830,node_5194246948,Line 1,Line 1,subway:ref:1,,,
+CAI-abfc76f49c28bc55,OSM,OSM:node_5194246949,MATCH-1831,node_5194246949,Line 1,Line 1,subway:ref:1,,,
+CAI-53111622bab11648,OSM,OSM:node_5194295699,MATCH-1833,node_5194295699,Line 1,Line 1,subway:ref:1,,,
+CAI-24fdd4b57c3b031b,OSM,OSM:node_5194295700,MATCH-1834,node_5194295700,Line 2,Line 2,subway:ref:2,,,
+CAI-4872b51d28b20e31,OSM,OSM:node_5194295701,MATCH-1835,node_5194295701,Line 2,Line 2,subway:ref:2,,,
+CAI-9062b7b0108b3482,OSM,OSM:node_5194295705,MATCH-1837,node_5194295705,Line 2,Line 2,subway:ref:2,,,
+CAI-21943ee058d06b88,OSM,OSM:node_5194348142,MATCH-1839,node_1235803733,Line 3,Line 3,subway:ref:3,,,
+CAI-4636eda9a6427b8b,OSM,OSM:node_5194348150,MATCH-1843,node_5194348150,Line 3,Line 3,subway:ref:3,,,
+CAI-0ed7decc4c17bbe0,OSM,OSM:node_5194348151,MATCH-1844,node_5194348151,Line 3,Line 3,subway:ref:3,,,
+CAI-245764ea50604468,OSM,OSM:node_5344953907,MATCH-1883,node_5344953907,Line 1,Line 1,subway:ref:1,,,
+CAI-d30e4307556ee94a,OSM,OSM:node_5344953910,MATCH-1886,node_5344953910,Line 1,Line 1,subway:ref:1,,,
+CAI-a2b2066dbb02f35a,OSM,OSM:node_5344953912,MATCH-1888,node_5344953912,Line 1,Line 1,subway:ref:1,,,
+CAI-4d22af9aae1a3da3,OSM,OSM:node_5344953918,MATCH-1889,node_5344953918,Line 1,Line 1,subway:ref:1,,,
+CAI-f4c1ad4a8b1b60bd,OSM,OSM:node_5348846063,MATCH-1890,node_5348846063,Line 1,Line 1,subway:ref:1,,,
+CAI-a0a2275066e1118e,OSM,OSM:node_5348846064,MATCH-1891,node_5348846064,Line 1,Line 1,subway:ref:1,,,
+CAI-da95f0b9f15da5d1,OSM,OSM:node_5348846065,MATCH-1892,node_5348846065,Line 1,Line 1,subway:ref:1,,,
+CAI-683bff87cd27076f,OSM,OSM:node_5348846067,MATCH-1893,node_5348846067,Line 1,Line 1,subway:ref:1,,,
+CAI-473f1ccb538b9f1a,OSM,OSM:node_5348846069,MATCH-1895,node_5348846069,Line 1,Line 1,subway:ref:1,,,
+CAI-4d2162f80db363c5,OSM,OSM:node_5349031072,MATCH-1898,node_5349031072,Line 1,Line 1,subway:ref:1,,,
+CAI-9368e9095d7f560f,OSM,OSM:node_5349031079,MATCH-1902,node_5349031079,Line 1,Line 1,subway:ref:1,,,
+CAI-72521a514c9ebb59,OSM,OSM:node_5349031082,MATCH-1903,node_5349031082,Line 2,Line 2,subway:ref:2,,,
+CAI-03049edeca1f3b79,OSM,OSM:node_5349031083,MATCH-1904,node_5349031083,Line 1,Line 1,subway:ref:1,,,
+CAI-52a2e50d32662657,OSM,OSM:node_5349031085,MATCH-1905,node_5349031085,Line 1,Line 1,subway:ref:1,,,
+CAI-047767200cbcdbd4,OSM,OSM:node_5349031089,MATCH-1906,node_5349031089,Line 1,Line 1,subway:ref:1,,,
+CAI-261e6735a2f7237c,OSM,OSM:node_5349031091,MATCH-1907,node_5349031091,Line 1,Line 1,subway:ref:1,,,
+CAI-90349d4bed9a7116,OSM,OSM:node_5349031094,MATCH-1908,node_5349031094,Line 1,Line 1,subway:ref:1,,,
+CAI-b17adc5770377a5f,OSM,OSM:node_5349031095,MATCH-1909,node_5349031095,Line 1,Line 1,subway:ref:1,,,
+CAI-15b71b5d92f6b0e1,OSM,OSM:node_5353485469,MATCH-1912,node_5353485469,Line 1,Line 1,subway:ref:1,,,
+CAI-b7d2fba61fc0eee7,OSM,OSM:node_5355860835,MATCH-1913,node_5355860835,Line 2,Line 2,subway:ref:2,,,
+CAI-8d2e30bc7dc2327d,OSM,OSM:node_5355866947,MATCH-1914,node_5355866947,Line 2,Line 2,subway:ref:2,,,
+CAI-9bc2c4bb912c1607,OSM,OSM:node_7302135246,MATCH-3075,node_7302135246,Line 3,Line 3,subway:ref:3,,,
+CAI-06912aa1581c469e,OSM,OSM:node_7302135247,MATCH-3076,node_7302135247,Line 3,Line 3,subway:ref:3,,,
+CAI-bdddcd8f80fa9bc7,OSM,OSM:node_7302135249,MATCH-3077,node_7302135249,Line 3,Line 3,subway:ref:3,,,
+CAI-c5c8c424d1c4c12c,OSM,OSM:node_7308408911,MATCH-3078,node_7308408911,Line 3,Line 3,subway:ref:3,,,
+CAI-444009e8a57d44c7,OSM,OSM:node_7926259258,MATCH-3208,node_7926259258,Line 3,Line 3,subway:ref:3,,,
+CAI-9201436c8d798f45,OSM,OSM:node_7926259279,MATCH-3209,node_7926259279,Line 3,Line 3,subway:ref:3,,,
+CAI-55bc512d75543f29,OSM,OSM:node_7984340761,MATCH-3277,node_5287067161,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,,,
+CAI-f50737ed3f7505ea,OSM,OSM:node_7984340765,MATCH-3278,node_7984340766,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,,,
+CAI-df182af82d3c1bb4,OSM,OSM:node_7984340768,MATCH-3279,node_1097799466,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,,,
+CAI-076562981d3ab3db,OSM,OSM:node_7984340772,MATCH-3280,node_1640389016,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,,,
+CAI-787c1e0f81384312,OSM,OSM:node_8153781067,MATCH-3311,node_8153781067,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-295807f3d9882970,OSM,OSM:node_8153887878,MATCH-3312,node_8153887878,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-620a16f026a86cfe,OSM,OSM:node_8153887919,MATCH-3313,node_8153887919,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-dafb4bea04a25a88,OSM,OSM:node_8153887924,MATCH-3314,node_8153887924,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-ed9fccd9012ae04f,OSM,OSM:node_9076234476,MATCH-3468,node_9076234476,Line 3,Line 3,subway:ref:3,,,
+CAI-acfc0938a5a51a56,OSM,OSM:node_9076234491,MATCH-3469,node_9076234491,Line 3,Line 3,subway:ref:3,,,
+CAI-45624566daf3c31d,OSM,OSM:node_9076234501,MATCH-3470,node_9076234501,Line 3,Line 3,subway:ref:3,,,
+CAI-30e8c5f968b370ea,OSM,OSM:node_9076255925,MATCH-3471,node_9076255925,Line 3,Line 3,subway:ref:3,,,
+CAI-2693a4a585015e83,OSM,OSM:node_9076904699,MATCH-3472,node_9076904699,Line 2,Line 2,subway:ref:2,,,
+CAI-3d1c16c69b3e55ea,OSM,OSM:node_9076904700,MATCH-3473,node_9076904700,Line 2,Line 2,subway:ref:2,,,
+CAI-cbf7e3bc30c228e4,OSM,OSM:node_9076904701,MATCH-3474,node_9076904701,Line 2,Line 2,subway:ref:2,,,
+CAI-0dd08da643319897,OSM,OSM:node_9076904702,MATCH-3475,node_9076904702,Line 2,Line 2,subway:ref:2,,,
+CAI-76cb2f7eb05a5418,OSM,OSM:node_9076904710,MATCH-3476,node_9076904710,Line 2,Line 2,subway:ref:2,,,
+CAI-901bd22a794ccf3e,OSM,OSM:node_9076904711,MATCH-3477,node_9076904711,Line 2,Line 2,subway:ref:2,,,
+CAI-f366d46f667ca08d,OSM,OSM:node_9076939019,MATCH-3478,node_9076939019,Line 2,Line 2,subway:ref:2,,,
+CAI-a3666983d4b5d4ab,OSM,OSM:node_9076939028,MATCH-3479,node_9076939028,Line 2,Line 2,subway:ref:2,,,
+CAI-31c11d2239f13edc,OSM,OSM:node_9076939029,MATCH-3480,node_9076939029,Line 2,Line 2,subway:ref:2,,,
+CAI-1da57ec600cdb947,OSM,OSM:node_9076939031,MATCH-3481,node_9076939031,Line 2,Line 2,subway:ref:2,,,
+CAI-4adf36e8f6ae22f0,OSM,OSM:node_9076939045,MATCH-3482,node_9076939045,Line 2,Line 2,subway:ref:2,,,
+CAI-383c70e6003e06d9,OSM,OSM:node_9076939068,MATCH-3483,node_9076939068,Line 2,Line 2,subway:ref:2,,,
+CAI-286c886e54142942,OSM,OSM:node_9077161247,MATCH-3484,node_9077161247,Line 3,Line 3,subway:ref:3,,,
+CAI-40de2e1583da719e,OSM,OSM:node_9077161277,MATCH-3485,node_9077161277,Line 3,Line 3,subway:ref:3,,,
+CAI-ae26616906b30d1e,OSM,OSM:node_9077189570,MATCH-3486,node_9077189570,Line 3,Line 3,subway:ref:3,,,
+CAI-c929161493d6a5ff,OSM,OSM:node_9077189581,MATCH-3487,node_9077189581,Line 3,Line 3,subway:ref:3,,,
+CAI-1f21e4398b600130,OSM,OSM:node_9077189601,MATCH-3488,node_9077189601,Line 3,Line 3,subway:ref:3,,,
+CAI-a5b0780c38a6c801,OSM,OSM:node_9077189602,MATCH-3489,node_9077189602,Line 3,Line 3,subway:ref:3,,,
+CAI-bef3dd0d68ffe23e,OSM,OSM:node_9077274203,MATCH-3490,node_9077274203,Line 3,Line 3,subway:ref:3,,,
+CAI-19d8dd1c39326aa1,OSM,OSM:node_9077372453,MATCH-3491,node_9077372453,Line 3,Line 3,subway:ref:3,,,
+CAI-d011d39a7d82bdbd,OSM,OSM:node_9077391794,MATCH-3492,node_9077391794,Line 3,Line 3,subway:ref:3,,,
+CAI-6d2f3dc2b7355f43,OSM,OSM:node_9887149546,MATCH-3620,node_9887149546,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-0b9bb0462fbe8f9b,OSM,OSM:way_1232414057,MATCH-3746,node_12204487645,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-9a0d321e28271335,OSM,OSM:way_1232415404,MATCH-3747,node_12204707225,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-0c0b61689d6b7722,OSM,OSM:way_1232415405,MATCH-3748,node_12204707792,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-74424cbc978b5285,OSM,OSM:way_1232415411,MATCH-3753,node_12206666397,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-96eceb0558cb1528,OSM,OSM:way_1232415412,MATCH-3754,node_12206697336,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-adb5e63853a1dfef,OSM,OSM:way_1232415413,MATCH-3755,node_12206733004,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-3ddab34f4c0d825f,OSM,OSM:way_1232415415,MATCH-3756,node_12206732996,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-56b90a65ffc8ee45,OSM,OSM:way_1318986789,MATCH-3760,node_12206833925,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-91c83a8ecd0258b5,OSM,OSM:way_1318988507,MATCH-3761,node_12206826987,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-f1d71d3f787170eb,OSM,OSM:way_1318989136,MATCH-3762,node_12206848818,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,,,
+CAI-d0333a4be46db348,OSM,OSM:way_1552795656,MATCH-3944,way_1552795656,Line 1,Line 1,subway:ref:1,,,
+CAI-57b3307a04a659f7,OSM,OSM:way_1552795657,MATCH-3945,way_1552795657,Line 1,Line 1,subway:ref:1,,,
+CAI-1521ab7b1780dbc4,OSM,OSM:way_1560033345,MATCH-3956,way_1560033345,Line 1,Line 1,subway:ref:1,,,
+CAI-e1a52b88ffb1efc0,OSM,OSM:way_1560033346,MATCH-3957,way_1560033346,Line 1,Line 1,subway:ref:1,,,
+CAI-93ae70eae8424ec9,OSM,OSM:way_1560043132,MATCH-3966,way_1560043132,Line 1,Line 1,subway:ref:1,,,
+CAI-875dabd5b160f700,OSM,OSM:way_210646844,MATCH-3977,way_210646844,Line 1,Line 1,subway:ref:1,,,
+CAI-fc63f84be6f224e6,OSM,OSM:way_210646845,MATCH-3978,way_210646845,Line 1,Line 1,subway:ref:1,,,

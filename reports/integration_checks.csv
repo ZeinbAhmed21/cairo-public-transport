@@ -1,0 +1,15 @@
+﻿check,passed
+Every input row is retained or accounted for,True
+Every retained row is traceable exactly once,True
+Station IDs are unique,True
+One station per cleaning group,True
+Trace station foreign keys exist,True
+Station source counts reconcile,True
+No station contains two entities from one source,True
+Cross-source links use the cleaning review,True
+All reported line evidence is retained,True
+Line IDs are unique,True
+Station-line composite key is unique,True
+Bridge foreign keys exist,True
+Bridge matches distinct evidence,True
+Representative coordinates are inside the team box,True

@@ -1,0 +1,6 @@
+﻿line_id,mode,osm_relations,wikipedia_evidence_rows,osm_evidence_rows,wikipedia_unique_entities,osm_unique_entities,both,wikipedia_only,osm_only,integrated_unique_entities,eligible_stations,excluded_stations,transformation_eligible,exclusion_reason,station_count,line_name,transport_mode,coverage_status
+Line 1,subway,2,35,77,35,77,31,4,46,81,36,45,True,,36,Metro Line 1,Metro,eligible_snapshot_membership
+Line 2,subway,2,20,40,20,40,18,2,22,42,20,22,True,,20,Metro Line 2,Metro,eligible_snapshot_membership
+Line 3,subway,4,34,68,34,68,30,4,38,72,36,36,True,,36,Metro Line 3,Metro,eligible_snapshot_membership
+monorail:name:minimetro,monorail,2,0,4,0,4,0,0,4,4,4,0,True,,4,MiniMetro,Monorail,eligible_snapshot_membership
+monorail:name:خط مونوريل شرق النيل,monorail,2,0,44,0,44,0,0,44,44,15,29,True,,15,East Nile Monorail,Monorail,eligible_snapshot_membership

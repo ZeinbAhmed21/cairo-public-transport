@@ -1,0 +1,191 @@
+﻿station_id,source,source_entity_id,cleaning_group_id,source_record_id,source_line,line_id,source_line_id,osm_route_ids,osm_member_roles,opening_date_raw,opening_date,opening_year,opening_month,opening_day,date_precision,date_parse_status,date_source,date_source_record_id
+CAI-0144944eedb961bd,OSM,OSM:node_9710900077,MATCH-3567,node_1235803723,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-0144944eedb961bd,Wikipedia,Wikipedia:WIKI-ST-0260f2c5e8a5c58b,MATCH-3567,WIKI-T3-R017,Line 3,Line 3,Line 3,,,2012,2012,2012,,,year,parsed,Wikipedia,WIKI-T3-R017
+CAI-020e73fa2a442de8,OSM,OSM:node_11495591853,MATCH-0323,node_11495591856,Line 3,Line 3,subway:ref:3,relation_7686561,stop,,,,,,unknown,missing,,
+CAI-020e73fa2a442de8,Wikipedia,Wikipedia:WIKI-ST-6a460a4129cb06f7,MATCH-0323,WIKI-T3-R025,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R025
+CAI-02bc13b97ca8f01d,OSM,OSM:node_2181318225,MATCH-0057,node_316634827,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-02bc13b97ca8f01d,Wikipedia,Wikipedia:WIKI-ST-da1f91898a165161,MATCH-0057,WIKI-T2-R017,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R017
+CAI-03eb79e9d29994f3,OSM,OSM:node_5353485467,MATCH-0053,node_5353485468,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-03eb79e9d29994f3,Wikipedia,Wikipedia:WIKI-ST-b85fef703f343103,MATCH-0053,WIKI-T1-R021,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R021
+CAI-076562981d3ab3db,OSM,OSM:node_7984340772,MATCH-3280,node_1640389016,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,relation_11728293; relation_11728294,stop,,,,,,unknown,missing,,
+CAI-07adfca2c167062b,OSM,OSM:node_9159388951,MATCH-3505,node_7559190674,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-07adfca2c167062b,Wikipedia,Wikipedia:WIKI-ST-11a1a131ffe5cdc4,MATCH-3505,WIKI-T3-R004,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R004
+CAI-0b9bb0462fbe8f9b,OSM,OSM:way_1232414057,MATCH-3746,node_12204487645,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-0c0b61689d6b7722,OSM,OSM:way_1232415405,MATCH-3748,node_12204707792,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-12d98ea796ce4e32,OSM,OSM:node_5194348143,MATCH-1840,node_1235803732,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-12d98ea796ce4e32,Wikipedia,Wikipedia:WIKI-ST-bc9aa512bc07329c,MATCH-1840,WIKI-T3-R016,Line 3,Line 3,Line 3,,,2012,2012,2012,,,year,parsed,Wikipedia,WIKI-T3-R016
+CAI-18b34d4258d381d2,OSM,OSM:node_5349031067,MATCH-1897,node_316643111,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-18b34d4258d381d2,Wikipedia,Wikipedia:WIKI-ST-acdbdd66665cdf2b,MATCH-1897,WIKI-T1-R033,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R033
+CAI-1bbf6e73712062d6,OSM,OSM:node_5349031066,MATCH-1896,node_316643120,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-1bbf6e73712062d6,Wikipedia,Wikipedia:WIKI-ST-e06672214a9d90fa,MATCH-1896,WIKI-T1-R034,Line 1,Line 1,Line 1,,,5 Apr 1989,1989-04-05,1989,4,5,day,parsed,Wikipedia,WIKI-T1-R034
+CAI-1fe7f7e673a44604,OSM,OSM:node_316638736,MATCH-1393,node_2208367177,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-1fe7f7e673a44604,Wikipedia,Wikipedia:WIKI-ST-5f8895491723948b,MATCH-1393,WIKI-T1-R010,Line 1,Line 1,Line 1,,,1992,1992,1992,,,year,parsed,Wikipedia,WIKI-T1-R010
+CAI-218606e8b3762f4d,OSM,OSM:node_9164359294,MATCH-3511,node_1641694429,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-218606e8b3762f4d,Wikipedia,Wikipedia:WIKI-ST-7f63331cec9e40bd,MATCH-3511,WIKI-T2-R019,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R019
+CAI-21943ee058d06b88,OSM,OSM:node_5194348142,MATCH-1839,node_1235803733,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-2604f696829c6c85,OSM,OSM:node_316643091,MATCH-0032,node_5349031071,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-2604f696829c6c85,Wikipedia,Wikipedia:WIKI-ST-8d03eca9a028fbb8,MATCH-0032,WIKI-T1-R030,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R030
+CAI-2a738a30114c5ae7,OSM,OSM:node_7153613353,MATCH-3009,node_7302135248,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-2a738a30114c5ae7,Wikipedia,Wikipedia:WIKI-ST-50de99b5e0666b53,MATCH-3009,WIKI-T3-R009,Line 3,Line 3,Line 3,,,2019,2019,2019,,,year,parsed,Wikipedia,WIKI-T3-R009
+CAI-2c2973d6e2409bb7,OSM,OSM:node_316636980,MATCH-1390,node_3755981998,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-2c2973d6e2409bb7,Wikipedia,Wikipedia:WIKI-ST-28c19cd8be3ed3aa,MATCH-1390,WIKI-T1-R001,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R001
+CAI-2df368a5312170f4,OSM,OSM:node_10099279485,MATCH-0093,node_10099279483,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-2df368a5312170f4,Wikipedia,Wikipedia:WIKI-ST-49a59f1ae012864a,MATCH-0093,WIKI-T3-R022,Line 3,Line 3,Line 3,,,5 Oct 2022,2022-10-05,2022,10,5,day,parsed,Wikipedia,WIKI-T3-R022
+CAI-2e9922a987768c37,OSM,OSM:node_5353444300,MATCH-1911,node_316643127,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-2e9922a987768c37,Wikipedia,Wikipedia:WIKI-ST-bcdd345a5424c1ef,MATCH-1911,WIKI-T1-R035,Line 1,Line 1,Line 1,,,1999,1999,1999,,,year,parsed,Wikipedia,WIKI-T1-R035
+CAI-3333a9c37439a74f,OSM,OSM:node_316632961,MATCH-0060,node_4979414360,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-3333a9c37439a74f,Wikipedia,Wikipedia:WIKI-ST-25598d54f0c62d97,MATCH-0060,WIKI-T2-R009,Line 2,Line 2,Line 2,,,19 Apr 1999,1999-04-19,1999,4,19,day,parsed,Wikipedia,WIKI-T2-R009
+CAI-352dd8124cd5331c,OSM,OSM:node_5194348149,MATCH-0059,node_317755256,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T2-R012,Line 2,Line 2,Line 2,,,1 Sep 1998,1998-09-01,1998,9,1,day,parsed,Wikipedia,WIKI-T2-R012
+CAI-352dd8124cd5331c,Wikipedia,Wikipedia:WIKI-ST-bbc5f903452f0aa6,MATCH-0059,WIKI-T3-R019,Line 3,Line 3,Line 3,,,1 Sep 1998,1998-09-01,1998,9,1,day,parsed,Wikipedia,WIKI-T3-R019
+CAI-354292d73717b865,OSM,OSM:node_5194246947,MATCH-1829,node_316388053,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-354292d73717b865,Wikipedia,Wikipedia:WIKI-ST-be0b14b00b84dadb,MATCH-1829,WIKI-T1-R013,Line 1,Line 1,Line 1,,,1988,1988,1988,,,year,parsed,Wikipedia,WIKI-T1-R013
+CAI-38f803da3e7e0124,OSM,OSM:node_316635179,MATCH-0047,node_6288254841,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-38f803da3e7e0124,Wikipedia,Wikipedia:WIKI-ST-5dd6542b17a7cbad,MATCH-0047,WIKI-T2-R018,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R018
+CAI-3a111be59d14a1fc,OSM,OSM:node_5344953911,MATCH-1887,node_316637584,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-3a111be59d14a1fc,Wikipedia,Wikipedia:WIKI-ST-c11981ab9394d852,MATCH-1887,WIKI-T1-R002,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R002
+CAI-3ae2ed1f1cfedf8a,OSM,OSM:node_316631605,MATCH-0061,node_4979416433,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-3ae2ed1f1cfedf8a,Wikipedia,Wikipedia:WIKI-ST-accb7491cba64765,MATCH-0061,WIKI-T2-R003,Line 2,Line 2,Line 2,,,8 Oct 2000,2000-10-08,2000,10,8,day,parsed,Wikipedia,WIKI-T2-R003
+CAI-3ba707dbc1d76a5d,OSM,OSM:node_2110350259,MATCH-1199,node_5348846066,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-3ba707dbc1d76a5d,Wikipedia,Wikipedia:WIKI-ST-a63cbd2df68c5bf5,MATCH-1199,WIKI-T1-R012,Line 1,Line 1,Line 1,,,1992,1992,1992,,,year,parsed,Wikipedia,WIKI-T1-R012
+CAI-3ddab34f4c0d825f,OSM,OSM:way_1232415415,MATCH-3756,node_12206732996,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-43c69e02fa47192b,OSM,OSM:node_5194348141,MATCH-1838,node_1654760303,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-43c69e02fa47192b,Wikipedia,Wikipedia:WIKI-ST-3eacc173d0f6c046,MATCH-1838,WIKI-T3-R014,Line 3,Line 3,Line 3,,,2014,2014,2014,,,year,parsed,Wikipedia,WIKI-T3-R014
+CAI-4468003774b3a0e0,OSM,OSM:node_10099279472,MATCH-0092,node_10099279471,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-4468003774b3a0e0,Wikipedia,Wikipedia:WIKI-ST-95eec313a4e58e3e,MATCH-0092,WIKI-T3-R021,Line 3,Line 3,Line 3,,,5 Oct 2022,2022-10-05,2022,10,5,day,parsed,Wikipedia,WIKI-T3-R021
+CAI-5437633ff5992f2d,OSM,OSM:node_5194348153,MATCH-1845,node_1654760266,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-5437633ff5992f2d,Wikipedia,Wikipedia:WIKI-ST-53333abc31d50915,MATCH-1845,WIKI-T3-R013,Line 3,Line 3,Line 3,,,2014,2014,2014,,,year,parsed,Wikipedia,WIKI-T3-R013
+CAI-55bc512d75543f29,OSM,OSM:node_7984340761,MATCH-3277,node_5287067161,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,relation_11728293; relation_11728294,stop,,,,,,unknown,missing,,
+CAI-56b90a65ffc8ee45,OSM,OSM:way_1318986789,MATCH-3760,node_12206833925,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-579befdd3d62f417,OSM,OSM:node_316632871,MATCH-0065,node_5355866946,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-579befdd3d62f417,Wikipedia,Wikipedia:WIKI-ST-73405b7607b4d168,MATCH-0065,WIKI-T2-R007,Line 2,Line 2,Line 2,,,19 Apr 1999,1999-04-19,1999,4,19,day,parsed,Wikipedia,WIKI-T2-R007
+CAI-584ce3f965ca9517,Wikipedia,Wikipedia:WIKI-ST-296a4faf0ef7497e,MATCH-4008,WIKI-T3-R015,Line 3,Line 3,Line 3,,,2012,2012,2012,,,year,parsed,Wikipedia,WIKI-T3-R015
+CAI-5986f27d14ee0a22,OSM,OSM:node_11495611079,MATCH-0324,node_11495611080,Line 3,Line 3,subway:ref:3,relation_7686561,stop,,,,,,unknown,missing,,
+CAI-5986f27d14ee0a22,Wikipedia,Wikipedia:WIKI-ST-a38f7935d34d7470,MATCH-0324,WIKI-T3-R024,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R024
+CAI-5bfd0cc0e9f3855e,OSM,OSM:node_9162042095,MATCH-0069,node_316632489,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T2-R006,Line 2,Line 2,Line 2,,,19 Apr 1999,1999-04-19,1999,4,19,day,parsed,Wikipedia,WIKI-T2-R006
+CAI-5bfd0cc0e9f3855e,Wikipedia,Wikipedia:WIKI-ST-4d4cb8ac91139f9b,MATCH-0069,WIKI-T3-R034,Line 3,Line 3,Line 3,,,19 Apr 1999,1999-04-19,1999,4,19,day,parsed,Wikipedia,WIKI-T3-R034
+CAI-5f8b2ed7ebc988b8,OSM,OSM:node_12250337774,MATCH-0486,node_12206762833,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-610bc8418ec09918,OSM,OSM:node_5194348146,MATCH-1841,node_1235803722,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-610bc8418ec09918,Wikipedia,Wikipedia:WIKI-ST-2eece25017ee2da8,MATCH-1841,WIKI-T3-R018,Line 3,Line 3,Line 3,,,2012,2012,2012,,,year,parsed,Wikipedia,WIKI-T3-R018
+CAI-6369b274b42b86b0,OSM,OSM:node_9159388952,MATCH-3506,node_7559190677,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-6369b274b42b86b0,Wikipedia,Wikipedia:WIKI-ST-89d4fc2cb970a15d,MATCH-3506,WIKI-T3-R005,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R005
+CAI-661a3b23c9969c2c,OSM,OSM:node_10099279487,MATCH-0094,node_10099279486,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-661a3b23c9969c2c,Wikipedia,Wikipedia:WIKI-ST-e871d8db57b19402,MATCH-0094,WIKI-T3-R023,Line 3,Line 3,Line 3,,,5 Oct 2022,2022-10-05,2022,10,5,day,parsed,Wikipedia,WIKI-T3-R023
+CAI-6747d792e90abe51,OSM,OSM:node_12250242530,MATCH-0483,node_12204326294,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-6b026a123cbecb19,OSM,OSM:node_9159388948,MATCH-3502,node_7559190648,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-6b026a123cbecb19,Wikipedia,Wikipedia:WIKI-ST-5b6d8c7b7ec3e919,MATCH-3502,WIKI-T3-R001,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R001
+CAI-6b05e9e72dfdb68e,OSM,OSM:node_12250242514,MATCH-0482,node_12204710521,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-6ee04eb2e82c12fc,OSM,OSM:node_11926706145,MATCH-0404,node_11926706152,Line 3,Line 3,subway:ref:3,relation_17625744,stop,,,,,,unknown,missing,,
+CAI-74424cbc978b5285,OSM,OSM:way_1232415411,MATCH-3753,node_12206666397,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-74a57d5970a30f54,OSM,OSM:node_5194246950,MATCH-1832,node_493207780,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-74a57d5970a30f54,Wikipedia,Wikipedia:WIKI-ST-62ad046b6e797cfc,MATCH-1832,WIKI-T1-R014,Line 1,Line 1,Line 1,,,1997,1997,1997,,,year,parsed,Wikipedia,WIKI-T1-R014
+CAI-77d880f2edf44ccd,OSM,OSM:node_9162042097,MATCH-0062,node_316631600,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-77d880f2edf44ccd,Wikipedia,Wikipedia:WIKI-ST-e78dc6f274fed3de,MATCH-0062,WIKI-T2-R004,Line 2,Line 2,Line 2,,,8 Oct 2000,2000-10-08,2000,10,8,day,parsed,Wikipedia,WIKI-T2-R004
+CAI-7a0b7f7ef7919ce9,OSM,OSM:node_5194295702,MATCH-1836,node_5194295698,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T1-R022,Line 1,Line 1,Line 1,,,26 Sep 1987,1987-09-26,1987,9,26,day,parsed,Wikipedia,WIKI-T1-R022
+CAI-7a0b7f7ef7919ce9,Wikipedia,Wikipedia:WIKI-ST-4f982a2e2068994e,MATCH-1836,WIKI-T2-R013,Line 2,Line 2,Line 2,,,26 Sep 1987,1987-09-26,1987,9,26,day,parsed,Wikipedia,WIKI-T2-R013
+CAI-7e038ebf396535d5,OSM,OSM:node_11495591819,MATCH-0320,node_11495591821,Line 3,Line 3,subway:ref:3,relation_7686561,stop,,,,,,unknown,missing,,
+CAI-7e038ebf396535d5,Wikipedia,Wikipedia:WIKI-ST-758f06c7a6169f52,MATCH-0320,WIKI-T3-R028,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R028
+CAI-80bfdce1924bda19,OSM,OSM:node_12250242532,MATCH-0485,node_12204679331,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-81aca567d616b282,Wikipedia,Wikipedia:WIKI-ST-abea54e670fa74b4,MATCH-4011,WIKI-T3-R029,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R029
+CAI-89af8351cc102e1b,OSM,OSM:node_5007646022,MATCH-1766,node_1654764997,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-89af8351cc102e1b,Wikipedia,Wikipedia:WIKI-ST-402a58160c2f2d48,MATCH-1766,WIKI-T3-R012,Line 3,Line 3,Line 3,,,2014,2014,2014,,,year,parsed,Wikipedia,WIKI-T3-R012
+CAI-8d7f4681c89a0cfd,OSM,OSM:node_5349031086,MATCH-0052,node_5349031084,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-8d7f4681c89a0cfd,Wikipedia,Wikipedia:WIKI-ST-1da835dbaac2df88,MATCH-0052,WIKI-T1-R018,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R018
+CAI-8ffc3532dd656056,OSM,OSM:node_5349031077,MATCH-1900,node_316642888,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-8ffc3532dd656056,Wikipedia,Wikipedia:WIKI-ST-e815a28b3bc1f0b8,MATCH-1900,WIKI-T1-R025,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R025
+CAI-91c83a8ecd0258b5,OSM,OSM:way_1318988507,MATCH-3761,node_12206826987,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-91e8abff80c362bc,OSM,OSM:node_11923472283,MATCH-0392,node_11923472281,Line 3,Line 3,subway:ref:3,relation_17625744,stop,,,,,,unknown,missing,,
+CAI-91e8abff80c362bc,Wikipedia,Wikipedia:WIKI-ST-2c85ecae616db6ad,MATCH-0392,WIKI-T3-R032,Line 3,Line 3,Line 3,,,15 May 2024,2024-05-15,2024,5,15,day,parsed,Wikipedia,WIKI-T3-R032
+CAI-927d47ec98b87bb0,OSM,OSM:node_5349031096,MATCH-1910,node_316638638,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-927d47ec98b87bb0,Wikipedia,Wikipedia:WIKI-ST-c6935c7a1911c3bc,MATCH-1910,WIKI-T1-R009,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R009
+CAI-94d68c477f1492ce,OSM,OSM:node_316634158,MATCH-1389,node_4978060988,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-94d68c477f1492ce,Wikipedia,Wikipedia:WIKI-ST-e5325064d81bb4ba,MATCH-1389,WIKI-T2-R014,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R014
+CAI-96eceb0558cb1528,OSM,OSM:way_1232415412,MATCH-3754,node_12206697336,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-970e0a337302d54f,OSM,OSM:node_5349031073,MATCH-1899,node_316643077,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-970e0a337302d54f,Wikipedia,Wikipedia:WIKI-ST-6a5c6b4de9cde38c,MATCH-1899,WIKI-T1-R029,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R029
+CAI-99e7e750e9f0f8cc,OSM,OSM:node_9160333614,MATCH-3508,node_1131555201,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-99e7e750e9f0f8cc,Wikipedia,Wikipedia:WIKI-ST-0eff7408d023472d,MATCH-3508,WIKI-T2-R001,Line 2,Line 2,Line 2,,,17 Jan 2005,2005-01-17,2005,1,17,day,parsed,Wikipedia,WIKI-T2-R001
+CAI-9a0d321e28271335,OSM,OSM:way_1232415404,MATCH-3747,node_12204707225,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-9e24c599243dd540,OSM,OSM:node_11923472313,MATCH-0394,node_11923472302,Line 3,Line 3,subway:ref:3,relation_17625746,stop,,,,,,unknown,missing,,
+CAI-9e24c599243dd540,Wikipedia,Wikipedia:WIKI-ST-12ceb99907feadbd,MATCH-0394,WIKI-T3-R033,Line 3,Line 3,Line 3,,,15 May 2024,2024-05-15,2024,5,15,day,parsed,Wikipedia,WIKI-T3-R033
+CAI-9fcf85ed669a67a1,OSM,OSM:node_9162042096,MATCH-0063,node_316631596,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-9fcf85ed669a67a1,Wikipedia,Wikipedia:WIKI-ST-52a54b32161fe8ab,MATCH-0063,WIKI-T2-R005,Line 2,Line 2,Line 2,,,8 Oct 2000,2000-10-08,2000,10,8,day,parsed,Wikipedia,WIKI-T2-R005
+CAI-a55aca537b7942e5,OSM,OSM:node_9164359293,MATCH-0068,node_1641694433,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-a55aca537b7942e5,Wikipedia,Wikipedia:WIKI-ST-23d3d631a5a2a6a0,MATCH-0068,WIKI-T2-R020,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R020
+CAI-a578d5c0901a0f16,OSM,OSM:node_7153613350,MATCH-3006,node_7153641095,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-a578d5c0901a0f16,Wikipedia,Wikipedia:WIKI-ST-632af30d2e2df4c1,MATCH-3006,WIKI-T3-R008,Line 3,Line 3,Line 3,,,2019,2019,2019,,,year,parsed,Wikipedia,WIKI-T3-R008
+CAI-a9a3141c2628164a,OSM,OSM:node_312555676,MATCH-1361,node_2208367184,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-a9a3141c2628164a,Wikipedia,Wikipedia:WIKI-ST-d9b70f63764b9b80,MATCH-1361,WIKI-T1-R011,Line 1,Line 1,Line 1,,,1995,1995,1995,,,year,parsed,Wikipedia,WIKI-T1-R011
+CAI-ada6bc1328020f93,OSM,OSM:node_5218109287,MATCH-0008,node_316388031,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-ada6bc1328020f93,Wikipedia,Wikipedia:WIKI-ST-f63d3fb386b6b7cd,MATCH-0008,WIKI-T1-R015,Line 1,Line 1,Line 1,,,1992,1992,1992,,,year,parsed,Wikipedia,WIKI-T1-R015
+CAI-adb5e63853a1dfef,OSM,OSM:way_1232415413,MATCH-3755,node_12206733004,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-b2bcd65b4d441667,OSM,OSM:node_316638605,MATCH-1391,node_5344953917,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-b2bcd65b4d441667,Wikipedia,Wikipedia:WIKI-ST-b4db8c1148601a82,MATCH-1391,WIKI-T1-R007,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R007
+CAI-b32598ce6aca8aee,OSM,OSM:node_9159388950,MATCH-3504,node_7559190666,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-b32598ce6aca8aee,Wikipedia,Wikipedia:WIKI-ST-2f699e14f657ecab,MATCH-3504,WIKI-T3-R003,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R003
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T1-R020,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R020
+CAI-b9347e59da403a4c,OSM,OSM:node_5349031081,MATCH-0050,node_10099279467,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-b9347e59da403a4c,Wikipedia,Wikipedia:WIKI-ST-8ff98e676e0f5769,MATCH-0050,WIKI-T3-R020,Line 3,Line 3,Line 3,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T3-R020
+CAI-ba600e871fb45349,OSM,OSM:node_316638613,MATCH-1392,node_5194246943,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-ba600e871fb45349,Wikipedia,Wikipedia:WIKI-ST-2edd9b885a55f684,MATCH-1392,WIKI-T1-R008,Line 1,Line 1,Line 1,,,1993,1993,1993,,,year,parsed,Wikipedia,WIKI-T1-R008
+CAI-c0dd53fb6164ee8b,OSM,OSM:node_5344953909,MATCH-1885,node_316637588,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-c0dd53fb6164ee8b,Wikipedia,Wikipedia:WIKI-ST-a9beccac30471a7f,MATCH-1885,WIKI-T1-R004,Line 1,Line 1,Line 1,,,1995,1995,1995,,,year,parsed,Wikipedia,WIKI-T1-R004
+CAI-c44dac5ba604fdac,OSM,OSM:node_316633428,MATCH-1388,node_5194295704,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T1-R019,Line 1,Line 1,Line 1,,,26 Sep 1987,1987-09-26,1987,9,26,day,parsed,Wikipedia,WIKI-T1-R019
+CAI-c44dac5ba604fdac,Wikipedia,Wikipedia:WIKI-ST-a323369e334df400,MATCH-1388,WIKI-T2-R010,Line 2,Line 2,Line 2,,,26 Sep 1987,1987-09-26,1987,9,26,day,parsed,Wikipedia,WIKI-T2-R010
+CAI-c474f6d6a1f73aa4,Wikipedia,Wikipedia:WIKI-ST-8c74aeefe62fffec,MATCH-4010,WIKI-T1-R003,Line 1,Line 1,Line 1,,,2002,2002,2002,,,year,parsed,Wikipedia,WIKI-T1-R003
+CAI-c61d7c8a0eb09248,OSM,OSM:node_316632940,MATCH-0064,node_9076904709,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-c61d7c8a0eb09248,Wikipedia,Wikipedia:WIKI-ST-43fce54c3eb2663e,MATCH-0064,WIKI-T2-R008,Line 2,Line 2,Line 2,,,19 Apr 1999,1999-04-19,1999,4,19,day,parsed,Wikipedia,WIKI-T2-R008
+CAI-c71802f04b50e169,OSM,OSM:node_7153613352,MATCH-3008,node_7308408910,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-c71802f04b50e169,Wikipedia,Wikipedia:WIKI-ST-c86ada4c9bc7294c,MATCH-3008,WIKI-T3-R010,Line 3,Line 3,Line 3,,,2019,2019,2019,,,year,parsed,Wikipedia,WIKI-T3-R010
+CAI-c7613ac99122e880,OSM,OSM:node_14107180933,MATCH-0977,node_316637586,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-ccd4309c8bf9b785,OSM,OSM:node_5194348148,MATCH-1842,node_2400937187,Line 3,Line 3,subway:ref:3,relation_17625744; relation_7686561,stop,,,,,,unknown,missing,,
+CAI-ccd4309c8bf9b785,Wikipedia,Wikipedia:WIKI-ST-421a3f97e518cae0,MATCH-1842,WIKI-T3-R011,Line 3,Line 3,Line 3,,,2014,2014,2014,,,year,parsed,Wikipedia,WIKI-T3-R011
+CAI-cd04fbfa3e1f9fc5,OSM,OSM:node_316634831,MATCH-0048,node_4978060976,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-cd04fbfa3e1f9fc5,Wikipedia,Wikipedia:WIKI-ST-405b0da26ffa151b,MATCH-0048,WIKI-T2-R016,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R016
+CAI-ce8524c1178a4406,OSM,OSM:node_9159388953,MATCH-3507,node_7559205785,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-ce8524c1178a4406,Wikipedia,Wikipedia:WIKI-ST-230822921e48d3f8,MATCH-3507,WIKI-T3-R006,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R006
+CAI-d18d1802e0567166,OSM,OSM:node_329978615,MATCH-0051,node_9076939018,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-d18d1802e0567166,Wikipedia,Wikipedia:WIKI-ST-86eab055bc3eb99d,MATCH-0051,WIKI-T2-R011,Line 2,Line 2,Line 2,,,Sep 1998,1998-09,1998,9,,month,parsed,Wikipedia,WIKI-T2-R011
+CAI-d39abe2e48ce256e,OSM,OSM:node_11926766474,MATCH-0407,node_11926766472,Line 3,Line 3,subway:ref:3,relation_17625746,stop,,,,,,unknown,missing,,
+CAI-d39abe2e48ce256e,Wikipedia,Wikipedia:WIKI-ST-ff84f58a25b252c9,MATCH-0407,WIKI-T3-R030,Line 3,Line 3,Line 3,,,15 May 2024,2024-05-15,2024,5,15,day,parsed,Wikipedia,WIKI-T3-R030
+CAI-d649ba83eea7dacb,OSM,OSM:node_5348846068,MATCH-1894,node_316638531,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-d649ba83eea7dacb,Wikipedia,Wikipedia:WIKI-ST-536fd1da0d3503e7,MATCH-1894,WIKI-T1-R006,Line 1,Line 1,Line 1,,,26 Sep 1987,1987-09-26,1987,9,26,day,parsed,Wikipedia,WIKI-T1-R006
+CAI-d83c0fce7dfa0dc1,OSM,OSM:node_316634715,MATCH-0058,node_4978060979,Line 2,Line 2,subway:ref:2,relation_7927231,stop,,,,,,unknown,missing,,
+CAI-d83c0fce7dfa0dc1,Wikipedia,Wikipedia:WIKI-ST-95d6e6830309916e,MATCH-0058,WIKI-T2-R015,Line 2,Line 2,Line 2,,,1 Oct 1996,1996-10-01,1996,10,1,day,parsed,Wikipedia,WIKI-T2-R015
+CAI-d9fcb2665a8668e6,OSM,OSM:node_5349031069,MATCH-0021,node_1642286403,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-d9fcb2665a8668e6,Wikipedia,Wikipedia:WIKI-ST-066a734a1ef4cf6e,MATCH-0021,WIKI-T1-R032,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R032
+CAI-de88970cffc2171a,OSM,OSM:node_12250242531,MATCH-0484,node_12204679423,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_20384125,stop,,,,,,unknown,missing,,
+CAI-df182af82d3c1bb4,OSM,OSM:node_7984340768,MATCH-3279,node_1097799466,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,relation_11728293; relation_11728294,stop,,,,,,unknown,missing,,
+CAI-dfb98c69d863301b,OSM,OSM:node_5349031070,MATCH-0054,node_316643099,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-dfb98c69d863301b,Wikipedia,Wikipedia:WIKI-ST-74292f971df44938,MATCH-0054,WIKI-T1-R031,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R031
+CAI-e289884772640e95,OSM,OSM:node_5349031090,MATCH-0066,node_316639686,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-e289884772640e95,Wikipedia,Wikipedia:WIKI-ST-b44c563e7c01e8f5,MATCH-0066,WIKI-T1-R017,Line 1,Line 1,Line 1,,,1987,1987,1987,,,year,parsed,Wikipedia,WIKI-T1-R017
+CAI-e3995cfffd10688c,OSM,OSM:node_7153613351,MATCH-3007,node_7302135245,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-e3995cfffd10688c,Wikipedia,Wikipedia:WIKI-ST-7acf56e1c25a671e,MATCH-3007,WIKI-T3-R007,Line 3,Line 3,Line 3,,,2019,2019,2019,,,year,parsed,Wikipedia,WIKI-T3-R007
+CAI-e85f9303389303d5,OSM,OSM:node_9160395525,MATCH-3509,node_9076904698,Line 2,Line 2,subway:ref:2,relation_421706,stop,,,,,,unknown,missing,,
+CAI-e85f9303389303d5,Wikipedia,Wikipedia:WIKI-ST-6208b78580bb5522,MATCH-3509,WIKI-T2-R002,Line 2,Line 2,Line 2,,,17 Jan 2005,2005-01-17,2005,1,17,day,parsed,Wikipedia,WIKI-T2-R002
+CAI-e9b0ceff552ba025,OSM,OSM:node_11495591841,MATCH-0321,node_11495591840,Line 3,Line 3,subway:ref:3,relation_7686561,stop,,,,,,unknown,missing,,
+CAI-e9b0ceff552ba025,Wikipedia,Wikipedia:WIKI-ST-c2d1afe59b4271af,MATCH-0321,WIKI-T3-R027,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R027
+CAI-ef155d4c13433910,OSM,OSM:node_11923457960,MATCH-0390,node_11923457958,Line 3,Line 3,subway:ref:3,relation_17625746,stop,,,,,,unknown,missing,,
+CAI-ef155d4c13433910,Wikipedia,Wikipedia:WIKI-ST-fb83110cbed973ab,MATCH-0390,WIKI-T3-R031,Line 3,Line 3,Line 3,,,15 May 2024,2024-05-15,2024,5,15,day,parsed,Wikipedia,WIKI-T3-R031
+CAI-f18f2b4aa18a3004,OSM,OSM:node_5344953908,MATCH-1884,node_316638393,Line 1,Line 1,subway:ref:1,relation_421705,stop,,,,,,unknown,missing,,
+CAI-f18f2b4aa18a3004,Wikipedia,Wikipedia:WIKI-ST-f28cf5b184280247,MATCH-1884,WIKI-T1-R005,Line 1,Line 1,Line 1,,,1997,1997,1997,,,year,parsed,Wikipedia,WIKI-T1-R005
+CAI-f1d71d3f787170eb,OSM,OSM:way_1318989136,MATCH-3762,node_12206848818,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,relation_13186211,stop,,,,,,unknown,missing,,
+CAI-f45fa51a365fc19f,Wikipedia,Wikipedia:WIKI-ST-2a7ac8e399c6e37e,MATCH-4009,WIKI-T1-R024,Line 1,Line 1,Line 1,,,Apr 1989,1989-04,1989,4,,month,parsed,Wikipedia,WIKI-T1-R024
+CAI-f50737ed3f7505ea,OSM,OSM:node_7984340765,MATCH-3278,node_7984340766,monorail:name:minimetro,monorail:name:minimetro,monorail:name:minimetro,relation_11728293; relation_11728294,stop,,,,,,unknown,missing,,
+CAI-f57b55850fd52370,OSM,OSM:node_5349031080,MATCH-0056,node_316642043,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-f57b55850fd52370,Wikipedia,Wikipedia:WIKI-ST-e32b32ac0766b0a6,MATCH-0056,WIKI-T1-R023,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R023
+CAI-f6174b4d7a7e693f,OSM,OSM:node_5349031075,MATCH-0015,node_316643069,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-f6174b4d7a7e693f,Wikipedia,Wikipedia:WIKI-ST-8175c4f63a5460d7,MATCH-0015,WIKI-T1-R027,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R027
+CAI-f6c6a0a8103c0f7b,OSM,OSM:node_5349031074,MATCH-0005,node_316643073,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-f6c6a0a8103c0f7b,Wikipedia,Wikipedia:WIKI-ST-5e3ec6586ec7d101,MATCH-0005,WIKI-T1-R028,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R028
+CAI-fc3142dfc73c039d,Wikipedia,Wikipedia:WIKI-ST-997a45e7207a7ffe,MATCH-0067,WIKI-T1-R016,Line 1,Line 1,Line 1,,,1995,1995,1995,,,year,parsed,Wikipedia,WIKI-T1-R016
+CAI-fd9320a42f93ee21,OSM,OSM:node_9159388949,MATCH-3503,node_7559190660,Line 3,Line 3,subway:ref:3,relation_17625746; relation_2063304,stop,,,,,,unknown,missing,,
+CAI-fd9320a42f93ee21,Wikipedia,Wikipedia:WIKI-ST-0fa84c37ae7aae93,MATCH-3503,WIKI-T3-R002,Line 3,Line 3,Line 3,,,2020,2020,2020,,,year,parsed,Wikipedia,WIKI-T3-R002
+CAI-fea7233ff50764fc,OSM,OSM:node_11495591842,MATCH-0322,node_11495591843,Line 3,Line 3,subway:ref:3,relation_7686561,stop,,,,,,unknown,missing,,
+CAI-fea7233ff50764fc,Wikipedia,Wikipedia:WIKI-ST-075893eb06b10e6b,MATCH-0322,WIKI-T3-R026,Line 3,Line 3,Line 3,,,1 Jan 2024,2024-01-01,2024,1,1,day,parsed,Wikipedia,WIKI-T3-R026
+CAI-fecf476c3adc9aeb,OSM,OSM:node_5349031076,MATCH-0055,node_316643067,Line 1,Line 1,subway:ref:1,relation_2826217,stop,,,,,,unknown,missing,,
+CAI-fecf476c3adc9aeb,Wikipedia,Wikipedia:WIKI-ST-13520393f4a0129b,MATCH-0055,WIKI-T1-R026,Line 1,Line 1,Line 1,,,1989,1989,1989,,,year,parsed,Wikipedia,WIKI-T1-R026
