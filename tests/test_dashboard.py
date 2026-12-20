@@ -15,11 +15,21 @@ def test_dashboard_pages_and_filters():
     at = AppTest.from_file(APP, default_timeout=60).run()
     assert_healthy(at)
     pages = at.sidebar.radio[0].options
-    assert len(pages) == 7
+    assert len(pages) == 8
     for page in pages:
         at.sidebar.radio[0].set_value(page).run()
         assert_healthy(at)
         assert at.get("download_button") or at.get("plotly_chart")
+
+    at.sidebar.radio[0].set_value("Figures").run()
+    assert_healthy(at)
+    assert len(at.get("image")) == 6
+    assert len(at.get("download_button")) == 6
+
+    at.sidebar.radio[0].set_value("Validation").run()
+    assert_healthy(at)
+    flagged = [frame.value for frame in at.dataframe if "check" in getattr(frame.value, "columns", [])]
+    assert any((frame["status"] != "PASS").any() for frame in flagged)
 
     at.sidebar.radio[0].set_value("Network map").run()
     full_count = len(at.dataframe[0].value)
