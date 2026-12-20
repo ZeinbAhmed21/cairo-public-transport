@@ -528,7 +528,7 @@ def review_osm_groups(frame, threshold):
                 "station_names": ";".join(sorted({r["station_name"] for r in cluster if r["station_name"]})),
                 "station_types": "|".join(sorted({r["station_type"] for r in cluster})),
                 "lines": "|".join(sorted({r["line"] for r in cluster if r["line"]})),
-                "max_distance_m": max((m for _, m in pairs), default=0.0),
+                "max_distance_m": round(max((m for _, m in pairs), default=0.0), 6),
                 "radius_limit_m": group_radius(mode), "anchor_record_id": anchor,
                 "name_clusters": len(clusters),
                 "decision": "group_confirmed" if pairs else ("kept_separate" if len(clusters) > 1 else "single_record"),
