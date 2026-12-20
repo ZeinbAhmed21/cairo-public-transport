@@ -1,7 +1,7 @@
 # OSM Initial Profiling Report — Revised
 
 - Raw snapshot: osm_raw_20261202.json (never modified)
-- Estimated retrieval UTC: 2026-12-02T16:53:38Z
+- Retrieval UTC (captured): not recorded
 - OSM database timestamp: 2026-12-02T16:52:01Z
 - SHA-256: `0ee4e4b3a747812ecf8cd376af571613cfbdfc45b9b3059ea54bd2d55e0ba2b6`
 - Raw elements: 4088; station candidates: 4075; route relations parsed and exported: 13, represented in provisional line summaries: 12, flagged for absent links: 1; membership records: 283.

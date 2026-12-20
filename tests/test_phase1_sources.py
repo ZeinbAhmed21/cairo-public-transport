@@ -9,6 +9,7 @@ import requests
 from src.cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, SHARED_COLUMNS
 from src.osm import osm_collection
 from src.raw_integrity import MANIFEST_FILE, read_manifest, verify_raw_file
+from src.wikipedia.validate_wikipedia import valid_manifest_retrieval_time
 
 
 def table(path, **kwargs):
@@ -20,6 +21,14 @@ def test_manifest_verifies_all_three_snapshots():
     assert len(rows) == 3
     for row in rows:
         assert verify_raw_file(MANIFEST_FILE.parent / row["file"]) == row
+    for row in rows:
+        if row["file"].startswith(("osm/", "wikipedia/")):
+            assert row["retrieved_at_utc"] == ""
+            assert "former file-mtime estimate" in row["notes"].lower()
+            assert "not a recorded retrieval time" in row["notes"].lower()
+            assert valid_manifest_retrieval_time(
+                row["retrieved_at_utc"], row["notes"]
+            )
 
 
 def test_geonames_accounts_for_every_raw_row():

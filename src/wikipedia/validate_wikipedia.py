@@ -70,6 +70,14 @@ EXPECTED_CLEANED_COLUMNS = EXPECTED_RAW_COLUMNS + [
 ]
 
 
+def valid_manifest_retrieval_time(value, notes):
+    """Accept captured timestamps or a documented unknown historical time."""
+    if pd.notna(value) and str(value).strip():
+        return pd.notna(pd.to_datetime(value, errors="coerce", utc=True))
+    note = str(notes or "").lower()
+    return "exact" in note and ("unavailable" in note or "not recorded" in note)
+
+
 def calculate_sha256(path):
 
     return hashlib.sha256(
@@ -362,12 +370,9 @@ def validate_dataset():
             manifest_records["rows"].iloc[0],
             len(source)
         )
-        and pd.notna(
-            pd.to_datetime(
-                manifest_records["retrieved_at_utc"].iloc[0],
-                errors="coerce",
-                utc=True
-            )
+        and valid_manifest_retrieval_time(
+            manifest_records["retrieved_at_utc"].iloc[0],
+            manifest_records["notes"].iloc[0]
         )
     )
 

@@ -103,11 +103,19 @@ def document_source():
         records["notes"].iloc[0]
     )
 
-    if "estimated" in manifest_notes.lower():
+    if pd.isna(retrieval_time) or not str(retrieval_time).strip():
+        retrieval_time = "Not recorded"
+        retrieval_method = (
+            "The exact historical download time is unavailable. "
+            "A former file-mtime estimate is retained only in the manifest notes, "
+            "not as a retrieval timestamp."
+        )
+
+    elif "estimated" in manifest_notes.lower():
 
         retrieval_method = (
-            "Estimated from the original file modification time. "
-            "The exact historical download time is unavailable."
+            "The exact historical download time is unavailable. "
+            "The file-mtime estimate is not presented as a captured retrieval time."
         )
 
     else:
