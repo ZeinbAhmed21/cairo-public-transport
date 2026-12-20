@@ -148,3 +148,257 @@
 2026-12-20 01:41:40,940 UTC | INFO | Validation: {'PASS': 45, 'FAIL': 0, 'WARNING': 3, 'total': 48}. Outputs: data/final and reports/figures
 2026-12-20 01:41:40,940 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
 2026-12-20 01:41:40,940 UTC | INFO | Final pipeline completed in 26.48 seconds
+2026-12-20 02:47:11,007 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:47:11,026 UTC | INFO | Starting src.phase1
+2026-12-20 02:47:11,353 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:47:12,777 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:47:12,777 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:47:18,368 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:47:18,368 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:47:19,496 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:47:19,605 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:47:19,671 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:47:20,133 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:47:20,133 UTC | INFO | Completed src.phase1
+2026-12-20 02:47:20,133 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:47:31,427 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 227, in run
+    candidates = matching.apply_review_decisions(matching.candidate_rows(entities))
+  File "/tmp/her2/src/matching.py", line 339, in apply_review_decisions
+    raise ValueError(f"Review decision breaches distance, name or source evidence: {key}")
+ValueError: Review decision breaches distance, name or source evidence: ('GeoNames', '352876', 'OSM', 'node_4979331196')
+2026-12-20 02:47:41,348 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:47:41,359 UTC | INFO | Starting src.phase1
+2026-12-20 02:47:41,653 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:47:43,101 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:47:43,101 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:47:48,597 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:47:48,597 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:47:49,729 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:47:49,835 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:47:49,896 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:47:50,355 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:47:50,355 UTC | INFO | Completed src.phase1
+2026-12-20 02:47:50,355 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:48:01,822 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 232, in run
+    candidates = matching.resolve_ambiguity(candidates)
+  File "/tmp/her2/src/matching.py", line 371, in resolve_ambiguity
+    raise ValueError("Reviewed approvals claim competing entities from the same source.")
+ValueError: Reviewed approvals claim competing entities from the same source.
+2026-12-20 02:48:10,966 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:48:10,978 UTC | INFO | Starting src.phase1
+2026-12-20 02:48:11,294 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:48:12,792 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:48:12,792 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:48:18,540 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:48:18,540 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:48:19,772 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:48:19,890 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:48:19,983 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:48:20,479 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:48:20,479 UTC | INFO | Completed src.phase1
+2026-12-20 02:48:20,479 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:48:32,086 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 233, in run
+    groups = matching.build_groups(candidates, entities)
+  File "/tmp/her2/src/matching.py", line 419, in build_groups
+    raise ValueError("Reviewed approval conflicts with complete-link clustering.")
+ValueError: Reviewed approval conflicts with complete-link clustering.
+2026-12-20 02:48:41,762 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:48:41,773 UTC | INFO | Starting src.phase1
+2026-12-20 02:48:42,064 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:48:43,454 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:48:43,454 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:48:49,022 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:48:49,022 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:48:50,124 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:48:50,230 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:48:50,292 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:48:50,736 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:48:50,736 UTC | INFO | Completed src.phase1
+2026-12-20 02:48:50,736 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:49:02,169 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 233, in run
+    groups = matching.build_groups(candidates, entities)
+  File "/tmp/her2/src/matching.py", line 419, in build_groups
+    raise ValueError("Reviewed approval conflicts with complete-link clustering.")
+ValueError: Reviewed approval conflicts with complete-link clustering.
+2026-12-20 02:49:08,721 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:49:08,732 UTC | INFO | Starting src.phase1
+2026-12-20 02:49:09,046 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:49:10,481 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:49:10,481 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:49:16,122 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:49:16,122 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:49:17,347 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:49:17,461 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:49:17,532 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:49:18,015 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:49:18,015 UTC | INFO | Completed src.phase1
+2026-12-20 02:49:18,015 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:49:29,469 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 233, in run
+    groups = matching.build_groups(candidates, entities)
+  File "/tmp/her2/src/matching.py", line 419, in build_groups
+    raise ValueError("Reviewed approval conflicts with complete-link clustering.")
+ValueError: Reviewed approval conflicts with complete-link clustering.
+2026-12-20 02:49:32,270 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:49:32,281 UTC | INFO | Starting src.phase1
+2026-12-20 02:49:32,580 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:49:33,985 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:49:33,985 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:49:39,564 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:49:39,564 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:49:40,697 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:49:40,805 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:49:40,866 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:49:41,325 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:49:41,325 UTC | INFO | Completed src.phase1
+2026-12-20 02:49:41,325 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:49:52,798 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 233, in run
+    groups = matching.build_groups(candidates, entities)
+  File "/tmp/her2/src/matching.py", line 427, in build_groups
+    raise ValueError("Reviewed approval conflicts with complete-link clustering.")
+ValueError: Reviewed approval conflicts with complete-link clustering.
+2026-12-20 02:50:18,004 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:50:18,015 UTC | INFO | Starting src.phase1
+2026-12-20 02:50:18,326 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:50:19,810 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:50:19,810 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:50:25,439 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:50:25,439 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:50:26,560 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:50:26,664 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:50:26,726 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:50:27,182 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:50:27,182 UTC | INFO | Completed src.phase1
+2026-12-20 02:50:27,182 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:50:39,386 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-20 02:50:39,386 UTC | INFO | Starting src.integration
+2026-12-20 02:50:40,292 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-20 02:50:40,942 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-20 02:50:44,764 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-20 02:50:44,765 UTC | INFO | Root input record counts and match decisions: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-20 02:50:44,765 UTC | INFO | Match decisions: {'rejected': 649, 'needs_review': 143, 'accepted': 142}
+2026-12-20 02:50:44,765 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-20 02:50:44,765 UTC | INFO | Published row counts: {'stations.csv': 498, 'lines.csv': 5, 'station_lines.csv': 111, 'station_source_crosswalk.csv': 714, 'station_line_evidence.csv': 190, 'interchange_stations.csv': 5, 'station_line_analytics.csv': 111, 'analytical_tables/station_counts_by_line.csv': 5, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 8, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73}
+2026-12-20 02:50:44,765 UTC | INFO | Validation: {'PASS': 45, 'FAIL': 0, 'WARNING': 3, 'total': 48}. Outputs: data/final and reports/figures
+2026-12-20 02:50:44,766 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
+2026-12-20 02:50:44,766 UTC | INFO | Final pipeline completed in 26.76 seconds
+2026-12-20 02:50:50,174 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:50:50,185 UTC | INFO | Starting src.phase1
+2026-12-20 02:50:50,505 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:50:51,982 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:50:51,982 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:50:57,616 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:50:57,616 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:50:58,828 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:50:58,939 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:50:59,015 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:50:59,507 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:50:59,507 UTC | INFO | Completed src.phase1
+2026-12-20 02:50:59,507 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:51:11,992 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-20 02:51:11,992 UTC | INFO | Starting src.integration
+2026-12-20 02:51:12,936 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-20 02:51:13,561 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-20 02:51:17,342 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-20 02:51:17,343 UTC | INFO | Root input record counts and match decisions: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-20 02:51:17,343 UTC | INFO | Match decisions: {'rejected': 653, 'needs_review': 143, 'accepted': 138}
+2026-12-20 02:51:17,343 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-20 02:51:17,343 UTC | INFO | Published row counts: {'stations.csv': 498, 'lines.csv': 5, 'station_lines.csv': 111, 'station_source_crosswalk.csv': 712, 'station_line_evidence.csv': 190, 'interchange_stations.csv': 5, 'station_line_analytics.csv': 111, 'analytical_tables/station_counts_by_line.csv': 5, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 8, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73}
+2026-12-20 02:51:17,343 UTC | INFO | Validation: {'PASS': 45, 'FAIL': 0, 'WARNING': 3, 'total': 48}. Outputs: data/final and reports/figures
+2026-12-20 02:51:17,343 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
+2026-12-20 02:51:17,344 UTC | INFO | Final pipeline completed in 27.17 seconds
+2026-12-20 02:51:22,032 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:51:22,044 UTC | INFO | Starting src.phase1
+2026-12-20 02:51:22,350 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:51:23,780 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:51:23,780 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:51:29,300 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:51:29,300 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:51:30,367 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:51:30,469 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:51:30,522 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:51:30,963 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:51:30,964 UTC | INFO | Completed src.phase1
+2026-12-20 02:51:30,964 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:51:43,371 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-20 02:51:43,371 UTC | INFO | Starting src.integration
+2026-12-20 02:51:44,283 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-20 02:51:44,897 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-20 02:51:48,716 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-20 02:51:48,717 UTC | INFO | Root input record counts and match decisions: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-20 02:51:48,717 UTC | INFO | Match decisions: {'rejected': 649, 'needs_review': 143, 'accepted': 142}
+2026-12-20 02:51:48,717 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-20 02:51:48,717 UTC | INFO | Published row counts: {'stations.csv': 498, 'lines.csv': 5, 'station_lines.csv': 111, 'station_source_crosswalk.csv': 714, 'station_line_evidence.csv': 190, 'interchange_stations.csv': 5, 'station_line_analytics.csv': 111, 'analytical_tables/station_counts_by_line.csv': 5, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 8, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73}
+2026-12-20 02:51:48,717 UTC | INFO | Validation: {'PASS': 45, 'FAIL': 0, 'WARNING': 3, 'total': 48}. Outputs: data/final and reports/figures
+2026-12-20 02:51:48,717 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
+2026-12-20 02:51:48,718 UTC | INFO | Final pipeline completed in 26.69 seconds
+2026-12-20 02:52:06,589 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:52:06,602 UTC | INFO | Starting src.phase1
+2026-12-20 02:52:06,957 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:52:08,355 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:52:08,355 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:52:13,919 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:52:13,919 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:52:15,032 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:52:15,140 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:52:15,203 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:52:15,688 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:52:15,688 UTC | INFO | Completed src.phase1
+2026-12-20 02:52:15,688 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:52:27,170 UTC | ERROR | Current-stage pipeline failed
+Traceback (most recent call last):
+  File "/tmp/her2/src/pipeline.py", line 48, in main
+    result = run_cleaning()
+  File "/tmp/her2/src/cleaning_pipeline.py", line 231, in run
+    candidates = matching.apply_review_decisions(matching.candidate_rows(entities))
+  File "/tmp/her2/src/matching.py", line 319, in apply_review_decisions
+    raise ValueError("Invalid matching review decision schema or duplicated pair.")
+ValueError: Invalid matching review decision schema or duplicated pair.
+2026-12-20 02:52:30,840 UTC | INFO | Starting final offline publication pipeline
+2026-12-20 02:52:30,852 UTC | INFO | Starting src.phase1
+2026-12-20 02:52:31,150 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-20 02:52:32,563 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-20 02:52:32,563 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-20 02:52:38,113 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-20 02:52:38,113 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-20 02:52:39,218 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-20 02:52:39,322 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-20 02:52:39,377 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-20 02:52:39,828 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-20 02:52:39,828 UTC | INFO | Completed src.phase1
+2026-12-20 02:52:39,828 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-20 02:52:52,141 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-20 02:52:52,142 UTC | INFO | Starting src.integration
+2026-12-20 02:52:53,024 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-20 02:52:53,630 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-20 02:52:57,427 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-20 02:52:57,428 UTC | INFO | Root input record counts and match decisions: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-20 02:52:57,428 UTC | INFO | Match decisions: {'rejected': 653, 'needs_review': 143, 'accepted': 138}
+2026-12-20 02:52:57,428 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-20 02:52:57,428 UTC | INFO | Published row counts: {'stations.csv': 498, 'lines.csv': 5, 'station_lines.csv': 111, 'station_source_crosswalk.csv': 712, 'station_line_evidence.csv': 190, 'interchange_stations.csv': 5, 'station_line_analytics.csv': 111, 'analytical_tables/station_counts_by_line.csv': 5, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 8, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73}
+2026-12-20 02:52:57,428 UTC | INFO | Validation: {'PASS': 45, 'FAIL': 0, 'WARNING': 3, 'total': 48}. Outputs: data/final and reports/figures
+2026-12-20 02:52:57,428 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
+2026-12-20 02:52:57,428 UTC | INFO | Final pipeline completed in 26.59 seconds
