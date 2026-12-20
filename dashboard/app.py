@@ -1,7 +1,6 @@
 ﻿"""Local Cairene transit viewer. The batch pipeline does not import this app."""
 from html import escape
 import json
-import os
 from pathlib import Path
 import sys
 
@@ -22,47 +21,23 @@ MATCH_DISTANCE = min(300, CONFIG["matching"]["max_distance_m"])
 FINAL = ROOT / PUB["final_dir"]
 REPORTS = ROOT / PUB["reports_dir"]
 ANALYTICS = PUB["analytics_dir"]
-# Design tokens. One palette is chosen with DASHBOARD_PALETTE; every surface,
-# chart and accent reads from the same dict, so a palette change moves nothing
-# but colour. "aurora" is the default and is unchanged from the delivered look.
-PALETTES = {
-    "aurora": {"label": "Aurora Dream (violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
-        "bg": "#100D24", "sidebar": "#15112B", "surface": "#19152E", "card": "#211B39", "elevated": "#2A2345",
-        "lavender": "#C4B5FD", "blue": "#A5DEFF", "rose": "#F9A8D4", "mint": "#99F6E4", "butter": "#FDE68A",
-        "text": "#F8F4FF", "muted": "#B8ACD2", "border": "#3D3158", "success": "#6EE7B7", "warning": "#FCD34D",
-        "failure": "#FDA4AF", "neutral": "#A1A1B5",
-        "lines": ["#F9A8D4", "#A5DEFF", "#99F6E4", "#FDE68A", "#C4B5FD"]},
-    "iris": {"label": "Iris (deep violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
-        "bg": "#17102B", "sidebar": "#1D1533", "surface": "#211839", "card": "#2B2149", "elevated": "#372A5C",
-        "lavender": "#C9B8FF", "blue": "#9FC4FF", "rose": "#F5A8CE", "mint": "#8FE9D8", "butter": "#F7DF95",
-        "text": "#F6F1FF", "muted": "#B7A8D6", "border": "#453562", "success": "#7FE3BE", "warning": "#F6D06B",
-        "failure": "#F79FB0", "neutral": "#A99CC4",
-        "lines": ["#F5A8CE", "#9FC4FF", "#8FE9D8", "#F7DF95", "#C9B8FF"]},
-    "forest": {"label": "Forest (green, blue, violet)", "scheme": "dark", "template": "plotly_dark", "serif": False,
-        "bg": "#0E1B17", "sidebar": "#132420", "surface": "#14261F", "card": "#1B3329", "elevated": "#244035",
-        "lavender": "#B9A6F2", "blue": "#7FB6F0", "rose": "#E9A7C0", "mint": "#8FE3C2", "butter": "#E8D98A",
-        "text": "#F2FBF7", "muted": "#A7C4B7", "border": "#2E4C3F", "success": "#8FE3C2", "warning": "#E8D98A",
-        "failure": "#EFA2A2", "neutral": "#9DB5AA",
-        "lines": ["#E9A7C0", "#7FB6F0", "#8FE3C2", "#E8D98A", "#B9A6F2"]},
-    "paper": {"label": "Warm paper (light, print)", "scheme": "light", "template": "plotly_white", "serif": True,
-        "bg": "#FBF7F0", "sidebar": "#F4EDE2", "surface": "#FFFFFF", "card": "#F4EDE2", "elevated": "#EADFCE",
-        "lavender": "#7B5EA7", "blue": "#2F6C9E", "rose": "#B4552F", "mint": "#3F7D6B", "butter": "#8A6D2F",
-        "text": "#2A2118", "muted": "#6B5B4A", "border": "#D8CBB8", "success": "#2F6B4F", "warning": "#8A6D2F",
-        "failure": "#A33B2A", "neutral": "#6B5B4A",
-        "lines": ["#B4552F", "#2F6C9E", "#3F7D6B", "#8A6D2F", "#7B5EA7"]},
-    "midnight": {"label": "Midnight (navy, teal accent)", "scheme": "dark", "template": "plotly_dark", "serif": False,
-        "bg": "#0B1526", "sidebar": "#0E1B2E", "surface": "#101E33", "card": "#16273F", "elevated": "#1E3350",
-        "lavender": "#9FB6E8", "blue": "#7FA8D9", "rose": "#E29BB6", "mint": "#5FD3C4", "butter": "#E7CE8A",
-        "text": "#EEF4FB", "muted": "#9DB2CC", "border": "#26405F", "success": "#5FD3C4", "warning": "#E7CE8A",
-        "failure": "#EF9AA8", "neutral": "#93A6BF",
-        "lines": ["#E29BB6", "#7FA8D9", "#5FD3C4", "#E7CE8A", "#9FB6E8"]},
-}
-PALETTE_NAME = os.environ.get("DASHBOARD_PALETTE", "aurora")
-AURORA = PALETTES.get(PALETTE_NAME, PALETTES["aurora"])
-MODES = {"Metro": AURORA["blue"], "Bus": AURORA["mint"], "Monorail": AURORA["butter"],
-         "Multimodal": AURORA["rose"]}
+# Design tokens. Every surface, chart and accent reads from this one dict, so the
+# dashboard has a single look: warm paper, the light print palette chosen for the
+# documentation. Change a value here and the whole app follows.
+TOKENS = {
+    "label": "Warm paper", "scheme": "light", "template": "plotly_white", "serif": True,
+    "bg": "#FBF7F0", "sidebar": "#F4EDE2", "surface": "#FFFFFF", "card": "#F4EDE2", "elevated": "#EADFCE",
+    "lavender": "#7B5EA7", "blue": "#2F6C9E", "rose": "#B4552F", "mint": "#3F7D6B", "butter": "#8A6D2F",
+    "text": "#2A2118", "muted": "#6B5B4A", "border": "#D8CBB8", "success": "#2F6B4F", "warning": "#8A6D2F",
+    "failure": "#A33B2A", "neutral": "#6B5B4A",
+    "lines": ["#B4552F", "#2F6C9E", "#3F7D6B", "#8A6D2F", "#7B5EA7"]}
+SERIES = [TOKENS["blue"], TOKENS["rose"], TOKENS["mint"], TOKENS["butter"], TOKENS["lavender"], TOKENS["neutral"]]
+px.defaults.color_discrete_sequence = SERIES
+px.defaults.template = TOKENS["template"]
+MODES = {"Metro": TOKENS["blue"], "Bus": TOKENS["mint"], "Monorail": TOKENS["butter"],
+         "Multimodal": TOKENS["rose"]}
 # Fixed line identity: Line 1 rose, Line 2 blue, Line 3 mint, monorails butter and lavender.
-LINE_COLORS = {key: colour for key, colour in zip(COLORS, AURORA["lines"])}
+LINE_COLORS = {key: colour for key, colour in zip(COLORS, TOKENS["lines"])}
 PAGES = ["Overview","Network map","Network analytics","Cleaning & matching","Provenance","Validation","Figures","Data explorer"]
 
 
@@ -90,15 +65,18 @@ def report(name):
 
 
 def chart(fig, *, height=340, key=None):
-    fig.update_layout(template=AURORA["template"],height=height,paper_bgcolor=AURORA["surface"],plot_bgcolor=AURORA["surface"],
-                      font={"color":AURORA["text"],"family":"Segoe UI, Arial, sans-serif","size":12},
-                      margin={"l":16,"r":22,"t":21,"b":19},legend={"orientation":"h","y":1.04},
-                      hoverlabel={"bgcolor":AURORA["elevated"],"font":{"color":AURORA["text"]}})
+    fig.update_layout(template=TOKENS["template"],height=height,paper_bgcolor=TOKENS["surface"],plot_bgcolor=TOKENS["surface"],
+                      colorway=SERIES,
+                      font={"color":TOKENS["text"],"family":"Segoe UI, Arial, sans-serif","size":12},
+                      margin={"l":16,"r":22,"t":36,"b":19},
+                      legend={"orientation":"h","y":1.02,"yanchor":"bottom","itemsizing":"constant",
+                              "font":{"color":TOKENS["text"],"size":12}},
+                      hoverlabel={"bgcolor":TOKENS["elevated"],"font":{"color":TOKENS["text"]}})
     for axis in (fig.update_xaxes, fig.update_yaxes):
-        axis(gridcolor=AURORA["border"],zerolinecolor=AURORA["border"],linecolor=AURORA["border"],
-             showline=True,mirror=False,tickfont={"color":AURORA["muted"],"size":11},
-             title_font={"color":AURORA["muted"],"size":12})
-    st.plotly_chart(fig,width="stretch",key=key,config={"displaylogo":False,"scrollZoom":True})
+        axis(gridcolor=TOKENS["border"],zerolinecolor=TOKENS["border"],linecolor=TOKENS["border"],
+             showline=True,mirror=False,tickfont={"color":TOKENS["muted"],"size":11},
+             title_font={"color":TOKENS["muted"],"size":12})
+    st.plotly_chart(fig,width="stretch",key=key,config={"displaylogo":False,"scrollZoom":True,"displayModeBar":False})
 
 
 def section(title):
@@ -169,23 +147,23 @@ def kpi_cards(cards):
 
 
 def hero(label,title,subtitle):
-    st.html(f"""<div class="aurora-hero"><div class="aurora-glow"></div>
+    st.html(f"""<div class="hero-hero"><div class="hero-glow"></div>
       <div><div class="transit-label">{escape(label)}</div>
-      <div class="aurora-brand">{escape(title)}</div><p class="aurora-sub">{escape(subtitle)}</p></div>
-      <div class="aurora-hero-side"><span class="aurora-chip lavender">Data Wrangling · Project 5</span>
-      <span class="aurora-chip mint">Frozen source release</span></div></div>""")
+      <div class="hero-brand">{escape(title)}</div><p class="hero-sub">{escape(subtitle)}</p></div>
+      <div class="hero-hero-side"><span class="hero-chip lavender">Data Wrangling · Project 5</span>
+      <span class="hero-chip mint">Frozen source release</span></div></div>""")
 
 
 def brand_hero():
-    palette_short = AURORA["label"].split(" (")[0]
-    st.html(f"""<div class="aurora-hero"><div class="aurora-glow"></div>
+    theme_label = TOKENS["label"].split(" (")[0]
+    st.html(f"""<div class="hero-hero"><div class="hero-glow"></div>
       <div><div class="transit-label">CAIRO TRANSIT · DATA WRANGLING PROJECT 05</div>
-      <div class="aurora-brand">Cairo Transit</div>
-      <div class="aurora-studio">Mobility Intelligence Studio</div>
-      <p class="aurora-tagline">Connecting Data. Mapping Cairo. Discovering Mobility.</p>
-      <p class="aurora-sub">Network coverage, source integration and data quality for Greater Cairo stations and lines</p></div>
-      <div class="aurora-hero-side"><span class="aurora-chip lavender">{palette_short}</span>
-      <span class="aurora-chip mint">Frozen source release</span></div></div>""")
+      <div class="hero-brand">Cairo Transit</div>
+      <div class="hero-studio">Mobility Intelligence Studio</div>
+      <p class="hero-tagline">Connecting Data. Mapping Cairo. Discovering Mobility.</p>
+      <p class="hero-sub">Network coverage, source integration and data quality for Greater Cairo stations and lines</p></div>
+      <div class="hero-hero-side"><span class="hero-chip lavender">{theme_label}</span>
+      <span class="hero-chip mint">Frozen source release</span></div></div>""")
 
 
 def map_figure(stations, links, lines, color):
@@ -195,7 +173,7 @@ def map_figure(stations, links, lines, color):
     if color=="Line":
         points=points.merge(links[["station_id","line_id"]],on="station_id",how="left",validate="one_to_many")
         points["series"]=points.line_id.map(names).fillna("Unknown line")
-        palette={names.get(k,k):v for k,v in LINE_COLORS.items()}|{"Unknown line":"#96AFC8"}
+        palette={names.get(k,k):v for k,v in LINE_COLORS.items()}|{"Unknown line":TOKENS["neutral"]}
     else:
         points["series"]=points.transport_mode
         palette=MODES
@@ -215,14 +193,14 @@ def overview(s,l,b):
     brand_hero()
     linked=int(truth(s.has_eligible_line).sum())
     kpi_cards([
-        ("train","Station entities",f"{len(s):,}","Publication-eligible station records",AURORA["rose"]),
-        ("lines","Eligible lines",f"{len(l):,}","Snapshot-evidenced lines",AURORA["blue"]),
-        ("link","Station–line links",f"{len(b):,}",f"{linked:,} entities carry a line",AURORA["mint"]),
-        ("bus","Mode categories",f"{s.transport_mode.nunique():,}","Bus · Metro · Monorail · Multimodal",AURORA["butter"]),
-        ("check","Accepted matches",f"{quality['accepted']:,}",f"Cross-source pairs below {MATCH_DISTANCE:g} m",AURORA["mint"]),
-        ("rows","Prepared source rows",f"{quality['source_records']:,}","Raw records before matching",AURORA["blue"]),
-        ("swap","Interchanges",f"{len(published('interchange_stations')):,}","Stations on two or more lines",AURORA["lavender"]),
-        ("shield","Validation",f"{val['PASS']} passed",f"{val['WARNING']} warnings · {val['FAIL']} blocking",AURORA["rose"]),
+        ("train","Station entities",f"{len(s):,}","Publication-eligible station records",TOKENS["rose"]),
+        ("lines","Eligible lines",f"{len(l):,}","Snapshot-evidenced lines",TOKENS["blue"]),
+        ("link","Station–line links",f"{len(b):,}",f"{linked:,} entities carry a line",TOKENS["mint"]),
+        ("bus","Mode categories",f"{s.transport_mode.nunique():,}","Bus · Metro · Monorail · Multimodal",TOKENS["butter"]),
+        ("check","Accepted matches",f"{quality['accepted']:,}",f"Cross-source pairs below {MATCH_DISTANCE:g} m",TOKENS["mint"]),
+        ("rows","Prepared source rows",f"{quality['source_records']:,}","Raw records before matching",TOKENS["blue"]),
+        ("swap","Interchanges",f"{len(published('interchange_stations')):,}","Stations on two or more lines",TOKENS["lavender"]),
+        ("shield","Validation",f"{val['PASS']} passed",f"{val['WARNING']} warnings · {val['FAIL']} blocking",TOKENS["rose"]),
     ])
     if val["FAIL"]:
         st.error(f"{val['FAIL']} blocking checks failed.")
@@ -231,10 +209,10 @@ def overview(s,l,b):
     gtfs_bridge=published("bus_gtfs/project_stop_routes")
     section("TfC GTFS bus supplement")
     kpi_cards([
-        ("bus","GTFS stops",f"{len(gtfs_stops):,}","Stops served by the selected bus routes",AURORA["mint"]),
-        ("lines","Route variants",f"{len(gtfs_routes):,}","Original route IDs in the frozen feed",AURORA["blue"]),
-        ("link","Stop–route links",f"{len(published('bus_gtfs/gtfs_stop_routes')):,}","Dated memberships with trip witnesses",AURORA["lavender"]),
-        ("check","Bus entities linked",f"{gtfs_bridge.station_id.nunique():,}","Project Bus stations with GTFS evidence",AURORA["butter"]),
+        ("bus","GTFS stops",f"{len(gtfs_stops):,}","Stops served by the selected bus routes",TOKENS["mint"]),
+        ("lines","Route variants",f"{len(gtfs_routes):,}","Original route IDs in the frozen feed",TOKENS["blue"]),
+        ("link","Stop–route links",f"{len(published('bus_gtfs/gtfs_stop_routes')):,}","Dated memberships with trip witnesses",TOKENS["lavender"]),
+        ("check","Bus entities linked",f"{gtfs_bridge.station_id.nunique():,}","Project Bus stations with GTFS evidence",TOKENS["butter"]),
     ])
     st.caption("The supplement is a fourth, dated source. It links to existing Bus entities and does not "
                "change the three-source station and line tables.")
@@ -255,7 +233,8 @@ def overview(s,l,b):
         merge=table(ROOT/PUB["handover_dir"]/"merge_counts.csv")
         pair=merge.loc[merge.left_source.eq("Wikipedia") & merge.right_source.eq("OSM")].iloc[0]
         bar(pd.DataFrame({"Population":["Both","Wikipedia only","OSM only"],"Entities":[pair.both,pair.left_only,pair.right_only]}),
-            "Population","Entities",key="overview-coverage")
+            "Population","Entities",by="Population",key="overview-coverage",
+            colors={"Both":TOKENS["mint"],"Wikipedia only":TOKENS["butter"],"OSM only":TOKENS["blue"]})
     st.info(f"Audit inventory: {quality['integrated_entities']:,} entities. The published subset contains {len(s):,}. "
             "Bus 990 has no evidenced station links and stays in the audit. Current operation is generally unknown.")
     timestamp=ROOT/Path(PUB["log_file"]).parent/"last_success_utc.json"
@@ -364,7 +343,7 @@ def cleaning():
     with c:
         section("Accepted distance")
         fig=px.histogram(a.loc[a.match_status.eq("accepted")],x="distance_m",nbins=28,labels={"distance_m":"Distance (m)"})
-        fig.add_vline(x=MATCH_DISTANCE,line_dash="dash",line_color="#FB7185",
+        fig.add_vline(x=MATCH_DISTANCE,line_dash="dash",line_color=TOKENS["failure"],
                       annotation_text=f"{MATCH_DISTANCE:g} m boundary")
         fig.update_xaxes(range=[0,MATCH_DISTANCE * 313 / 300])
         chart(fig,key="clean-distance")
@@ -386,7 +365,7 @@ def cleaning():
         long["label"]=long.pct.map(lambda v: f"{v:.1f}%")
         fig=px.bar(long,x="pct",y="field",color="Stage",barmode="group",orientation="h",text="label",
                    labels={"pct":"Missing source records (%)","field":"","Stage":"Stage"},
-                   color_discrete_map={"Before cleaning":"#C9BEDD","After cleaning":AURORA["mint"]})
+                   color_discrete_map={"Before cleaning":TOKENS["elevated"],"After cleaning":TOKENS["mint"]})
         fig.update_traces(textposition="outside",cliponaxis=False,textfont={"size":9})
         fig.update_xaxes(rangemode="tozero",range=[0,124])
         chart(fig,height=430,key="clean-missing")
@@ -461,10 +440,10 @@ def validation():
     v=report("validation_results")
     statuses=v.status.value_counts()
     kpi_cards([
-        ("rows","Checks",f"{len(v):,}","Blocking and warning checks",AURORA["lavender"]),
-        ("check","Passed",f"{statuses.get('PASS',0):,}","Conditions satisfied",AURORA["success"]),
-        ("warn","Failed",f"{statuses.get('FAIL',0):,}","Blocking failures",AURORA["failure"]),
-        ("warn","Warnings",f"{statuses.get('WARNING',0):,}","Documented source limitations",AURORA["warning"]),
+        ("rows","Checks",f"{len(v):,}","Blocking and warning checks",TOKENS["lavender"]),
+        ("check","Passed",f"{statuses.get('PASS',0):,}","Conditions satisfied",TOKENS["success"]),
+        ("warn","Failed",f"{statuses.get('FAIL',0):,}","Blocking failures",TOKENS["failure"]),
+        ("warn","Warnings",f"{statuses.get('WARNING',0):,}","Documented source limitations",TOKENS["warning"]),
     ])
     if statuses.get("FAIL",0): st.error("Blocking failures are present.")
     flagged=v.loc[v.status.ne("PASS")]
@@ -546,15 +525,21 @@ def main():
     st.set_page_config(page_title="CAIRO TRANSIT · Mobility Intelligence Studio",page_icon="🚇",
                        layout="wide",initial_sidebar_state="expanded")
     css = Path(__file__).with_name("styles.css").read_text(encoding="utf-8-sig")
-    tokens = "".join(f"--{key.replace('_','-')}: {value};" for key, value in AURORA.items()
+    tokens = "".join(f"--{key.replace('_','-')}: {value};" for key, value in TOKENS.items()
                      if isinstance(value, str) and value.startswith("#"))
-    head = (f":root{{{tokens}color-scheme:{AURORA['scheme']};}}"
-            + ("h1,h2,h3,.aurora-brand,.transit-label{font-family:'DejaVu Serif',Georgia,serif;}"
-               ".aurora-brand{letter-spacing:.01em;}"
-               "[data-testid=\"stHeader\"]{background:var(--surface);}"
-               ".aurora-hero{box-shadow:0 10px 26px rgba(42,33,24,.10);}"
-               ".aurora-chip{background:var(--elevated);color:var(--text);border:1px solid var(--border);}"
-               if AURORA["serif"] else "")
+    head = (f":root{{{tokens}color-scheme:{TOKENS['scheme']};}}"
+            + ("h1,h2,h3,.hero-brand,.transit-label{font-family:'DejaVu Serif',Georgia,serif;}"
+               ".hero-brand{letter-spacing:.01em;}"
+               if TOKENS["serif"] else "")
+            + ("[data-testid=\"stHeader\"]{background:var(--surface);}"
+               ".stApp{background:var(--bg);}"
+               ".hero-hero{background:linear-gradient(135deg,rgba(180,85,47,.06) 0%,rgba(47,108,158,.05) 50%,rgba(63,125,107,.05) 100%),var(--surface);"
+               "box-shadow:0 10px 26px rgba(42,33,24,.10);}"
+               ".hero-glow{opacity:.40;}"
+               ".hero-chip{background:var(--elevated);color:var(--text);border:1px solid var(--border);}"
+               ".kpi-card{box-shadow:0 6px 18px rgba(42,33,24,.10);}"
+               ".trace-flow div{box-shadow:0 4px 12px rgba(42,33,24,.07);}"
+               if TOKENS["scheme"]=="light" else "")
             + "[data-testid=\"stSidebar\"] [role=\"radiogroup\"] label{white-space:nowrap;font-size:.86rem;}")
     st.html("<style>"+css+"</style><style>"+head+"</style>")
     with st.sidebar:
@@ -568,7 +553,7 @@ def main():
         st.caption("Data Wrangling · Project 5")
         st.caption("GeoNames · OpenStreetMap · Wikipedia")
         st.caption("TfC GTFS bus supplement")
-        st.caption(f"{AURORA['label']} palette")
+        st.caption(f"{TOKENS['label']} palette")
     try:
         s,l,b=(published(name) for name in ("stations","lines","station_lines"))
         pages={"Overview":lambda:overview(s,l,b),"Network map":lambda:network_map(s,l,b),

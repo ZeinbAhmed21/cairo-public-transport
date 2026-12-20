@@ -1,25 +1,26 @@
-/* AURORA DREAM — Cairo Mobility Intelligence Studio
-   Design tokens follow the project brief: dark violet surfaces, lavender and
-   pastel accents, mint for success, butter for warnings, coral for failures. */
+/* WARM PAPER - Cairo Mobility Intelligence Studio
+   Light print palette: cream ground, white cards, serif headings, ink text.
+   The values below are the fallback; app.py injects the live tokens from its
+   TOKENS dict at runtime, and .streamlit/config.toml sets the widget theme. */
 :root {
-  color-scheme: dark;
-  --bg: #100D24;
-  --sidebar: #15112B;
-  --surface: #19152E;
-  --card: #211B39;
-  --elevated: #2A2345;
-  --lavender: #C4B5FD;
-  --blue: #A5DEFF;
-  --rose: #F9A8D4;
-  --mint: #99F6E4;
-  --butter: #FDE68A;
-  --text: #F8F4FF;
-  --muted: #B8ACD2;
-  --border: #3D3158;
-  --success: #6EE7B7;
-  --warning: #FCD34D;
-  --failure: #FDA4AF;
-  --neutral: #A1A1B5;
+  color-scheme: light;
+  --bg: #FBF7F0;
+  --sidebar: #F4EDE2;
+  --surface: #FFFFFF;
+  --card: #F4EDE2;
+  --elevated: #EADFCE;
+  --lavender: #7B5EA7;
+  --blue: #2F6C9E;
+  --rose: #B4552F;
+  --mint: #3F7D6B;
+  --butter: #8A6D2F;
+  --text: #2A2118;
+  --muted: #6B5B4A;
+  --border: #D8CBB8;
+  --success: #2F6B4F;
+  --warning: #8A6D2F;
+  --failure: #A33B2A;
+  --neutral: #6B5B4A;
 }
 
 .stApp {
@@ -48,33 +49,33 @@
   background: linear-gradient(90deg, var(--rose), var(--lavender), var(--blue), var(--mint)); opacity: .75; }
 
 /* Hero */
-.aurora-hero {
+.hero-hero {
   position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: flex-end;
   gap: 22px; margin: 0 0 1.4rem; padding: 28px 32px 26px; border-radius: 22px;
   border: 1px solid var(--border);
   background: linear-gradient(135deg, rgba(196,181,253,.18) 0%, rgba(165,222,255,.10) 46%, rgba(153,246,228,.07) 100%), var(--surface);
   box-shadow: 0 18px 46px rgba(9, 6, 24, .55), inset 0 1px 0 rgba(255,255,255,.05);
 }
-.aurora-glow {
+.hero-glow {
   position: absolute; width: 320px; height: 320px; right: -110px; top: -170px; border-radius: 50%;
   background: radial-gradient(circle, rgba(196,181,253,.32), rgba(196,181,253,0) 70%); pointer-events: none;
 }
-.aurora-hero > div:not(.aurora-glow) { position: relative; z-index: 1; }
+.hero-hero > div:not(.hero-glow) { position: relative; z-index: 1; }
 .transit-label { font-size: .70rem; font-weight: 700; letter-spacing: .2em; color: var(--lavender); margin-bottom: 10px; }
-.aurora-brand {
+.hero-brand {
   color: var(--text); margin: 0; font-size: clamp(30px, 3.6vw, 46px); font-weight: 800;
   letter-spacing: -.035em; line-height: 1.05;
 }
-.aurora-studio { color: var(--blue); font-size: 1.02rem; font-weight: 650; letter-spacing: .04em; margin-top: 6px; }
-.aurora-tagline { color: var(--muted); margin: 8px 0 0; font-size: .95rem; }
-.aurora-sub { color: var(--muted); margin: 6px 0 0; font-size: .92rem; }
-.aurora-hero-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
-.aurora-chip {
+.hero-studio { color: var(--blue); font-size: 1.02rem; font-weight: 650; letter-spacing: .04em; margin-top: 6px; }
+.hero-tagline { color: var(--muted); margin: 8px 0 0; font-size: .95rem; }
+.hero-sub { color: var(--muted); margin: 6px 0 0; font-size: .92rem; }
+.hero-hero-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.hero-chip {
   display: inline-block; padding: .3rem .7rem; border-radius: 999px; font-size: .72rem; letter-spacing: .06em;
   color: var(--text); background: rgba(42, 35, 69, .85); border: 1px solid var(--border); white-space: nowrap;
 }
-.aurora-chip.mint { color: var(--mint); border-color: rgba(153,246,228,.35); }
-.aurora-chip.lavender { color: var(--lavender); border-color: rgba(196,181,253,.35); }
+.hero-chip.mint { color: var(--mint); border-color: rgba(153,246,228,.35); }
+.hero-chip.lavender { color: var(--lavender); border-color: rgba(196,181,253,.35); }
 
 /* KPI cards */
 .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: .2rem 0 1.3rem; }
@@ -139,8 +140,8 @@ hr { border-color: var(--border); }
 @media (max-width: 1100px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
   .block-container { padding: 3rem 1.1rem 2rem; }
-  .aurora-hero { padding: 20px; flex-direction: column; align-items: flex-start; }
-  .aurora-hero-side { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
+  .hero-hero { padding: 20px; flex-direction: column; align-items: flex-start; }
+  .hero-hero-side { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
   .kpi-grid { grid-template-columns: 1fr; }
   .trace-flow { grid-template-columns: 1fr; }
 }

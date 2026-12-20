@@ -7,7 +7,7 @@ From the project root, install the requirements and launch the dashboard. It rea
     python -m pip install -r requirements.txt
     python -m streamlit run dashboard/app.py
 
-Design system: **Aurora Dream** (dark aurora palette, KPI cards, fixed pastel line colours that match the report figures).
+Design system: **Warm paper** (light print palette - cream ground, white cards, serif headings, dark terracotta/blue/green line colours). Every colour comes from the `TOKENS` dict in `app.py` and the Streamlit theme in `.streamlit/config.toml`, so the app, the tables and the report figures share one look.
 
 Open the local address Streamlit prints. The dashboard uses Plotly WGS84 coordinates with zoom, pan, hover and selection filters. It uses no map tile provider or API key.
 
