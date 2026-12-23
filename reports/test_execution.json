@@ -1,7 +1,7 @@
 {
-  "passed": 131,
+  "passed": 137,
   "failed": 0,
   "skipped": 0,
-  "run": "Current repository checkout full test suite and offline pipeline replay after provenance/report corrections",
-  "pipeline_completed_at_utc": "2026-12-20T21:00:22.697000+00:00"
+  "run": "Full pytest suite on Windows with external Python socket connections blocked",
+  "pipeline_completed_at_utc": "2026-12-23T20:08:30.742747+00:00"
 }

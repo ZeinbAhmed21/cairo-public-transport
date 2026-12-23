@@ -40,24 +40,14 @@ def test_vector_and_print_resolution_outputs():
             assert image.width >= 1800
 
 
-def test_missingness_figure_plots_every_field_that_is_missing_somewhere():
-    """The chart shows the fields with a missing value and the CSV keeps all of them.
-
-    Plotting all 34 comparable fields made a 4,000-pixel chart in which the one
-    field that changes could not be seen, so the figure now omits fields that
-    are complete in every source and says how many it omitted.
-    """
+def test_missingness_figure_includes_zero_missingness_fields():
     profile = pd.read_csv(ROOT / "data/interim/transformation_input/missing_before_after.csv")
     comparable = profile.dropna(subset=["pct_missing_before", "pct_missing_after"])
-    shown = comparable.loc[(comparable.pct_missing_before > 0) | (comparable.pct_missing_after > 0)]
-    omitted = comparable.loc[~(comparable.pct_missing_before > 0) & ~(comparable.pct_missing_after > 0)]
     svg = (ROOT / "reports/figures/04_missingness.svg").read_text(encoding="utf-8")
-    assert len(comparable) > 9 and len(shown) > 3 and len(omitted) > 0
-    for row in shown.itertuples(index=False):
+    assert comparable.pct_missing_before.eq(0).any()
+    for row in comparable.itertuples(index=False):
         assert f"{row.source} · {row.column} -->" in svg
-    for row in omitted.itertuples(index=False):
-        assert f"{row.source} · {row.column} -->" not in svg
-    assert f"{len(omitted)} fields with no missing value" in svg
+    assert f"All {len(comparable)} comparable fields" in svg
 
 
 def test_csv_check_rejects_changed_values(tmp_path):
@@ -73,6 +63,24 @@ def test_csv_check_rejects_changed_values(tmp_path):
     assert not matches_csv(path, expected)
 
 
+def test_raw_counts_and_cleaning_trace_reconcile_to_publication():
+    from src.publication_audit import SOURCE_KEYS
+
+    counts = read("source_record_accounting.csv").set_index("source")
+    dispositions = ["collection_scope_exclusions", "invalid_rows", "publication_scope_exclusions",
+                    "route_metadata_rows", "retained_source_rows"]
+    assert counts.raw_rows.eq(counts[dispositions].sum(axis=1)).all()
+    raw_rejects = pd.read_csv(ROOT / "data/rejected/gtfs_excluded_stop_times.csv")
+    assert raw_rejects.reject_reason.str.len().gt(0).all()
+    assert len(raw_rejects) == counts.at["TfC GTFS", "collection_scope_exclusions"]
+    assert not raw_rejects.duplicated(["trip_id", "stop_sequence"]).any()
+    trace = read("station_cleaning_trace.csv").fillna("")
+    original = read("station_source_crosswalk.csv").fillna("")
+    assert set(trace[SOURCE_KEYS].itertuples(index=False, name=None)) == set(
+        original[SOURCE_KEYS].itertuples(index=False, name=None))
+    assert trace.evidence_file.map(lambda file: (ROOT / file).is_file()).all()
+
+
 def test_publication_restores_previous_release_after_failed_disk_check(tmp_path, monkeypatch):
     from src import publishing
 
@@ -83,6 +91,11 @@ def test_publication_restores_previous_release_after_failed_disk_check(tmp_path,
         folder.mkdir()
         (folder / "previous.txt").write_text("previous release", encoding="utf-8")
     notes.write_text("previous notes", encoding="utf-8")
+    (tmp_path / "scope_exclusion_crosswalk.csv").write_text("eligibility_reason\n", encoding="utf-8")
+    rejected_dir = tmp_path / "data/rejected"
+    rejected_dir.mkdir(parents=True)
+    gtfs_rejections = rejected_dir / "gtfs_excluded_stop_times.csv"
+    gtfs_rejections.write_text("previous rejections", encoding="utf-8")
 
     def generate_figures(tables, path, findings):
         path.mkdir()
@@ -97,7 +110,8 @@ def test_publication_restores_previous_release_after_failed_disk_check(tmp_path,
     monkeypatch.setattr(publishing, "FINAL", final)
     monkeypatch.setattr(publishing, "FIGURE_DIR", figure_dir)
     monkeypatch.setattr(publishing, "build", lambda: (
-        {"stations.csv": pd.DataFrame({"station_id": ["CAI-1"]})}, None, None
+        {"stations.csv": pd.DataFrame({"station_id": ["CAI-1"]})}, None, None,
+        pd.DataFrame({"reject_reason": ["outside area"]}),
     ))
     monkeypatch.setattr(publishing, "figures", generate_figures)
     monkeypatch.setattr(publishing, "inspect", inspect)
@@ -109,3 +123,5 @@ def test_publication_restores_previous_release_after_failed_disk_check(tmp_path,
     assert [p.name for p in final.iterdir()] == ["previous.txt"]
     assert [p.name for p in figure_dir.iterdir()] == ["previous.txt"]
     assert notes.read_text(encoding="utf-8") == "previous notes"
+    assert gtfs_rejections.read_text(encoding="utf-8") == "previous rejections"
+    assert not (rejected_dir / "publication_scope_exclusions.csv").exists()

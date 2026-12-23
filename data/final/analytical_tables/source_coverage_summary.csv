@@ -1,9 +1,10 @@
 ﻿dimension,value,station_count
-number_of_sources,1,418
-number_of_sources,2,53
+number_of_sources,1,2648
+number_of_sources,2,64
 number_of_sources,3,27
 source,GeoNames,28
 source,OSM,493
+source,TfC GTFS,2252
 source,Wikipedia,84
-match_coverage,multi_source,80
-match_coverage,single_source,418
+match_coverage,multi_source,91
+match_coverage,single_source,2648

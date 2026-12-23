@@ -4,17 +4,17 @@
 
 [PNG](figures/01_stations_per_line.png) · [SVG](figures/01_stations_per_line.svg)
 
-Population and input: station_counts_by_line.csv; distinct station IDs per line across 5 eligible lines.
+Population and input: station_counts_by_line.csv; distinct station IDs per line across 249 eligible lines.
 
-Largest eligible count: 36 (Metro Line 1 and Metro Line 3). The 111 links cover 106 distinct entities. TfC GTFS memberships are documented in the supplement.
+Largest eligible count: 144 (CTA 1078). The 17345 links cover 2358 distinct stations, including dated TfC bus stops.
 
 ## 2. Geographic distribution by line
 
 [PNG](figures/02_geographic_scatter.png) · [SVG](figures/02_geographic_scatter.svg)
 
-Population and input: station_line_analytics.csv; 106 eligible linked entities across 111 bridge keys.
+Population and input: station_line_analytics.csv; 2358 eligible linked entities across 17345 bridge keys.
 
-The linked sample spans 29.849–30.163°N. 5 unique interchange locations are highlighted.
+The linked sample spans 29.782–30.273°N. 1848 distinct linked stations serve multiple lines or variants.
 
 ## 3. Distance between accepted name matches
 

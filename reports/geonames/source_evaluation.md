@@ -73,4 +73,4 @@ python -m pip install -r requirements.txt
 python -m src.geonames.geonames_profiling
 ```
 
-To collect the official archive again, run `python -m src.geonames.geonames_profiling --download --folder fresh_snapshot`. To use a previously downloaded archive, run `python -m src.geonames.geonames_profiling --archive EG.zip --folder fresh_snapshot`. A different snapshot requires a separate folder. The script prints the raw SHA-256 so the team can tell which download it profiled.
+To collect the official archive again, run `python -m src.geonames.geonames_profiling --download --folder fresh_snapshot`. To process a local archive, use `--archive EG.zip --folder fresh_snapshot`. The new folder contains a dated, byte-for-byte `EG.txt` extract and `snapshot/MANIFEST.csv` with the source URL, SHA-256 and row count. Downloads also record the actual UTC retrieval time. Local archives leave that field blank because extraction cannot establish retrieval. Reopen an existing collection offline with `python -m src.geonames.geonames_profiling --folder fresh_snapshot`. [Verified fresh collection](fresh_collection_check.md)

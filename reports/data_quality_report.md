@@ -30,3 +30,15 @@ Counts were computed from the shipped snapshots and regenerated CSVs.
 - Opening-date precision: {'year': 49, 'day': 38, 'month': 2}.
 - Source station keys: 84. Interchanges: 5, represented by 10 station-line rows.
 - See [Ahmed's profile](wikipedia/wikipedia_profiling_report.md) for missingness and duplicate checks.
+
+## Comparable profiling
+
+Rates and ranges describe the prepared source rows in the table above. Duplicate keys use the source record ID and its line. Repeated observations count additional rows with the same bilingual labels and coordinates, which may represent separate line memberships or source features.
+
+| Source | Missing Arabic | Missing Latin | Missing line | Duplicate keys | Repeated observations | Latitude (°N) | Longitude (°E) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GeoNames | 31.9% | 0.0% | 100.0% | 0 | 0 | 29.75000–30.28333 | 30.88333–31.98861 |
+| OSM | 84.1% | 10.4% | 94.3% | 0 | 0 | 29.78175–30.34824 | 30.86985–31.98645 |
+| Wikipedia | 0.0% | 0.0% | 0.0% | 0 | 5 | 29.84889–30.16333 | 31.18417–31.42139 |
+
+The pipeline generates the [before/after missingness plot](figures/04_missingness.png), the [numeric distribution](figures/05_numeric_distribution.png) and their [findings](visualization_notes.md). The dated TfC feed has separate [source accounting](../data/final/source_record_accounting.csv) and [coverage notes](BUS_GTFS_AND_MATCH_REVIEW.md).

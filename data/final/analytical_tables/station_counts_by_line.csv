@@ -1,6 +1,250 @@
 ﻿line_id,station_count,sources,line_name,transport_mode,coverage_status,source_count
+gtfs:cta:CTA_1078,144,TfC GTFS,CTA 1078,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1161,139,TfC GTFS,CTA 1161,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_794,133,TfC GTFS,CTA 794,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1083,131,TfC GTFS,CTA 1083,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1118,131,TfC GTFS,CTA 1118,Bus,dated_gtfs_membership,1
+gtfs:cta:mQ36caejcbeqdwPrBveqE,125,TfC GTFS,CTA 1017,Bus,dated_gtfs_membership,1
+gtfs:cta:58ec_pyCB_Gbm8WqhvAx2,121,TfC GTFS,CTA 1033,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1162,121,TfC GTFS,CTA 1162,Bus,dated_gtfs_membership,1
+gtfs:cta:s2yaV54cOOS0xeyQpkTZl,121,TfC GTFS,CTA 1064,Bus,dated_gtfs_membership,1
+gtfs:cta:PnnpvX60X8WaRSAtq6_q1,115,TfC GTFS,CTA 1003,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_507,113,TfC GTFS,CTA 507,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1022,112,TfC GTFS,CTA 1022,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_370,111,TfC GTFS,CTA 370,Bus,dated_gtfs_membership,1
+gtfs:cta:L1rMkXC2KSeHo-lMhLN3w,111,TfC GTFS,CTA 730,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1128,110,TfC GTFS,CTA 1128,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1147,110,TfC GTFS,CTA 1147,Bus,dated_gtfs_membership,1
+gtfs:cta:dX4GI-MLWfQt63dbt9LNY,110,TfC GTFS,CTA 1111,Bus,dated_gtfs_membership,1
+gtfs:cta:ky6MXHGj0HKPAoqxgFyyp,110,TfC GTFS,CTA 1065,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1087,109,TfC GTFS,CTA 1087,Bus,dated_gtfs_membership,1
+gtfs:cta:K9zBV4fj5NavAGCuGFD2i,108,TfC GTFS,CTA 1043s,Bus,dated_gtfs_membership,1
+gtfs:cta:dzCVUSS3MpR4QRQ6vLCn5,108,TfC GTFS,CTA 1006,Bus,dated_gtfs_membership,1
+gtfs:cta:2tYSJSKAX45ZXdXge4fde,107,TfC GTFS,CTA 1001,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1145,107,TfC GTFS,CTA 1145,Bus,dated_gtfs_membership,1
+gtfs:cta:fuicPDe5V7A7QVMdRss5o,107,TfC GTFS,CTA 1103,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1025,106,TfC GTFS,CTA 1025,Bus,dated_gtfs_membership,1
+gtfs:cta:DC_H6AbB75qp51RmOSCrt,106,TfC GTFS,CTA 1130,Bus,dated_gtfs_membership,1
+gtfs:cta:W4XrYxIpaEVrO-aOQjYMS,106,TfC GTFS,CTA 1013,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1107,105,TfC GTFS,CTA 1107,Bus,dated_gtfs_membership,1
+gtfs:cta:DafSYVkgsDYBZs729kZGD,105,TfC GTFS,CTA 1043,Bus,dated_gtfs_membership,1
+gtfs:cta:ktpntHMzg1dBhqPWG7ifu,105,TfC GTFS,CTA 1002,Bus,dated_gtfs_membership,1
+gtfs:cta:mNmLsNHPMlBfFhZRjrgK2,104,TfC GTFS,CTA 1029,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1021,103,TfC GTFS,CTA 1021,Bus,dated_gtfs_membership,1
+gtfs:cta:J5A7VH01y0jYe8-oy58XV,103,TfC GTFS,CTA 1089,Bus,dated_gtfs_membership,1
+gtfs:cta:ryPRB8CSZ4RJjvfbdXDC1,103,TfC GTFS,CTA 1070,Bus,dated_gtfs_membership,1
+gtfs:cta:9vBFhlX-T17hM_HD2xuxr,102,TfC GTFS,CTA 2002,Bus,dated_gtfs_membership,1
+gtfs:cta:E5kbHujl_1NdyyZVDIILb,102,TfC GTFS,CTA 1126,Bus,dated_gtfs_membership,1
+gtfs:cta:SCvq5Y3ce2b14_12Ytq5U,102,TfC GTFS,CTA 1016,Bus,dated_gtfs_membership,1
+gtfs:cta:wjw5IKW5tGSh5Qf2OIk5Y,102,TfC GTFS,CTA 1032,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1081,101,TfC GTFS,CTA 1081,Bus,dated_gtfs_membership,1
+gtfs:cta:Y-YHy-wjklAYFa_6LghGz,101,TfC GTFS,CTA 2001,Bus,dated_gtfs_membership,1
+gtfs:cta:lvMyRSGX-pAwdUcOqYZqG,101,TfC GTFS,CTA 995,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_912-1048,100,TfC GTFS,CTA 1048,Bus,dated_gtfs_membership,1
+gtfs:cta:jIXHYKt1q-bq46OpP9z9c,99,TfC GTFS,CTA 132,Bus,dated_gtfs_membership,1
+gtfs:cta:-nJDno82fXTeOuqXP8Q3H,98,TfC GTFS,CTA 407,Bus,dated_gtfs_membership,1
+gtfs:cta:wz-ZLxXwobCpZlLGOs-nJ,98,TfC GTFS,CTA 1085,Bus,dated_gtfs_membership,1
+gtfs:cta:yViPvJ7FZshnCp-M3BzAp,98,TfC GTFS,CTA 1056,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_65,97,TfC GTFS,CTA 65,Bus,dated_gtfs_membership,1
+gtfs:cta:H0VZrZgURbduJqQJM_OjZ,97,TfC GTFS,CTA 1020,Bus,dated_gtfs_membership,1
+gtfs:cta:r_aM8g8hbeCg_QnsOQXZh,97,TfC GTFS,CTA 1071,Bus,dated_gtfs_membership,1
+gtfs:cta:Bp6VC-w4hVf07QNNC-TUQ,96,TfC GTFS,CTA 820,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1150,96,TfC GTFS,CTA 1150,Bus,dated_gtfs_membership,1
+gtfs:cta:fS9OIlGI6L05UA_VqIaSd,96,TfC GTFS,CTA 1054,Bus,dated_gtfs_membership,1
+gtfs:cta:epRYw8BYwgHH-RcYG5VZR,95,TfC GTFS,CTA 1105,Bus,dated_gtfs_membership,1
+gtfs:cta:hWB-y-hCqfdmkq-zh_JuY,95,TfC GTFS,CTA 1034,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1019,94,TfC GTFS,CTA 1019,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1097,94,TfC GTFS,CTA 1097,Bus,dated_gtfs_membership,1
+gtfs:cta:lXdhO5SFzPueut3URDvPn,94,TfC GTFS,CTA 1106,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_940S,93,TfC GTFS,CTA 940s,Bus,dated_gtfs_membership,1
+gtfs:cta:Ml8Z5Ycxg-taVluDdj9eh,93,TfC GTFS,CTA 1028,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1136,92,TfC GTFS,CTA 1136,Bus,dated_gtfs_membership,1
+gtfs:cta:mNGL6lCQQ9K06QNEu7j30,92,TfC GTFS,CTA 1057,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_910,91,TfC GTFS,CTA 910,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1018,90,TfC GTFS,CTA 1018,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1024,89,TfC GTFS,CTA 1024,Bus,dated_gtfs_membership,1
+gtfs:cta:YFvdbCU6C-OUVsvdiECzT,88,TfC GTFS,CTA 1151,Bus,dated_gtfs_membership,1
+gtfs:cta:5v34MuGjLYA0AFM7dhCCE,87,TfC GTFS,CTA 1045,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1053,87,TfC GTFS,CTA 1053,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_306,87,TfC GTFS,CTA 306,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_92-1050,87,TfC GTFS,CTA 1050,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1005,86,TfC GTFS,CTA 1005,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1088,86,TfC GTFS,CTA 1088,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1108,86,TfC GTFS,CTA 1108,Bus,dated_gtfs_membership,1
+gtfs:cta:JlzozxxL918inEWQTu3iJ,86,TfC GTFS,CTA 931,Bus,dated_gtfs_membership,1
+gtfs:cta:4xLmOtIrO8HsH5BVeVgIZ,85,TfC GTFS,CTA 1137,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_69,85,TfC GTFS,CTA 69,Bus,dated_gtfs_membership,1
+gtfs:cta:RpY93UNxhi5boOQu37j_C,85,TfC GTFS,CTA 366,Bus,dated_gtfs_membership,1
+gtfs:cta:cSajDgx0bM1XDy4LLTYL4,85,TfC GTFS,CTA 555,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_982,84,TfC GTFS,CTA 982,Bus,dated_gtfs_membership,1
+gtfs:cta:BV6LVVgDgSW-cSt6IkTzS,83,TfC GTFS,CTA 1142,Bus,dated_gtfs_membership,1
+gtfs:cta:LpHLg1FZnH9OcBTFfVwEs,82,TfC GTFS,CTA 330,Bus,dated_gtfs_membership,1
+gtfs:cta:Rq-eMK7w1Ht-mDd-Q_JC8,81,TfC GTFS,CTA 1027,Bus,dated_gtfs_membership,1
+gtfs:cta:EN8O17ndwKGdqbV4Vemgm,80,TfC GTFS,CTA 916,Bus,dated_gtfs_membership,1
+gtfs:cta:N6IzAQa5E4U9mP-CLry9g,80,TfC GTFS,CTA 1138,Bus,dated_gtfs_membership,1
+gtfs:cta:vLtVl__J6Y88JxSMUbq9e,79,TfC GTFS,CTA 1030,Bus,dated_gtfs_membership,1
+gtfs:cta:avm32oXuwPxCT17sZkBf2,78,TfC GTFS,CTA 1046,Bus,dated_gtfs_membership,1
+gtfs:cta:rumnfrVLyA8ZA3JpTI5Ef,78,TfC GTFS,CTA 203,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1144,77,TfC GTFS,CTA 1144,Bus,dated_gtfs_membership,1
+gtfs:cta:JktuaW0f3dvlZcs7mDGGu,77,TfC GTFS,CTA 970,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_970-1051,76,TfC GTFS,CTA 1051,Bus,dated_gtfs_membership,1
+gtfs:cta:wTMLwyykgGKLFW3yYaNnx,75,TfC GTFS,CTA 1008,Bus,dated_gtfs_membership,1
+gtfs:cta:Ad2qtlLVDY6f99l6Ca-O6,74,TfC GTFS,CTA 1004,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1009,74,TfC GTFS,CTA 1009,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_987,74,TfC GTFS,CTA 987,Bus,dated_gtfs_membership,1
+gtfs:cta:EvrZ1dQ_nxwknC6nlhifj,74,TfC GTFS,CTA 1104,Bus,dated_gtfs_membership,1
+gtfs:cta:Tpa0A12goEVH-sdvNU4pa,74,TfC GTFS,CTA 430,Bus,dated_gtfs_membership,1
+gtfs:cta:VP-_HJndaq3LK1Y8sWnFm,74,TfC GTFS,CTA 824,Bus,dated_gtfs_membership,1
+gtfs:cta:h7v0GKemY5eE-eh4q1KCJ,74,TfC GTFS,CTA 1121,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1026,73,TfC GTFS,CTA 1026,Bus,dated_gtfs_membership,1
+gtfs:cta:FptsKvc-vW3cBoVWdYDUL,73,TfC GTFS,CTA 8s,Bus,dated_gtfs_membership,1
+gtfs:cta:Gqw2d9u5JudgWrjkgqYyp,73,TfC GTFS,CTA 1023,Bus,dated_gtfs_membership,1
+gtfs:cta:aWV3f3TuFNL4Wo6tZP7KU,73,TfC GTFS,CTA 1084,Bus,dated_gtfs_membership,1
+gtfs:cta:CA6mMAtKLFlrTaQ4BiGcJ,72,TfC GTFS,CTA 810,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1047,72,TfC GTFS,CTA 1047,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_46,72,TfC GTFS,CTA 46,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_342,71,TfC GTFS,CTA 342,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_900,71,TfC GTFS,CTA 900,Bus,dated_gtfs_membership,1
+gtfs:cta:yCzCB9uoQWDH4YDGoPa9W,71,TfC GTFS,CTA 1122,Bus,dated_gtfs_membership,1
+gtfs:cta:9utw1A6O1TUOZSdVJXnIN,70,TfC GTFS,CTA 925,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1148,70,TfC GTFS,CTA 1148,Bus,dated_gtfs_membership,1
+gtfs:cta:VjYEpD99WGuBFvH5Dw-gV,70,TfC GTFS,CTA 1133,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_530,69,TfC GTFS,CTA 530,Bus,dated_gtfs_membership,1
+gtfs:cta:CgY1MncbobepPdQSZZ9dl,69,TfC GTFS,CTA 1143,Bus,dated_gtfs_membership,1
+gtfs:cta:YIHTQhZhY68hR2EQjvlF-,69,TfC GTFS,CTA 923,Bus,dated_gtfs_membership,1
+gtfs:cta:_u0ElwgPPD4gErsOC9Dtq,69,TfC GTFS,CTA 1132,Bus,dated_gtfs_membership,1
+gtfs:cta:ghUS4XUgfmpDNLCwwFfTq,69,TfC GTFS,CTA 69ss,Bus,dated_gtfs_membership,1
+gtfs:cta:ijoblexYmIYN_Bo_iD_Wg,69,TfC GTFS,CTA 1072,Bus,dated_gtfs_membership,1
+gtfs:cta:vzaclNhp7UH-JW9CUKVZf,69,TfC GTFS,CTA 815,Bus,dated_gtfs_membership,1
+gtfs:cta:2teNSAc0dVegVu5GOxcn-,68,TfC GTFS,CTA 1012,Bus,dated_gtfs_membership,1
+gtfs:cta:AraWFRXUDKxtJaQwJRzX3,68,TfC GTFS,CTA 16,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_975,68,TfC GTFS,CTA 975,Bus,dated_gtfs_membership,1
+gtfs:cta:NSy3ZsEBK5pZrZIyk51VL,68,TfC GTFS,CTA 1011,Bus,dated_gtfs_membership,1
+gtfs:cta:a4gnGzOuEjFFXiOYfTYg9,68,TfC GTFS,CTA 32,Bus,dated_gtfs_membership,1
+gtfs:cta:eWiEGCcCP5bsCA6uPr2nY,68,TfC GTFS,CTA 573,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_317,67,TfC GTFS,CTA 317,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_840,67,TfC GTFS,CTA 840,Bus,dated_gtfs_membership,1
+gtfs:cta:HRIoKLqyzSuLF2TLVXtja,67,TfC GTFS,CTA 323,Bus,dated_gtfs_membership,1
+gtfs:cta:B31s4JolfJ0z-HLdNoXCR,66,TfC GTFS,CTA 1060,Bus,dated_gtfs_membership,1
+gtfs:cta:iSJquE4a-hnmErov1zOQm,66,TfC GTFS,CTA 91,Bus,dated_gtfs_membership,1
+gtfs:cta:3WAtjq7S69P9s8WhLOr4f,65,TfC GTFS,CTA 1036,Bus,dated_gtfs_membership,1
+gtfs:cta:mACiG8_tUrwcPtvZXP8Od,65,TfC GTFS,CTA 134,Bus,dated_gtfs_membership,1
+gtfs:cta:Ytv0dFG7V3erHcHr8CQG8,64,TfC GTFS,CTA 77,Bus,dated_gtfs_membership,1
+gtfs:cta:db_dOwMf5RFl45eluXu_7,64,TfC GTFS,CTA 235,Bus,dated_gtfs_membership,1
+gtfs:cta:fPRBf1K3K_qq6lfyMtz0d,64,TfC GTFS,CTA 1055 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:9j2ux9o5-KraQgcDFxC0H,63,TfC GTFS,CTA 212,Bus,dated_gtfs_membership,1
+gtfs:cta:DbgUPH8AHAnBT59Ux_FrC,63,TfC GTFS,CTA 1037,Bus,dated_gtfs_membership,1
+gtfs:cta:NCUBbHH_QGjf1q-0X1YC-,63,TfC GTFS,CTA 1129,Bus,dated_gtfs_membership,1
+gtfs:cta:dJf-9v2Gx-4ypC7DPKMUc,63,TfC GTFS,CTA 1059,Bus,dated_gtfs_membership,1
+gtfs:cta:rkJxL56Q3OKc76Ff6Pg8s,63,TfC GTFS,CTA 80s,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1063,62,TfC GTFS,CTA 1063,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_828,62,TfC GTFS,CTA 828,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_915,62,TfC GTFS,CTA 915,Bus,dated_gtfs_membership,1
+gtfs:cta:S7vV1gLrYMRDA3sRxXeNY,62,TfC GTFS,CTA 888,Bus,dated_gtfs_membership,1
+gtfs:cta:YOeG87a61PuMMNWtTAVCS,62,TfC GTFS,CTA 1125,Bus,dated_gtfs_membership,1
+gtfs:cta:_MAgxE7pFZU2v4vAiDGuz,62,TfC GTFS,CTA 356,Bus,dated_gtfs_membership,1
+gtfs:cta:BTapayFKafajyYHQLI30g,61,TfC GTFS,CTA 72,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1134,61,TfC GTFS,CTA 1134,Bus,dated_gtfs_membership,1
+gtfs:cta:DfiU0lrz_ql4vTYVNSlmz,61,TfC GTFS,CTA 7,Bus,dated_gtfs_membership,1
+gtfs:cta:u02rskAm9s9jHxaOs9NhQ,61,TfC GTFS,CTA 59,Bus,dated_gtfs_membership,1
+gtfs:cta:9QEgiYRqSJG3yn7EsBdHn,60,TfC GTFS,CTA 1062,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_31S,60,TfC GTFS,CTA 31s,Bus,dated_gtfs_membership,1
+gtfs:cta:4P_RC_FgHuWtFC8yoCbgz,59,TfC GTFS,CTA 1160,Bus,dated_gtfs_membership,1
+gtfs:cta:A45ex-5A-EQJSEd1EPD_K,59,TfC GTFS,CTA 990 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_833,59,TfC GTFS,CTA 833,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1123,58,TfC GTFS,CTA 1123,Bus,dated_gtfs_membership,1
+gtfs:cta:kBtm-qZ0NnQ1idoAL_yfA,58,TfC GTFS,CTA 1117,Bus,dated_gtfs_membership,1
+gtfs:cta:lnb3vDxVc9ZLbejDbwGIm,58,TfC GTFS,CTA 724,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_26T,57,TfC GTFS,CTA 26t,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_914,57,TfC GTFS,CTA 914,Bus,dated_gtfs_membership,1
+gtfs:cta:mFhgyri40omCemrCH5KSb,57,TfC GTFS,CTA 1124 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:mNM0sR-uI_A_mqV5u7U0n,57,TfC GTFS,CTA 1090,Bus,dated_gtfs_membership,1
+gtfs:cta:wYawpUlAxZrHlVxizOLid,57,TfC GTFS,CTA 1109,Bus,dated_gtfs_membership,1
+gtfs:cta:C6RjvuOaE6Jy7WRZtUxaM,56,TfC GTFS,CTA 208,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_67,56,TfC GTFS,CTA 67,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_945-1082,56,TfC GTFS,CTA 1082 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:Hjh1uRXEyzV0t-_S0vjaF,56,TfC GTFS,CTA 922,Bus,dated_gtfs_membership,1
+gtfs:cta:IRzkagIluHAKgsFxr9c_Z,56,TfC GTFS,CTA 1135,Bus,dated_gtfs_membership,1
+gtfs:cta:ORbU8y-2u8NYD8VDwA_c2,56,TfC GTFS,CTA 86,Bus,dated_gtfs_membership,1
+gtfs:cta:hzSgTxcnjIdeldzq3BHu1,56,TfC GTFS,CTA 1069,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_990,55,TfC GTFS,CTA 990 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_99SS,55,TfC GTFS,CTA 99ss,Bus,dated_gtfs_membership,1
+gtfs:cta:deuSL4GElipbqZ1Ys9lLE,55,TfC GTFS,CTA 20 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:r2vpERz_TL7ahX5F7dvh9,55,TfC GTFS,CTA 609,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_204,54,TfC GTFS,CTA 204,Bus,dated_gtfs_membership,1
+gtfs:cta:DbG-wNqeP6sqp4PmEoB9c,54,TfC GTFS,CTA 1068,Bus,dated_gtfs_membership,1
+gtfs:cta:dZLGvivIWt6t7VSFtbMB9,54,TfC GTFS,CTA 290 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:xniqp9cSgkWVk0k63CbZl,54,TfC GTFS,CTA 1146,Bus,dated_gtfs_membership,1
+gtfs:cta:Eq5DUhwePKrivC_r5EyAz,53,TfC GTFS,CTA 99,Bus,dated_gtfs_membership,1
+gtfs:cta:PcRD7pWWkA7PIAqxPtQKe,53,TfC GTFS,CTA 8T,Bus,dated_gtfs_membership,1
+gtfs:cta:YlvolLQ1uzaw8eiT89HI2,53,TfC GTFS,CTA 1101,Bus,dated_gtfs_membership,1
+gtfs:cta:24kdxuuUjA0qtjg6P-OPh,52,TfC GTFS,CTA 211,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_532,52,TfC GTFS,CTA 532,Bus,dated_gtfs_membership,1
+gtfs:cta:eMaHcYlisvFxLtiCbDGRM,52,TfC GTFS,CTA 38,Bus,dated_gtfs_membership,1
+gtfs:cta:n4ilqcRQ9yJVFWs-xSz-D,52,TfC GTFS,CTA 953,Bus,dated_gtfs_membership,1
+gtfs:cta:whPhZJOh0ITe1RuUOEZX2,52,TfC GTFS,CTA 186,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1,51,TfC GTFS,CTA 1,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_43,51,TfC GTFS,CTA 43,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_531,51,TfC GTFS,CTA 531,Bus,dated_gtfs_membership,1
+gtfs:cta:c7dsOrHcVJ5TLsMxuO3XG,51,TfC GTFS,CTA 1082 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:vIZc_NqGmEsfVnt_8xfJk,51,TfC GTFS,CTA 354,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_44S-1042,50,TfC GTFS,CTA 1042,Bus,dated_gtfs_membership,1
+gtfs:cta:RRrzHlEEvrgMUl0VtGTmU,50,TfC GTFS,CTA 1010 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:XdCl81relei_UyeDojycn,50,TfC GTFS,CTA 831,Bus,dated_gtfs_membership,1
+gtfs:cta:utymBvr8ZF897oTW9pDue,50,TfC GTFS,CTA 28,Bus,dated_gtfs_membership,1
+gtfs:cta:AsBiwEEcVj3jrx8lh9jms,49,TfC GTFS,CTA 992,Bus,dated_gtfs_membership,1
+gtfs:cta:uPQepJdL4bjoI0R7J9XKz,49,TfC GTFS,CTA 96,Bus,dated_gtfs_membership,1
+gtfs:cta:vvE6l7VzFeki_7IJpH25B,49,TfC GTFS,CTA 41,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_130,48,TfC GTFS,CTA 130,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_24T,48,TfC GTFS,CTA 24t,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_80,48,TfC GTFS,CTA 80,Bus,dated_gtfs_membership,1
+gtfs:cta:Vdn0kVuba4a9LxwlhEGiJ,48,TfC GTFS,CTA 967,Bus,dated_gtfs_membership,1
+gtfs:cta:eVbAOGbA9hx7lvF6qbJse,48,TfC GTFS,CTA 1076 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:21kZwsX6wTR98GRcou2yw,46,TfC GTFS,CTA 927,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1140,46,TfC GTFS,CTA 1140 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_73,46,TfC GTFS,CTA 73,Bus,dated_gtfs_membership,1
+gtfs:cta:hRA5S5Z-BPCDxu2DCpfVS,46,TfC GTFS,CTA 505 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_83,45,TfC GTFS,CTA 83 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:M72HU9kmUJZ6FhQHG_GpP,45,TfC GTFS,CTA 11,Bus,dated_gtfs_membership,1
+gtfs:cta:RNWAMpjdKYvRHnfD_wR27,45,TfC GTFS,CTA 124,Bus,dated_gtfs_membership,1
+gtfs:cta:ldy3O2UlQPWYA4Jj8vJgN,45,TfC GTFS,CTA 160,Bus,dated_gtfs_membership,1
+gtfs:cta:CT0zYWqMQPGAbKnQfzLyJ,44,TfC GTFS,CTA 1007,Bus,dated_gtfs_membership,1
+gtfs:cta:zhdTDeTPdK8yAT1I8NTLw,44,TfC GTFS,CTA 290 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:EJJbs0wpO3klUlJZZvU3J,43,TfC GTFS,CTA 1031 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:UydKv2gM1kSDyx7u4jZIV,43,TfC GTFS,CTA 24g,Bus,dated_gtfs_membership,1
+gtfs:cta:t-VkUnvixIVORTzsevcAZ,43,TfC GTFS,CTA 814,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1031,42,TfC GTFS,CTA 1031 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:bn1tRMyVcFLKoJ48jSDDC,42,TfC GTFS,CTA 173ss,Bus,dated_gtfs_membership,1
+gtfs:cta:vffeFh9VQdtrf4m7w-fNP,41,TfC GTFS,CTA 24s,Bus,dated_gtfs_membership,1
+gtfs:cta:7ZNJgilomPVVQdSvyInsq,40,TfC GTFS,CTA 1073 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1010,40,TfC GTFS,CTA 1010 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:MfH-pfpTAl0OVRoWJgzRH,40,TfC GTFS,CTA 24,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1073,39,TfC GTFS,CTA 1073 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:DtLLG0DY2SgylTir-e5kd,39,TfC GTFS,CTA 83 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_1076,38,TfC GTFS,CTA 1076 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:c_zrdXjQmBwztXf6Nw7jP,37,TfC GTFS,CTA 1140 (2),Bus,dated_gtfs_membership,1
 Line 1,36,OSM|Wikipedia,Metro Line 1,Metro,eligible_snapshot_membership,2
 Line 3,36,OSM|Wikipedia,Metro Line 3,Metro,eligible_snapshot_membership,2
+gtfs:cta:CTA_103-1094,35,TfC GTFS,CTA 1094,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_580,35,TfC GTFS,CTA 580,Bus,dated_gtfs_membership,1
+gtfs:cta:c9cUCbuNGMusHnHEIT34g,35,TfC GTFS,CTA 166,Bus,dated_gtfs_membership,1
+gtfs:cta:6snbHgT_od7Wcobjy2M68,34,TfC GTFS,CTA 1055 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_250,34,TfC GTFS,CTA 250,Bus,dated_gtfs_membership,1
+gtfs:cta:ZpjJfGT2XablwK9bPaDxE,34,TfC GTFS,CTA 2 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:ejAVozyP784n-DqXuiW2U,34,TfC GTFS,CTA 154,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_568,33,TfC GTFS,CTA 568,Bus,dated_gtfs_membership,1
+gtfs:cta:NsWlr8t2byZcKwm7hf7UI,32,TfC GTFS,CTA 917 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:8Evj6WpZuMv4pgAH6uHVo,31,TfC GTFS,CTA 20 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_104S,30,TfC GTFS,CTA 104,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_2,29,TfC GTFS,CTA 2 (1),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_3G,29,TfC GTFS,CTA 3g,Bus,dated_gtfs_membership,1
+gtfs:cta:Plpoxm6EKpqHluA67UbO1,29,TfC GTFS,CTA 917 (2),Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_15,28,TfC GTFS,CTA 15,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_321,23,TfC GTFS,CTA 321,Bus,dated_gtfs_membership,1
+gtfs:cta:CTA_82,22,TfC GTFS,CTA 82,Bus,dated_gtfs_membership,1
+gtfs:cta:su06bTr5aMUAnkdk3YTAJ,21,TfC GTFS,CTA 505 (2),Bus,dated_gtfs_membership,1
 Line 2,20,OSM|Wikipedia,Metro Line 2,Metro,eligible_snapshot_membership,2
+gtfs:cta:UhZhDEe_pYSBJb1XmUdHn,18,TfC GTFS,CTA 1124 (1),Bus,dated_gtfs_membership,1
 monorail:name:خط مونوريل شرق النيل,15,OSM,East Nile Monorail,Monorail,eligible_snapshot_membership,1
+gtfs:cta:CTA_318,13,TfC GTFS,CTA 318,Bus,dated_gtfs_membership,1
 monorail:name:minimetro,4,OSM,MiniMetro,Monorail,eligible_snapshot_membership,1

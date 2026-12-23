@@ -16,4 +16,4 @@ A line needs at least two distinct eligible entities with directly supported sta
 
 Source-specific figures in the README can vary with the scope policy. These operational and eligibility rules are project working policies. Any instructor-assigned geographic/date parameter and the names of the final two role owners still need team confirmation.
 
-The [CTA GTFS supplement](BUS_GTFS_AND_MATCH_REVIEW.md) retains a separate feed scope and original GTFS variant identifiers. The GTFS-derived route context for selected project Bus entities is available through the published project-to-GTFS stop bridge.
+The [CTA GTFS publication](BUS_GTFS_AND_MATCH_REVIEW.md) retains its own feed scope and original variant identifiers. Eligible dated TfC stops and routes join the published network, with trip witnesses and a complete stop identity crosswalk.

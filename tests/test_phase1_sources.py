@@ -2,11 +2,14 @@
 import json
 from collections import Counter
 from unittest.mock import Mock
+from zipfile import ZipFile
 
 import pandas as pd
 import requests
+import pytest
 
 from src.cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, SHARED_COLUMNS
+from src.geonames.geonames_profiling import collect_snapshot
 from src.osm import osm_collection
 from src.raw_integrity import MANIFEST_FILE, read_manifest, verify_raw_file
 from src.wikipedia.validate_wikipedia import valid_manifest_retrieval_time
@@ -39,6 +42,21 @@ def test_geonames_accounts_for_every_raw_row():
     assert Counter(ids) == Counter(selected.source_record_id) + Counter(excluded.geonameid)
     assert excluded.reject_reason.notna().all()
     assert [ids[i - 1] for i in excluded.raw_line] == excluded.geonameid.tolist()
+
+
+def test_local_geonames_archive_preserves_bytes_without_inventing_retrieval_time(tmp_path):
+    original = (PROJECT_ROOT / CONFIG["geonames"]["raw_file"]).read_bytes().splitlines(keepends=True)[0]
+    archive_path = tmp_path / "EG.zip"
+    with ZipFile(archive_path, "w") as archive:
+        archive.writestr("EG.txt", original)
+    path = collect_snapshot(tmp_path, archive_path, download=False)
+    manifest = path.parent / "MANIFEST.csv"
+    entry = verify_raw_file(path, manifest)
+    assert path.read_bytes() == original
+    assert entry["retrieved_at_utc"] == ""
+    assert entry["rows"] == "1"
+    with pytest.raises(SystemExit, match="fresh --folder"):
+        collect_snapshot(tmp_path, archive_path, download=False)
 
 
 def test_osm_preserves_every_original_feature_and_route():

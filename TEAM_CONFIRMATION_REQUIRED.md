@@ -8,4 +8,4 @@
 
 ## Source coverage
 
-The core publication contains 498 eligible entities from an audit inventory of 4,011. The Transport for Cairo supplement supplies dated CTA 990 stop memberships. The reassessed match review leaves 143 pending and 653 rejected pairs. Current service remains unverified. [Validation results](reports/validation_report.md) | [Coverage review](reports/line_coverage_reconciliation.md)
+The published network contains 2,739 stations and 249 lines or variants, including dated CTA 990 memberships from Transport for Cairo. The reassessed three-source match review leaves 143 pending and 653 rejected pairs. Current service remains unverified. [Validation results](reports/validation_report.md) | [Coverage review](reports/BUS_GTFS_AND_MATCH_REVIEW.md)

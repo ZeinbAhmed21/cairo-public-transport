@@ -3,9 +3,9 @@ published,missing_arabic_names,181
 published,missing_latin_names,173
 published,missing_both_names,91
 published,missing_coordinates,0
-published,unknown_line_membership,392
-published,interchanges,5
-published,unknown_operational_status,498
+published,unknown_line_membership,381
+published,interchanges,1848
+published,unknown_operational_status,2739
 audit,source_records,4233
 audit,invalid_source_records,0
 audit,duplicate_representations,106

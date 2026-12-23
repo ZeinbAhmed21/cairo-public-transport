@@ -1,5 +1,7 @@
 # Matching review sign-off sheet
 
+The experiment and counts in this sheet refer to the original three-source inventory, before dated CTA routes were published in the main network. [Current publication](transformation_report.md)
+
 **What you are signing.** 58 decisions in `reports/matching_review_decisions.csv`, one line in `config.yaml`
 (`review.reviewer_name`). Until it is filled every row reads `PENDING - reviewer not assigned`. Signing means: you accept
 the 43 decisions below as they stand, and you have read the 15 I could not settle.

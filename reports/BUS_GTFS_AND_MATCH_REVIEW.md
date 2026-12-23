@@ -16,7 +16,7 @@ The offline pipeline uses the Cairo Transport Authority agency ID `CTA` and GTFS
 
 **CTA 990** has two original feed IDs, `CTA_990` and `A45ex-5A-EQJSEd1EPD_K`. Together they have 114 stop–route rows covering 111 distinct feed stops. GTFS stop 780, Masaken Ain Shams Station, is a mutually unique match to project stop `CAI-e7a33bf943a747e8` and has direct trip evidence for `CTA_990`. The Motseian project stop has two equally plausible same-name feed candidates and remains unresolved. The frozen OSM relation 214280 has eight ways and no stop members. The GTFS memberships trace to TfC trip records. Current operation is outside the scope of the dated feed.
 
-The original three-source station and line tables retain their course-project scope. The supplement uses its own route and stop IDs. Join `project_stop_routes.csv` to `stations.csv` by `station_id` for evidence on existing Bus entities. The other 355 existing Bus entities have no accepted GTFS correspondence under this rule.
+The main network now contains all 244 eligible variants (IDs prefixed `gtfs:cta:`) and their 17,234 memberships. All 2,252 eligible stops map one-to-one to a published station ID in [the network crosswalk](../data/final/bus_gtfs/network_stop_crosswalk.csv). Eleven matched stops reuse existing IDs, while the other 2,241 feed stops receive source-scoped IDs. The 355 other legacy Bus entities have no accepted GTFS correspondence. The [line evidence](../data/final/station_line_evidence.csv) preserves route, stop, trip and sequence IDs. [Excluded stop-time rows](../data/rejected/gtfs_excluded_stop_times.csv) list the reason for every scoped-out event.
 
 ## Previously pending matches
 

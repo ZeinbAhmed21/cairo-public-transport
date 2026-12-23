@@ -207,19 +207,19 @@ def overview(s,l,b):
     gtfs_stops=published("bus_gtfs/gtfs_stops")
     gtfs_routes=published("bus_gtfs/gtfs_routes")
     gtfs_bridge=published("bus_gtfs/project_stop_routes")
-    section("TfC GTFS bus supplement")
+    section("Dated TfC bus coverage")
     kpi_cards([
         ("bus","GTFS stops",f"{len(gtfs_stops):,}","Stops served by the selected bus routes",TOKENS["mint"]),
         ("lines","Route variants",f"{len(gtfs_routes):,}","Original route IDs in the frozen feed",TOKENS["blue"]),
         ("link","Stop–route links",f"{len(published('bus_gtfs/gtfs_stop_routes')):,}","Dated memberships with trip witnesses",TOKENS["lavender"]),
         ("check","Bus entities linked",f"{gtfs_bridge.station_id.nunique():,}","Project Bus stations with GTFS evidence",TOKENS["butter"]),
     ])
-    st.caption("The supplement is a fourth, dated source. It links to existing Bus entities and does not "
-               "change the three-source station and line tables.")
+    st.caption("TfC stops, line variants and trip-backed memberships are included in the published network.")
     c,d=st.columns([1.35,1])
     with c:
-        section("Eligible lines")
-        bar(summary("station_counts_by_line").sort_values("station_count"),"station_count","line_name",by="line_id",
+        section("Top 15 lines by station count")
+        top = summary("station_counts_by_line").nlargest(15, "station_count").sort_values("station_count")
+        bar(top,"station_count","line_name",by="line_id",
             colors=LINE_COLORS,horizontal=True,key="overview-lines",legend=False)
     with d:
         section("Transport modes")
@@ -235,8 +235,8 @@ def overview(s,l,b):
         bar(pd.DataFrame({"Population":["Both","Wikipedia only","OSM only"],"Entities":[pair.both,pair.left_only,pair.right_only]}),
             "Population","Entities",by="Population",key="overview-coverage",
             colors={"Both":TOKENS["mint"],"Wikipedia only":TOKENS["butter"],"OSM only":TOKENS["blue"]})
-    st.info(f"Audit inventory: {quality['integrated_entities']:,} entities. The published subset contains {len(s):,}. "
-            "Bus 990 has no evidenced station links and stays in the audit. Current operation is generally unknown.")
+    st.info(f"Three-source audit inventory: {quality['integrated_entities']:,} entities. "
+            "The dated TfC feed supplies the published CTA 990 stop memberships. Current operation is generally unknown.")
     timestamp=ROOT/Path(PUB["log_file"]).parent/"last_success_utc.json"
     if timestamp.is_file():
         st.caption("Last successful offline build: "+json.loads(timestamp.read_text(encoding="utf-8"))["completed_at_utc"])
@@ -245,7 +245,7 @@ def overview(s,l,b):
 def reset_map_filters():
     st.session_state.update({
         "map-modes": [], "map-lines": [], "map-sources": [], "map-query": "",
-        "map-membership": "Any", "map-inter": "Any", "map-status": [], "map-color": "Line",
+        "map-membership": "Any", "map-inter": "Any", "map-status": [], "map-color": "Mode",
     })
 
 
@@ -254,14 +254,15 @@ def network_map(s,l,b):
     w,x,y=st.columns(3)
     modes=w.multiselect("Transport modes",sorted(s.transport_mode.unique()),key="map-modes")
     chosen=x.multiselect("Visible line",l.line_id.tolist(),format_func=l.set_index("line_id").line_name.to_dict().get,key="map-lines")
-    selected_sources=y.multiselect("Source",["GeoNames","OSM","Wikipedia"],key="map-sources")
+    sources = sorted({source for value in s.sources for source in value.split("|")})
+    selected_sources=y.multiselect("Source",sources,key="map-sources")
     w,x,y=st.columns(3)
     query=w.text_input("Station name or ID",key="map-query")
     membership=x.selectbox("Line membership",["Any","Known","Unknown"],key="map-membership")
     interchange=y.selectbox("Interchange",["Any","Only interchanges","Exclude interchanges"],key="map-inter")
     w,x=st.columns(2)
     service=w.multiselect("Lifecycle evidence",sorted(s.operational_status.unique()),key="map-status")
-    color=x.radio("Color by",["Line","Mode"],horizontal=True,key="map-color")
+    color=x.radio("Color by",["Mode","Line"],horizontal=True,key="map-color")
     st.button("Reset map filters", on_click=reset_map_filters)
     mask=search_text(s.name_ar+" "+s.name_en+" "+s.station_id,query)
     if modes: mask &= s.transport_mode.isin(modes)
@@ -293,9 +294,10 @@ def analytics(s,l,b):
     a=a.loc[a.station_id.isin(selected.station_id)]
     c,d=st.columns(2)
     with c:
-        section("Stations per line")
+        section("Top 15 lines in this selection")
         counts=a.groupby(["line_id","line_name"],as_index=False).station_id.nunique().rename(columns={"station_id":"stations"})
-        bar(counts.sort_values("stations"),"stations","line_name",horizontal=True,by="line_id",colors=LINE_COLORS,key="analytics-lines",legend=False)
+        bar(counts.nlargest(15, "stations").sort_values("stations"),"stations","line_name",
+            horizontal=True,by="line_id",colors=LINE_COLORS,key="analytics-lines",legend=False)
     with d:
         section("Modes in this selection")
         bar(selected.transport_mode.value_counts().rename_axis("mode").reset_index(name="stations"),"mode","stations",by="mode",colors=MODES,key="analytics-modes")
@@ -421,7 +423,8 @@ def provenance(s,b):
     t=published("station_source_crosswalk").loc[lambda f:f.station_id.eq(sid)]
     section("Selected names and coordinates")
     st.dataframe(row[["name_ar","name_en","latitude","longitude","coordinate_source","coordinate_record_id",
-                      "name_ar_source","name_en_source"]],hide_index=True,width="stretch")
+                      "name_ar_source","name_en_source","opening_date","date_precision","opening_date_line_id"]],
+                 hide_index=True,width="stretch")
     tabs=st.tabs(["Source records","Associated lines","Evidence and dates","Accepted matches"])
     with tabs[0]:
         keys=["source","source_record_id","source_line"]
@@ -552,7 +555,7 @@ def main():
         st.divider()
         st.caption("Data Wrangling · Project 5")
         st.caption("GeoNames · OpenStreetMap · Wikipedia")
-        st.caption("TfC GTFS bus supplement")
+        st.caption("Transport for Cairo GTFS")
         st.caption(f"{TOKENS['label']} palette")
     try:
         s,l,b=(published(name) for name in ("stations","lines","station_lines"))

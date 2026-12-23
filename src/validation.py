@@ -4,8 +4,9 @@ import json
 import pandas as pd
 
 from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT, in_team_bbox, match_distance_limit
-from .bus_gtfs import MAX_DISTANCE_M
-from .dates import PAIR, parse_opening_date
+from .bus_gtfs import LINE_PREFIX, MAX_DISTANCE_M, SOURCE
+from .dates import PAIR, date_row, station_openings
+from .publication_audit import SOURCE_KEYS
 from .raw_integrity import read_manifest, verify_raw_file
 from .transformation import INPUT, REPORTS, csv
 from .visualization import FIGURES
@@ -79,6 +80,15 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
     check("Original line evidence traceable","Every original line source row appears in the publication crosswalk.",len(actual-available))
     check("Published station provenance","Every station traces to an original coordinate-bearing source row.",
           len(sk-set(x.station_id)))
+    trail = tables["station_cleaning_trace.csv"]
+    traced = set(trail[SOURCE_KEYS].itertuples(index=False, name=None))
+    check("Record-level cleaning trace", "Each published source row has keyed cleaning or identity evidence.",
+          len(available ^ traced) + trail.evidence_file.eq("").sum())
+    source_counts = tables["source_record_accounting.csv"]
+    dispositions = ["collection_scope_exclusions", "invalid_rows", "publication_scope_exclusions",
+                    "route_metadata_rows", "retained_source_rows"]
+    violations("Raw source counts reconcile", "Every raw unit is retained, recorded as metadata, or accounted for by exclusions.",
+               source_counts.raw_rows.ne(source_counts[dispositions].sum(axis=1)), source_counts.source)
     accounting=csv(REPORTS/"record_accounting.csv",numeric=("input_records","retained_records","invalid_records","source_entities"))
     check("Prepared records reconcile","Prepared rows equal retained plus invalid by source.",
           int(accounting.input_records.ne(accounting.retained_records+accounting.invalid_records).sum()))
@@ -111,13 +121,21 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
     check("Source entities reconcile","Source entity total minus cross-source reductions equals broad entities.",
           abs(int(accounting.source_entities.sum())-reduction-len(clusters)))
     parsed=e.loc[e.date_parse_status.eq("parsed")]
-    bad_dates=sum(parse_opening_date(r.opening_date)[1]!="parsed" for r in parsed.itertuples())
-    check("Valid date formats","All supported published dates can be strictly parsed.",bad_dates)
+    bad_dates=sum(any(getattr(r, field) != expected[field] for field in ("opening_date", "date_precision"))
+                  for r in parsed.itertuples()
+                  for expected in [date_row(r.opening_date_raw, r.source, r.source_record_id)])
+    check("Valid date formats","Known openings use ISO calendar dates and the required placeholders.",bad_dates)
     check("Precision vocabulary","Evidence distinguishes day, month, year, invalid and unknown.",
-          int((~e.date_precision.isin(["year","month","day","invalid","unknown"])).sum()))
-    check("Partial dates stay partial","No unknown month or day is supplied by a placeholder.",
+          sum((~frame.date_precision.isin(["year","month","day","invalid","unknown"])).sum()
+              for frame in (e, a, s)))
+    check("Partial date components","Placeholder components stay out of the observed month and day fields.",
           int(((e.date_precision.eq("year") & e.opening_month.notna()) |
                (e.date_precision.isin(["year","month"]) & e.opening_day.notna())).sum()))
+    station_dates = station_openings(s[["station_id"]], a).set_index("station_id")
+    reported = s.set_index("station_id")[station_dates.columns]
+    differences = reported.astype(object).fillna("").ne(station_dates.astype(object).fillna("")).any(axis=1)
+    violations("Station opening evidence", "Each station date selects the earliest evidenced line opening.",
+               differences, reported.index.to_series())
     check("Missing and invalid dates distinguishable","Absent evidence is missing; invalid evidence is separately marked.",
           int(((e.opening_date_raw.eq("") & e.date_parse_status.ne("missing")) |
                 (e.date_parse_status.eq("invalid") & e.date_precision.ne("invalid"))).sum()))
@@ -127,7 +145,8 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
           len(pair(a)^pair(b))+abs(len(a)-len(b)))
     by_line=tables["analytical_tables/station_counts_by_line.csv"]
     check("Line rollup reconciles","Analytical distinct counts agree with the bridge.",
-          int(by_line.station_count.ne(by_line.line_id.map(counts)).sum()))
+          int(by_line.station_count.ne(by_line.line_id.map(counts)).sum()
+              + l.station_count.ne(l.line_id.map(counts)).sum()))
     by_mode=tables["analytical_tables/station_counts_by_mode.csv"]
     check("Mode summary reconciles","Each station is counted in one exclusive mode category.",abs(int(by_mode.station_count.sum())-len(s)))
     cover=tables["analytical_tables/source_coverage_summary.csv"]
@@ -176,9 +195,32 @@ def inspect(tables, dictionary, invalid, staged_final, figures, notes):
     expected_bus = expected_bus.reset_index(drop=True)
     check("TfC project route links", "Project Bus route memberships trace to linked TfC stops and trip witnesses.",
           int(not expected_bus.equals(gtfs_project.reset_index(drop=True))))
+    identities = tables["bus_gtfs/network_stop_crosswalk.csv"]
+    identity_errors = (
+        len(set(identities.gtfs_stop_id) ^ set(gtfs_stops.gtfs_stop_id))
+        + identities.gtfs_stop_id.duplicated().sum() + identities.station_id.duplicated().sum()
+        + (~identities.station_id.isin(s.loc[s.transport_mode.eq("Bus"), "station_id"])).sum()
+    )
+    original_ids = set(linked[["station_id", "gtfs_stop_id"]].itertuples(index=False, name=None))
+    current_ids = set(identities.loc[identities.identity_status.eq("matched_existing"),
+                                    ["station_id", "gtfs_stop_id"]].itertuples(index=False, name=None))
+    expected_stop_trace = set(identities[["station_id", "gtfs_stop_id"]].itertuples(index=False, name=None))
+    actual_stop_trace = set(x.loc[x.source.eq(SOURCE), ["station_id", "source_record_id"]].itertuples(index=False, name=None))
+    check("Published TfC stop identities", "One station per eligible feed stop, with reused IDs only for confirmed matches.",
+          identity_errors + len(original_ids ^ current_ids) + len(expected_stop_trace ^ actual_stop_trace))
+    witness_fields = ["station_id", "line_id", "gtfs_stop_id", "gtfs_route_id", "gtfs_trip_id",
+                      "stop_sequence", "trip_count", "stop_time_count"]
+    expected_gtfs = gtfs_bridge.merge(identities, on="gtfs_stop_id", validate="many_to_one")
+    expected_gtfs["line_id"] = LINE_PREFIX + expected_gtfs.gtfs_route_id
+    gtfs_evidence = e.loc[e.source.eq(SOURCE)]
+    expected_witnesses = set(expected_gtfs[witness_fields].itertuples(index=False, name=None))
+    published_witnesses = set(gtfs_evidence[witness_fields].itertuples(index=False, name=None))
+    check("Published TfC bus memberships", "The main bridge preserves every eligible feed stop–route and trip witness.",
+          len(expected_witnesses ^ published_witnesses)
+          + len(set(l.loc[l.transport_mode.eq("Bus"), "gtfs_route_id"]) ^ set(gtfs_routes.gtfs_route_id)))
     check("OSM Bus 990 coverage","The saved OSM relation has no explicit stop members in the core snapshot.",
           int("bus:ref:990" not in lk), ["bus:ref:990"], "warning",
-          "Use TfC route 990 in the dated GTFS supplement for supported stop membership evidence.")
+          "Use the published dated CTA 990 variants for their original TfC stop and trip evidence.")
     check("Pending matching evidence","Unresolved pairs remain isolated from accepted groups.",len(pending),
           pending.match_id,"warning","Review evidence if needed; leave unsupported pairs unresolved.")
     check("Operating status coverage","Saved evidence cannot confirm current operation for unknown statuses.",

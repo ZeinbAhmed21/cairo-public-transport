@@ -39,6 +39,17 @@ def write_phase_reports():
     wiki = csv_table("data/interim/wikipedia/wikipedia_cleaned.csv")
     wiki_interchanges = csv_table("reports/wikipedia/wikipedia_shared_stations.csv")
     wiki_changes = csv_table("reports/wikipedia/wikipedia_cleaning_changelog.csv")
+    wiki_shared = csv_table("data/interim/wikipedia/wikipedia_shared_view.csv")
+    profiles = []
+    for label, frame in (("GeoNames", geo), ("OSM", osm), ("Wikipedia", wiki_shared)):
+        duplicate_keys = frame.duplicated(["source_record_id", "line"]).sum()
+        repeated_observations = frame.duplicated(["name_ar", "name_en", "lat", "lon"]).sum()
+        profiles.append(
+            f"| {label} | {frame.name_ar.isna().mean():.1%} | {frame.name_en.isna().mean():.1%} "
+            f"| {frame.line.isna().mean():.1%} | {duplicate_keys:,} | {repeated_observations:,} "
+            f"| {frame.lat.min():.5f}–{frame.lat.max():.5f} | {frame.lon.min():.5f}–{frame.lon.max():.5f} |"
+        )
+    profile_rows = "\n".join(profiles)
 
     report = f"""# Phase 1 data quality report
 
@@ -72,6 +83,16 @@ Counts were computed from the shipped snapshots and regenerated CSVs.
 - Opening-date precision: {wiki.opening_date_precision.value_counts().to_dict()}.
 - Source station keys: {wiki.station_key.nunique()}. Interchanges: {len(wiki_interchanges)}, represented by {wiki_interchanges.record_count.sum()} station-line rows.
 - See [Ahmed's profile](wikipedia/wikipedia_profiling_report.md) for missingness and duplicate checks.
+
+## Comparable profiling
+
+Rates and ranges describe the prepared source rows in the table above. Duplicate keys use the source record ID and its line. Repeated observations count additional rows with the same bilingual labels and coordinates, which may represent separate line memberships or source features.
+
+| Source | Missing Arabic | Missing Latin | Missing line | Duplicate keys | Repeated observations | Latitude (°N) | Longitude (°E) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+{profile_rows}
+
+The pipeline generates the [before/after missingness plot](figures/04_missingness.png), the [numeric distribution](figures/05_numeric_distribution.png) and their [findings](visualization_notes.md). The dated TfC feed has separate [source accounting](../data/final/source_record_accounting.csv) and [coverage notes](BUS_GTFS_AND_MATCH_REVIEW.md).
 """
     (PROJECT_ROOT / "reports/data_quality_report.md").write_text(report, encoding="utf-8")
 
@@ -108,6 +129,11 @@ def main():
         info = verify(source)
         print(f"PASS {info['file']}: {info['sha256']}", flush=True)
     if args.verify_only:
+        if not args.source:
+            from .bus_gtfs import verify_feed
+
+            path, info = verify_feed()
+            print(f"PASS {path.relative_to(PROJECT_ROOT / 'data/raw').as_posix()}: {info['sha256']}", flush=True)
         return
 
     log_file = PROJECT_ROOT / "logs/pipeline.log"
