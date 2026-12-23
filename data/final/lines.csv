@@ -1,6 +1,250 @@
-﻿line_id,mode,osm_relations,wikipedia_evidence_rows,osm_evidence_rows,wikipedia_unique_entities,osm_unique_entities,both,wikipedia_only,osm_only,integrated_unique_entities,eligible_stations,excluded_stations,transformation_eligible,exclusion_reason,station_count,line_name,transport_mode,coverage_status
-Line 1,subway,2,35,77,35,77,31,4,46,81,36,45,True,,36,Metro Line 1,Metro,eligible_snapshot_membership
-Line 2,subway,2,20,40,20,40,18,2,22,42,20,22,True,,20,Metro Line 2,Metro,eligible_snapshot_membership
-Line 3,subway,4,34,68,34,68,30,4,38,72,36,36,True,,36,Metro Line 3,Metro,eligible_snapshot_membership
-monorail:name:minimetro,monorail,2,0,4,0,4,0,0,4,4,4,0,True,,4,MiniMetro,Monorail,eligible_snapshot_membership
-monorail:name:خط مونوريل شرق النيل,monorail,2,0,44,0,44,0,0,44,44,15,29,True,,15,East Nile Monorail,Monorail,eligible_snapshot_membership
+﻿line_id,mode,osm_relations,wikipedia_evidence_rows,osm_evidence_rows,wikipedia_unique_entities,osm_unique_entities,both,wikipedia_only,osm_only,integrated_unique_entities,eligible_stations,excluded_stations,transformation_eligible,exclusion_reason,station_count,line_name,transport_mode,coverage_status,gtfs_route_id,agency_id,route_short_name,route_long_name,feed_start_date,feed_end_date
+Line 1,subway,2,35,77,35,77,31,4,46,81,36,45,True,,36,Metro Line 1,Metro,eligible_snapshot_membership,,,,,,
+Line 2,subway,2,20,40,20,40,18,2,22,42,20,22,True,,20,Metro Line 2,Metro,eligible_snapshot_membership,,,,,,
+Line 3,subway,4,34,68,34,68,30,4,38,72,36,36,True,,36,Metro Line 3,Metro,eligible_snapshot_membership,,,,,,
+gtfs:cta:-nJDno82fXTeOuqXP8Q3H,bus,0,0,0,0,0,0,0,0,98,98,0,True,,98,CTA 407,Bus,dated_gtfs_membership,-nJDno82fXTeOuqXP8Q3H,CTA,CTA 407,Ahmed Helmy - Asmarrat,20250101,20251231
+gtfs:cta:21kZwsX6wTR98GRcou2yw,bus,0,0,0,0,0,0,0,0,46,46,0,True,,46,CTA 927,Bus,dated_gtfs_membership,21kZwsX6wTR98GRcou2yw,CTA,CTA 927,Kilo 4 & Half - Moassasa,20250101,20251231
+gtfs:cta:24kdxuuUjA0qtjg6P-OPh,bus,0,0,0,0,0,0,0,0,52,52,0,True,,52,CTA 211,Bus,dated_gtfs_membership,24kdxuuUjA0qtjg6P-OPh,CTA,CTA 211,Abd Al Moneim Riad - Qalyoub,20250101,20251231
+gtfs:cta:2tYSJSKAX45ZXdXge4fde,bus,0,0,0,0,0,0,0,0,107,107,0,True,,107,CTA 1001,Bus,dated_gtfs_membership,2tYSJSKAX45ZXdXge4fde,CTA,CTA 1001,1st Settlement (New Cairo) - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:2teNSAc0dVegVu5GOxcn-,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 1012,Bus,dated_gtfs_membership,2teNSAc0dVegVu5GOxcn-,CTA,CTA 1012,1st Settlement (New Cairo) - Bashtil,20250101,20251231
+gtfs:cta:3WAtjq7S69P9s8WhLOr4f,bus,0,0,0,0,0,0,0,0,65,65,0,True,,65,CTA 1036,Bus,dated_gtfs_membership,3WAtjq7S69P9s8WhLOr4f,CTA,CTA 1036,Abd Al Moneim Riad - Cairo Airport,20250101,20251231
+gtfs:cta:4P_RC_FgHuWtFC8yoCbgz,bus,0,0,0,0,0,0,0,0,59,59,0,True,,59,CTA 1160,Bus,dated_gtfs_membership,4P_RC_FgHuWtFC8yoCbgz,CTA,CTA 1160,Giza Square - Moassasa,20250101,20251231
+gtfs:cta:4xLmOtIrO8HsH5BVeVgIZ,bus,0,0,0,0,0,0,0,0,85,85,0,True,,85,CTA 1137,Bus,dated_gtfs_membership,4xLmOtIrO8HsH5BVeVgIZ,CTA,CTA 1137,3rd Settlement  (New Cairo) - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:58ec_pyCB_Gbm8WqhvAx2,bus,0,0,0,0,0,0,0,0,121,121,0,True,,121,CTA 1033,Bus,dated_gtfs_membership,58ec_pyCB_Gbm8WqhvAx2,CTA,CTA 1033,1st Settlement (New Cairo) - Dawaran Shubra,20250101,20251231
+gtfs:cta:5v34MuGjLYA0AFM7dhCCE,bus,0,0,0,0,0,0,0,0,87,87,0,True,,87,CTA 1045,Bus,dated_gtfs_membership,5v34MuGjLYA0AFM7dhCCE,CTA,CTA 1045,Abbasseya - Moneeb,20250101,20251231
+gtfs:cta:6snbHgT_od7Wcobjy2M68,bus,0,0,0,0,0,0,0,0,34,34,0,True,,34,CTA 1055 (1),Bus,dated_gtfs_membership,6snbHgT_od7Wcobjy2M68,CTA,CTA 1055,New Marg - Ramses,20250101,20251231
+gtfs:cta:7ZNJgilomPVVQdSvyInsq,bus,0,0,0,0,0,0,0,0,40,40,0,True,,40,CTA 1073 (1),Bus,dated_gtfs_membership,7ZNJgilomPVVQdSvyInsq,CTA,CTA 1073,Amr Ibn El Aas - Moassasa,20250101,20251231
+gtfs:cta:8Evj6WpZuMv4pgAH6uHVo,bus,0,0,0,0,0,0,0,0,31,31,0,True,,31,CTA 20 (1),Bus,dated_gtfs_membership,8Evj6WpZuMv4pgAH6uHVo,CTA,CTA 20,Abageyah - Imbaba,20250101,20251231
+gtfs:cta:9QEgiYRqSJG3yn7EsBdHn,bus,0,0,0,0,0,0,0,0,60,60,0,True,,60,CTA 1062,Bus,dated_gtfs_membership,9QEgiYRqSJG3yn7EsBdHn,CTA,CTA 1062,Abd Al Moneim Riad - AUC Bus,20250101,20251231
+gtfs:cta:9j2ux9o5-KraQgcDFxC0H,bus,0,0,0,0,0,0,0,0,63,63,0,True,,63,CTA 212,Bus,dated_gtfs_membership,9j2ux9o5-KraQgcDFxC0H,CTA,CTA 212,Al Qanatir Al Khayriyyah - Attaba,20250101,20251231
+gtfs:cta:9utw1A6O1TUOZSdVJXnIN,bus,0,0,0,0,0,0,0,0,70,70,0,True,,70,CTA 925,Bus,dated_gtfs_membership,9utw1A6O1TUOZSdVJXnIN,CTA,CTA 925,Cairo Airport - Dawaran Shubra,20250101,20251231
+gtfs:cta:9vBFhlX-T17hM_HD2xuxr,bus,0,0,0,0,0,0,0,0,102,102,0,True,,102,CTA 2002,Bus,dated_gtfs_membership,9vBFhlX-T17hM_HD2xuxr,CTA,CTA 2002,Moassasa - Tagneed (Al Remaya),20250101,20251231
+gtfs:cta:A45ex-5A-EQJSEd1EPD_K,bus,0,0,0,0,0,0,0,0,59,59,0,True,,59,CTA 990 (1),Bus,dated_gtfs_membership,A45ex-5A-EQJSEd1EPD_K,CTA,CTA 990,Masaken Ain Shams - Motseian,20250101,20251231
+gtfs:cta:Ad2qtlLVDY6f99l6Ca-O6,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 1004,Bus,dated_gtfs_membership,Ad2qtlLVDY6f99l6Ca-O6,CTA,CTA 1004,Attaba - Isbiko,20250101,20251231
+gtfs:cta:AraWFRXUDKxtJaQwJRzX3,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 16,Bus,dated_gtfs_membership,AraWFRXUDKxtJaQwJRzX3,CTA,CTA 16,Lebanon Square - Masaken Al Wehda,20250101,20251231
+gtfs:cta:AsBiwEEcVj3jrx8lh9jms,bus,0,0,0,0,0,0,0,0,49,49,0,True,,49,CTA 992,Bus,dated_gtfs_membership,AsBiwEEcVj3jrx8lh9jms,CTA,CTA 992,Attaba - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:B31s4JolfJ0z-HLdNoXCR,bus,0,0,0,0,0,0,0,0,66,66,0,True,,66,CTA 1060,Bus,dated_gtfs_membership,B31s4JolfJ0z-HLdNoXCR,CTA,CTA 1060,Abou Wafya - Al Sayeda Nafeesa,20250101,20251231
+gtfs:cta:BTapayFKafajyYHQLI30g,bus,0,0,0,0,0,0,0,0,61,61,0,True,,61,CTA 72,Bus,dated_gtfs_membership,BTapayFKafajyYHQLI30g,CTA,CTA 72,Ahmed Helmy - Saqr Quraish,20250101,20251231
+gtfs:cta:BV6LVVgDgSW-cSt6IkTzS,bus,0,0,0,0,0,0,0,0,83,83,0,True,,83,CTA 1142,Bus,dated_gtfs_membership,BV6LVVgDgSW-cSt6IkTzS,CTA,CTA 1142,Asmarrat - Athar Al Naby,20250101,20251231
+gtfs:cta:Bp6VC-w4hVf07QNNC-TUQ,bus,0,0,0,0,0,0,0,0,96,96,0,True,,96,CTA 820,Bus,dated_gtfs_membership,Bp6VC-w4hVf07QNNC-TUQ,CTA,CTA 820,Al Omraneyya Al Gadida - Ibrahim Bek,20250101,20251231
+gtfs:cta:C6RjvuOaE6Jy7WRZtUxaM,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 208,Bus,dated_gtfs_membership,C6RjvuOaE6Jy7WRZtUxaM,CTA,CTA 208,Abbasseya - Moassasa,20250101,20251231
+gtfs:cta:CA6mMAtKLFlrTaQ4BiGcJ,bus,0,0,0,0,0,0,0,0,72,72,0,True,,72,CTA 810,Bus,dated_gtfs_membership,CA6mMAtKLFlrTaQ4BiGcJ,CTA,CTA 810,Al Omraneyya Al Gadida - Qism El Hadayek,20250101,20251231
+gtfs:cta:CT0zYWqMQPGAbKnQfzLyJ,bus,0,0,0,0,0,0,0,0,44,44,0,True,,44,CTA 1007,Bus,dated_gtfs_membership,CT0zYWqMQPGAbKnQfzLyJ,CTA,CTA 1007,Abd Al Moneim Riad - Masaken Almaza,20250101,20251231
+gtfs:cta:CTA_1,bus,0,0,0,0,0,0,0,0,51,51,0,True,,51,CTA 1,Bus,dated_gtfs_membership,CTA_1,CTA,CTA 1,3rd Settlement  (New Cairo) - New Marg,20250101,20251231
+gtfs:cta:CTA_1005,bus,0,0,0,0,0,0,0,0,86,86,0,True,,86,CTA 1005,Bus,dated_gtfs_membership,CTA_1005,CTA,CTA 1005,Dawaran Shubra - Obour Market,20250101,20251231
+gtfs:cta:CTA_1009,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 1009,Bus,dated_gtfs_membership,CTA_1009,CTA,CTA 1009,Attaba - Masaken Betcho,20250101,20251231
+gtfs:cta:CTA_1010,bus,0,0,0,0,0,0,0,0,40,40,0,True,,40,CTA 1010 (1),Bus,dated_gtfs_membership,CTA_1010,CTA,CTA 1010,1st Settlement (New Cairo) - Attaba,20250101,20251231
+gtfs:cta:CTA_1018,bus,0,0,0,0,0,0,0,0,90,90,0,True,,90,CTA 1018,Bus,dated_gtfs_membership,CTA_1018,CTA,CTA 1018,3rd Settlement  (New Cairo) - Ahmed Helmy,20250101,20251231
+gtfs:cta:CTA_1019,bus,0,0,0,0,0,0,0,0,94,94,0,True,,94,CTA 1019,Bus,dated_gtfs_membership,CTA_1019,CTA,CTA 1019,1st Settlement (New Cairo) - Masaken Zeinhom,20250101,20251231
+gtfs:cta:CTA_1021,bus,0,0,0,0,0,0,0,0,103,103,0,True,,103,CTA 1021,Bus,dated_gtfs_membership,CTA_1021,CTA,CTA 1021,8th District (Nasr City) - Al tabba - Imbaba,20250101,20251231
+gtfs:cta:CTA_1022,bus,0,0,0,0,0,0,0,0,112,112,0,True,,112,CTA 1022,Bus,dated_gtfs_membership,CTA_1022,CTA,CTA 1022,6th District - 6th of October (Al Souq Al Qadeem) - Giza Square,20250101,20251231
+gtfs:cta:CTA_1024,bus,0,0,0,0,0,0,0,0,89,89,0,True,,89,CTA 1024,Bus,dated_gtfs_membership,CTA_1024,CTA,CTA 1024,Ahmed Helmy - Kattameya (Mahmoudeya),20250101,20251231
+gtfs:cta:CTA_1025,bus,0,0,0,0,0,0,0,0,106,106,0,True,,106,CTA 1025,Bus,dated_gtfs_membership,CTA_1025,CTA,CTA 1025,15th of May - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:CTA_1026,bus,0,0,0,0,0,0,0,0,73,73,0,True,,73,CTA 1026,Bus,dated_gtfs_membership,CTA_1026,CTA,CTA 1026,Abd Al Moneim Riad - Hadaba Wosta (Moqattam),20250101,20251231
+gtfs:cta:CTA_103-1094,bus,0,0,0,0,0,0,0,0,35,35,0,True,,35,CTA 1094,Bus,dated_gtfs_membership,CTA_103-1094,CTA,CTA 1094,Attaba - Motseian,20250101,20251231
+gtfs:cta:CTA_1031,bus,0,0,0,0,0,0,0,0,42,42,0,True,,42,CTA 1031 (1),Bus,dated_gtfs_membership,CTA_1031,CTA,CTA 1031,Imbaba - Masaken Betcho,20250101,20251231
+gtfs:cta:CTA_1047,bus,0,0,0,0,0,0,0,0,72,72,0,True,,72,CTA 1047,Bus,dated_gtfs_membership,CTA_1047,CTA,CTA 1047,Abd Al Moneim Riad - Badr (Sheikh Zayed),20250101,20251231
+gtfs:cta:CTA_104S,bus,0,0,0,0,0,0,0,0,30,30,0,True,,30,CTA 104,Bus,dated_gtfs_membership,CTA_104S,CTA,CTA 104,Attaba - Bashtil,20250101,20251231
+gtfs:cta:CTA_1053,bus,0,0,0,0,0,0,0,0,87,87,0,True,,87,CTA 1053,Bus,dated_gtfs_membership,CTA_1053,CTA,CTA 1053,7th District (Nasr City) - Masaken Al Wehda,20250101,20251231
+gtfs:cta:CTA_1063,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 1063,Bus,dated_gtfs_membership,CTA_1063,CTA,CTA 1063,Attaba - Zahraa Ain Shams,20250101,20251231
+gtfs:cta:CTA_1073,bus,0,0,0,0,0,0,0,0,39,39,0,True,,39,CTA 1073 (2),Bus,dated_gtfs_membership,CTA_1073,CTA,CTA 1073,Amr Ibn El Aas - Moassasa,20250101,20251231
+gtfs:cta:CTA_1076,bus,0,0,0,0,0,0,0,0,38,38,0,True,,38,CTA 1076 (1),Bus,dated_gtfs_membership,CTA_1076,CTA,CTA 1076,Attaba - Moassaset Al Zakah,20250101,20251231
+gtfs:cta:CTA_1078,bus,0,0,0,0,0,0,0,0,144,144,0,True,,144,CTA 1078,Bus,dated_gtfs_membership,CTA_1078,CTA,CTA 1078,1st Settlement (New Cairo) - Matbaa,20250101,20251231
+gtfs:cta:CTA_1081,bus,0,0,0,0,0,0,0,0,101,101,0,True,,101,CTA 1081,Bus,dated_gtfs_membership,CTA_1081,CTA,CTA 1081,Abd Al Moneim Riad - Isbiko,20250101,20251231
+gtfs:cta:CTA_1083,bus,0,0,0,0,0,0,0,0,131,131,0,True,,131,CTA 1083,Bus,dated_gtfs_membership,CTA_1083,CTA,CTA 1083,Abd Al Moneim Riad - Obour,20250101,20251231
+gtfs:cta:CTA_1087,bus,0,0,0,0,0,0,0,0,109,109,0,True,,109,CTA 1087,Bus,dated_gtfs_membership,CTA_1087,CTA,CTA 1087,Abou Wafya - Masaken Sheraton,20250101,20251231
+gtfs:cta:CTA_1088,bus,0,0,0,0,0,0,0,0,86,86,0,True,,86,CTA 1088,Bus,dated_gtfs_membership,CTA_1088,CTA,CTA 1088,15th of May - Abbasseya,20250101,20251231
+gtfs:cta:CTA_1097,bus,0,0,0,0,0,0,0,0,94,94,0,True,,94,CTA 1097,Bus,dated_gtfs_membership,CTA_1097,CTA,CTA 1097,7th District (Nasr City) - Lebanon Square,20250101,20251231
+gtfs:cta:CTA_1107,bus,0,0,0,0,0,0,0,0,105,105,0,True,,105,CTA 1107,Bus,dated_gtfs_membership,CTA_1107,CTA,CTA 1107,Imbaba - Kattameya (Mahmoudeya),20250101,20251231
+gtfs:cta:CTA_1108,bus,0,0,0,0,0,0,0,0,86,86,0,True,,86,CTA 1108,Bus,dated_gtfs_membership,CTA_1108,CTA,CTA 1108,Giza Square - Hadaba Wosta (Moqattam),20250101,20251231
+gtfs:cta:CTA_1118,bus,0,0,0,0,0,0,0,0,131,131,0,True,,131,CTA 1118,Bus,dated_gtfs_membership,CTA_1118,CTA,CTA 1118,7th District (Nasr City) - Tagneed (Al Remaya),20250101,20251231
+gtfs:cta:CTA_1123,bus,0,0,0,0,0,0,0,0,58,58,0,True,,58,CTA 1123,Bus,dated_gtfs_membership,CTA_1123,CTA,CTA 1123,Bulaq Al Dakrur - Qism El Hadayek,20250101,20251231
+gtfs:cta:CTA_1128,bus,0,0,0,0,0,0,0,0,110,110,0,True,,110,CTA 1128,Bus,dated_gtfs_membership,CTA_1128,CTA,CTA 1128,Asmarrat - Mazallat,20250101,20251231
+gtfs:cta:CTA_1134,bus,0,0,0,0,0,0,0,0,61,61,0,True,,61,CTA 1134,Bus,dated_gtfs_membership,CTA_1134,CTA,CTA 1134,Abbasseya - Moneeb,20250101,20251231
+gtfs:cta:CTA_1136,bus,0,0,0,0,0,0,0,0,92,92,0,True,,92,CTA 1136,Bus,dated_gtfs_membership,CTA_1136,CTA,CTA 1136,1st Settlement (New Cairo) - Al Zawya Al Hamra,20250101,20251231
+gtfs:cta:CTA_1140,bus,0,0,0,0,0,0,0,0,46,46,0,True,,46,CTA 1140 (1),Bus,dated_gtfs_membership,CTA_1140,CTA,CTA 1140,Imbaba - Moneeb,20250101,20251231
+gtfs:cta:CTA_1144,bus,0,0,0,0,0,0,0,0,77,77,0,True,,77,CTA 1144,Bus,dated_gtfs_membership,CTA_1144,CTA,CTA 1144,Abageyah - Ibrahim Bek,20250101,20251231
+gtfs:cta:CTA_1145,bus,0,0,0,0,0,0,0,0,107,107,0,True,,107,CTA 1145,Bus,dated_gtfs_membership,CTA_1145,CTA,CTA 1145,Mazallat - Tagneed (Al Remaya),20250101,20251231
+gtfs:cta:CTA_1147,bus,0,0,0,0,0,0,0,0,110,110,0,True,,110,CTA 1147,Bus,dated_gtfs_membership,CTA_1147,CTA,CTA 1147,Attaba - Obour,20250101,20251231
+gtfs:cta:CTA_1148,bus,0,0,0,0,0,0,0,0,70,70,0,True,,70,CTA 1148,Bus,dated_gtfs_membership,CTA_1148,CTA,CTA 1148,Abd Al Moneim Riad - Isbiko,20250101,20251231
+gtfs:cta:CTA_1150,bus,0,0,0,0,0,0,0,0,96,96,0,True,,96,CTA 1150,Bus,dated_gtfs_membership,CTA_1150,CTA,CTA 1150,15th of May - Giza Square,20250101,20251231
+gtfs:cta:CTA_1161,bus,0,0,0,0,0,0,0,0,139,139,0,True,,139,CTA 1161,Bus,dated_gtfs_membership,CTA_1161,CTA,CTA 1161,1st Settlement (New Cairo) - Moneeb,20250101,20251231
+gtfs:cta:CTA_1162,bus,0,0,0,0,0,0,0,0,121,121,0,True,,121,CTA 1162,Bus,dated_gtfs_membership,CTA_1162,CTA,CTA 1162,Moneeb - Zahraa Madinet Nasr,20250101,20251231
+gtfs:cta:CTA_130,bus,0,0,0,0,0,0,0,0,48,48,0,True,,48,CTA 130,Bus,dated_gtfs_membership,CTA_130,CTA,CTA 130,Abd Al Moneim Riad - Masaken Helmeyet Al Zaitoun,20250101,20251231
+gtfs:cta:CTA_15,bus,0,0,0,0,0,0,0,0,28,28,0,True,,28,CTA 15,Bus,dated_gtfs_membership,CTA_15,CTA,CTA 15,Abd Al Moneim Riad - Saft Al Laban,20250101,20251231
+gtfs:cta:CTA_2,bus,0,0,0,0,0,0,0,0,29,29,0,True,,29,CTA 2 (1),Bus,dated_gtfs_membership,CTA_2,CTA,CTA 2,AUC Bus - Qism El Hadayek,20250101,20251231
+gtfs:cta:CTA_204,bus,0,0,0,0,0,0,0,0,54,54,0,True,,54,CTA 204,Bus,dated_gtfs_membership,CTA_204,CTA,CTA 204,Abbasseya - Khosous,20250101,20251231
+gtfs:cta:CTA_24T,bus,0,0,0,0,0,0,0,0,48,48,0,True,,48,CTA 24t,Bus,dated_gtfs_membership,CTA_24T,CTA,CTA 24t,7th District (Nasr City) - Darrasa,20250101,20251231
+gtfs:cta:CTA_250,bus,0,0,0,0,0,0,0,0,34,34,0,True,,34,CTA 250,Bus,dated_gtfs_membership,CTA_250,CTA,CTA 250,Attaba - Warraq Al Arab (Cima),20250101,20251231
+gtfs:cta:CTA_26T,bus,0,0,0,0,0,0,0,0,57,57,0,True,,57,CTA 26t,Bus,dated_gtfs_membership,CTA_26T,CTA,CTA 26t,Abbasseya - Amr Ibn El Aas,20250101,20251231
+gtfs:cta:CTA_306,bus,0,0,0,0,0,0,0,0,87,87,0,True,,87,CTA 306,Bus,dated_gtfs_membership,CTA_306,CTA,CTA 306,Amiriya - Giza Square,20250101,20251231
+gtfs:cta:CTA_317,bus,0,0,0,0,0,0,0,0,67,67,0,True,,67,CTA 317,Bus,dated_gtfs_membership,CTA_317,CTA,CTA 317,Al-Salam (10th of Ramadan) - Badr City,20250101,20251231
+gtfs:cta:CTA_318,bus,0,0,0,0,0,0,0,0,13,13,0,True,,13,CTA 318,Bus,dated_gtfs_membership,CTA_318,CTA,CTA 318,Al Nozha Al Gadida (Gesr El Suez Garage) - Cairo Airport,20250101,20251231
+gtfs:cta:CTA_31S,bus,0,0,0,0,0,0,0,0,60,60,0,True,,60,CTA 31s,Bus,dated_gtfs_membership,CTA_31S,CTA,CTA 31s,Al Zawya Al Hamra - Giza Square,20250101,20251231
+gtfs:cta:CTA_321,bus,0,0,0,0,0,0,0,0,23,23,0,True,,23,CTA 321,Bus,dated_gtfs_membership,CTA_321,CTA,CTA 321,Khanka - New Marg,20250101,20251231
+gtfs:cta:CTA_342,bus,0,0,0,0,0,0,0,0,71,71,0,True,,71,CTA 342,Bus,dated_gtfs_membership,CTA_342,CTA,CTA 342,Al Magzar (Mariouteya) - Qalaa,20250101,20251231
+gtfs:cta:CTA_370,bus,0,0,0,0,0,0,0,0,111,111,0,True,,111,CTA 370,Bus,dated_gtfs_membership,CTA_370,CTA,CTA 370,Abbasseya - Badr (Sheikh Zayed),20250101,20251231
+gtfs:cta:CTA_3G,bus,0,0,0,0,0,0,0,0,29,29,0,True,,29,CTA 3g,Bus,dated_gtfs_membership,CTA_3G,CTA,CTA 3g,Darrasa - Koleyet Al Banat - Azhar University,20250101,20251231
+gtfs:cta:CTA_43,bus,0,0,0,0,0,0,0,0,51,51,0,True,,51,CTA 43,Bus,dated_gtfs_membership,CTA_43,CTA,CTA 43,Attaba - Bus Stop 43 (Matareya),20250101,20251231
+gtfs:cta:CTA_44S-1042,bus,0,0,0,0,0,0,0,0,50,50,0,True,,50,CTA 1042,Bus,dated_gtfs_membership,CTA_44S-1042,CTA,CTA 1042,Abd Al Moneim Riad - Zahraa Ain Shams,20250101,20251231
+gtfs:cta:CTA_46,bus,0,0,0,0,0,0,0,0,72,72,0,True,,72,CTA 46,Bus,dated_gtfs_membership,CTA_46,CTA,CTA 46,Masaken Helmeyet Al Zaitoun - Masaken Zeinhom,20250101,20251231
+gtfs:cta:CTA_507,bus,0,0,0,0,0,0,0,0,113,113,0,True,,113,CTA 507,Bus,dated_gtfs_membership,CTA_507,CTA,CTA 507,Giza Square - Masaken Sheraton,20250101,20251231
+gtfs:cta:CTA_530,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 530,Bus,dated_gtfs_membership,CTA_530,CTA,CTA 530,Cairo Airport - Qalyoub,20250101,20251231
+gtfs:cta:CTA_531,bus,0,0,0,0,0,0,0,0,51,51,0,True,,51,CTA 531,Bus,dated_gtfs_membership,CTA_531,CTA,CTA 531,Attaba - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:CTA_532,bus,0,0,0,0,0,0,0,0,52,52,0,True,,52,CTA 532,Bus,dated_gtfs_membership,CTA_532,CTA,CTA 532,Abbasseya - Basateen,20250101,20251231
+gtfs:cta:CTA_568,bus,0,0,0,0,0,0,0,0,33,33,0,True,,33,CTA 568,Bus,dated_gtfs_membership,CTA_568,CTA,CTA 568,Attaba - Lebanon Square,20250101,20251231
+gtfs:cta:CTA_580,bus,0,0,0,0,0,0,0,0,35,35,0,True,,35,CTA 580,Bus,dated_gtfs_membership,CTA_580,CTA,CTA 580,Asmarrat - Manshiyat Nasser,20250101,20251231
+gtfs:cta:CTA_65,bus,0,0,0,0,0,0,0,0,97,97,0,True,,97,CTA 65,Bus,dated_gtfs_membership,CTA_65,CTA,CTA 65,8th District (Nasr City) - Al tabba - Amr Ibn El Aas,20250101,20251231
+gtfs:cta:CTA_67,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 67,Bus,dated_gtfs_membership,CTA_67,CTA,CTA 67,Koleyet Al Banat - Azhar University - Masallah Al Gadeda (Matareyya),20250101,20251231
+gtfs:cta:CTA_69,bus,0,0,0,0,0,0,0,0,85,85,0,True,,85,CTA 69,Bus,dated_gtfs_membership,CTA_69,CTA,CTA 69,1st Settlement (New Cairo) - Attaba,20250101,20251231
+gtfs:cta:CTA_73,bus,0,0,0,0,0,0,0,0,46,46,0,True,,46,CTA 73,Bus,dated_gtfs_membership,CTA_73,CTA,CTA 73,Manshiyat Nasser - Qism El Hadayek,20250101,20251231
+gtfs:cta:CTA_794,bus,0,0,0,0,0,0,0,0,133,133,0,True,,133,CTA 794,Bus,dated_gtfs_membership,CTA_794,CTA,CTA 794,Giza Square - Masaken Sheraton,20250101,20251231
+gtfs:cta:CTA_80,bus,0,0,0,0,0,0,0,0,48,48,0,True,,48,CTA 80,Bus,dated_gtfs_membership,CTA_80,CTA,CTA 80,10th District (Nasr City) - Darrasa,20250101,20251231
+gtfs:cta:CTA_82,bus,0,0,0,0,0,0,0,0,22,22,0,True,,22,CTA 82,Bus,dated_gtfs_membership,CTA_82,CTA,CTA 82,Abd Al Moneim Riad - Masarra,20250101,20251231
+gtfs:cta:CTA_828,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 828,Bus,dated_gtfs_membership,CTA_828,CTA,CTA 828,Abd Al Moneim Riad - Masaken Ain Shams,20250101,20251231
+gtfs:cta:CTA_83,bus,0,0,0,0,0,0,0,0,45,45,0,True,,45,CTA 83 (1),Bus,dated_gtfs_membership,CTA_83,CTA,CTA 83,Amr Ibn El Aas - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:CTA_833,bus,0,0,0,0,0,0,0,0,59,59,0,True,,59,CTA 833,Bus,dated_gtfs_membership,CTA_833,CTA,CTA 833,Mazallat - Motseian,20250101,20251231
+gtfs:cta:CTA_840,bus,0,0,0,0,0,0,0,0,67,67,0,True,,67,CTA 840,Bus,dated_gtfs_membership,CTA_840,CTA,CTA 840,Al Sayeda Nafeesa - Qism El Hadayek,20250101,20251231
+gtfs:cta:CTA_900,bus,0,0,0,0,0,0,0,0,71,71,0,True,,71,CTA 900,Bus,dated_gtfs_membership,CTA_900,CTA,CTA 900,Abd Al Moneim Riad - Tagneed (Al Remaya),20250101,20251231
+gtfs:cta:CTA_910,bus,0,0,0,0,0,0,0,0,91,91,0,True,,91,CTA 910,Bus,dated_gtfs_membership,CTA_910,CTA,CTA 910,Imbaba - Matbaa,20250101,20251231
+gtfs:cta:CTA_912-1048,bus,0,0,0,0,0,0,0,0,100,100,0,True,,100,CTA 1048,Bus,dated_gtfs_membership,CTA_912-1048,CTA,CTA 1048,7th District (Nasr City) - Moneeb,20250101,20251231
+gtfs:cta:CTA_914,bus,0,0,0,0,0,0,0,0,57,57,0,True,,57,CTA 914,Bus,dated_gtfs_membership,CTA_914,CTA,CTA 914,Abbasseya - Dawaran Shubra,20250101,20251231
+gtfs:cta:CTA_915,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 915,Bus,dated_gtfs_membership,CTA_915,CTA,CTA 915,Darrasa - Moassasa,20250101,20251231
+gtfs:cta:CTA_92-1050,bus,0,0,0,0,0,0,0,0,87,87,0,True,,87,CTA 1050,Bus,dated_gtfs_membership,CTA_92-1050,CTA,CTA 1050,Hegaz Square - Imbaba,20250101,20251231
+gtfs:cta:CTA_940S,bus,0,0,0,0,0,0,0,0,93,93,0,True,,93,CTA 940s,Bus,dated_gtfs_membership,CTA_940S,CTA,CTA 940s,Abd Al Moneim Riad - Salam Alexandria,20250101,20251231
+gtfs:cta:CTA_945-1082,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 1082 (1),Bus,dated_gtfs_membership,CTA_945-1082,CTA,CTA 1082,Amr Ibn El Aas - Masaken Ain Shams,20250101,20251231
+gtfs:cta:CTA_970-1051,bus,0,0,0,0,0,0,0,0,76,76,0,True,,76,CTA 1051,Bus,dated_gtfs_membership,CTA_970-1051,CTA,CTA 1051,Cairo Airport - Moassasa,20250101,20251231
+gtfs:cta:CTA_975,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 975,Bus,dated_gtfs_membership,CTA_975,CTA,CTA 975,Hegaz Square - Moassasa,20250101,20251231
+gtfs:cta:CTA_982,bus,0,0,0,0,0,0,0,0,84,84,0,True,,84,CTA 982,Bus,dated_gtfs_membership,CTA_982,CTA,CTA 982,Ahmed Helmy - Hawamdeyya,20250101,20251231
+gtfs:cta:CTA_987,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 987,Bus,dated_gtfs_membership,CTA_987,CTA,CTA 987,Ahmed Helmy - Badrasheen,20250101,20251231
+gtfs:cta:CTA_990,bus,0,0,0,0,0,0,0,0,55,55,0,True,,55,CTA 990 (2),Bus,dated_gtfs_membership,CTA_990,CTA,CTA 990,Masaken Ain Shams - Motseian,20250101,20251231
+gtfs:cta:CTA_99SS,bus,0,0,0,0,0,0,0,0,55,55,0,True,,55,CTA 99ss,Bus,dated_gtfs_membership,CTA_99SS,CTA,CTA 99ss,Al Sayeda Aisha - Imbaba,20250101,20251231
+gtfs:cta:CgY1MncbobepPdQSZZ9dl,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 1143,Bus,dated_gtfs_membership,CgY1MncbobepPdQSZZ9dl,CTA,CTA 1143,Ibrahim Bek - Mamaleek -Manial (Meqyas),20250101,20251231
+gtfs:cta:DC_H6AbB75qp51RmOSCrt,bus,0,0,0,0,0,0,0,0,106,106,0,True,,106,CTA 1130,Bus,dated_gtfs_membership,DC_H6AbB75qp51RmOSCrt,CTA,CTA 1130,1st Settlement (New Cairo) - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:DafSYVkgsDYBZs729kZGD,bus,0,0,0,0,0,0,0,0,105,105,0,True,,105,CTA 1043,Bus,dated_gtfs_membership,DafSYVkgsDYBZs729kZGD,CTA,CTA 1043,Can Can 12th District  (6th of October) - Imbaba,20250101,20251231
+gtfs:cta:DbG-wNqeP6sqp4PmEoB9c,bus,0,0,0,0,0,0,0,0,54,54,0,True,,54,CTA 1068,Bus,dated_gtfs_membership,DbG-wNqeP6sqp4PmEoB9c,CTA,CTA 1068,Abbasseya - Lebanon Square,20250101,20251231
+gtfs:cta:DbgUPH8AHAnBT59Ux_FrC,bus,0,0,0,0,0,0,0,0,63,63,0,True,,63,CTA 1037,Bus,dated_gtfs_membership,DbgUPH8AHAnBT59Ux_FrC,CTA,CTA 1037,Abbasseya - Matbaa,20250101,20251231
+gtfs:cta:DfiU0lrz_ql4vTYVNSlmz,bus,0,0,0,0,0,0,0,0,61,61,0,True,,61,CTA 7,Bus,dated_gtfs_membership,DfiU0lrz_ql4vTYVNSlmz,CTA,CTA 7,Al Omraneyya Al Gadida - Attaba,20250101,20251231
+gtfs:cta:DtLLG0DY2SgylTir-e5kd,bus,0,0,0,0,0,0,0,0,39,39,0,True,,39,CTA 83 (2),Bus,dated_gtfs_membership,DtLLG0DY2SgylTir-e5kd,CTA,CTA 83,Amr Ibn El Aas - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:E5kbHujl_1NdyyZVDIILb,bus,0,0,0,0,0,0,0,0,102,102,0,True,,102,CTA 1126,Bus,dated_gtfs_membership,E5kbHujl_1NdyyZVDIILb,CTA,CTA 1126,Al Toub Al Ramly - Bulaq Al Dakrur,20250101,20251231
+gtfs:cta:EJJbs0wpO3klUlJZZvU3J,bus,0,0,0,0,0,0,0,0,43,43,0,True,,43,CTA 1031 (2),Bus,dated_gtfs_membership,EJJbs0wpO3klUlJZZvU3J,CTA,CTA 1031,Imbaba - Masaken Betcho,20250101,20251231
+gtfs:cta:EN8O17ndwKGdqbV4Vemgm,bus,0,0,0,0,0,0,0,0,80,80,0,True,,80,CTA 916,Bus,dated_gtfs_membership,EN8O17ndwKGdqbV4Vemgm,CTA,CTA 916,Amiriya - Moneeb,20250101,20251231
+gtfs:cta:Eq5DUhwePKrivC_r5EyAz,bus,0,0,0,0,0,0,0,0,53,53,0,True,,53,CTA 99,Bus,dated_gtfs_membership,Eq5DUhwePKrivC_r5EyAz,CTA,CTA 99,Al Sayeda Aisha - Imbaba,20250101,20251231
+gtfs:cta:EvrZ1dQ_nxwknC6nlhifj,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 1104,Bus,dated_gtfs_membership,EvrZ1dQ_nxwknC6nlhifj,CTA,CTA 1104,Ahmed Helmy - Mazlaqan Ain Shams,20250101,20251231
+gtfs:cta:FptsKvc-vW3cBoVWdYDUL,bus,0,0,0,0,0,0,0,0,73,73,0,True,,73,CTA 8s,Bus,dated_gtfs_membership,FptsKvc-vW3cBoVWdYDUL,CTA,CTA 8s,Ahmed Helmy - Akher Tersa,20250101,20251231
+gtfs:cta:Gqw2d9u5JudgWrjkgqYyp,bus,0,0,0,0,0,0,0,0,73,73,0,True,,73,CTA 1023,Bus,dated_gtfs_membership,Gqw2d9u5JudgWrjkgqYyp,CTA,CTA 1023,Ahmed Helmy - Badr City,20250101,20251231
+gtfs:cta:H0VZrZgURbduJqQJM_OjZ,bus,0,0,0,0,0,0,0,0,97,97,0,True,,97,CTA 1020,Bus,dated_gtfs_membership,H0VZrZgURbduJqQJM_OjZ,CTA,CTA 1020,Ahmed Helmy - Badr (Sheikh Zayed),20250101,20251231
+gtfs:cta:HRIoKLqyzSuLF2TLVXtja,bus,0,0,0,0,0,0,0,0,67,67,0,True,,67,CTA 323,Bus,dated_gtfs_membership,HRIoKLqyzSuLF2TLVXtja,CTA,CTA 323,Abd Al Moneim Riad - Al-Salam (10th of Ramadan),20250101,20251231
+gtfs:cta:Hjh1uRXEyzV0t-_S0vjaF,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 922,Bus,dated_gtfs_membership,Hjh1uRXEyzV0t-_S0vjaF,CTA,CTA 922,Abbasseya - Saqr Quraish,20250101,20251231
+gtfs:cta:IRzkagIluHAKgsFxr9c_Z,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 1135,Bus,dated_gtfs_membership,IRzkagIluHAKgsFxr9c_Z,CTA,CTA 1135,Abageyah - Warraq Al Arab (Cima),20250101,20251231
+gtfs:cta:J5A7VH01y0jYe8-oy58XV,bus,0,0,0,0,0,0,0,0,103,103,0,True,,103,CTA 1089,Bus,dated_gtfs_membership,J5A7VH01y0jYe8-oy58XV,CTA,CTA 1089,Ahmed Helmy - Madinat Al Solb  (Al Tibeen),20250101,20251231
+gtfs:cta:JktuaW0f3dvlZcs7mDGGu,bus,0,0,0,0,0,0,0,0,77,77,0,True,,77,CTA 970,Bus,dated_gtfs_membership,JktuaW0f3dvlZcs7mDGGu,CTA,CTA 970,Cairo Airport - Moassasa,20250101,20251231
+gtfs:cta:JlzozxxL918inEWQTu3iJ,bus,0,0,0,0,0,0,0,0,86,86,0,True,,86,CTA 931,Bus,dated_gtfs_membership,JlzozxxL918inEWQTu3iJ,CTA,CTA 931,Al Zawya Al Hamra - Moneeb,20250101,20251231
+gtfs:cta:K9zBV4fj5NavAGCuGFD2i,bus,0,0,0,0,0,0,0,0,108,108,0,True,,108,CTA 1043s,Bus,dated_gtfs_membership,K9zBV4fj5NavAGCuGFD2i,CTA,CTA 1043s,Ahmed Helmy - Can Can 12th District  (6th of October),20250101,20251231
+gtfs:cta:L1rMkXC2KSeHo-lMhLN3w,bus,0,0,0,0,0,0,0,0,111,111,0,True,,111,CTA 730,Bus,dated_gtfs_membership,L1rMkXC2KSeHo-lMhLN3w,CTA,CTA 730,Imbaba - Kattameya (Mahmoudeya),20250101,20251231
+gtfs:cta:LpHLg1FZnH9OcBTFfVwEs,bus,0,0,0,0,0,0,0,0,82,82,0,True,,82,CTA 330,Bus,dated_gtfs_membership,LpHLg1FZnH9OcBTFfVwEs,CTA,CTA 330,Abd Al Moneim Riad - Isbiko,20250101,20251231
+gtfs:cta:M72HU9kmUJZ6FhQHG_GpP,bus,0,0,0,0,0,0,0,0,45,45,0,True,,45,CTA 11,Bus,dated_gtfs_membership,M72HU9kmUJZ6FhQHG_GpP,CTA,CTA 11,Al Sa'a Square - Ibrahim Bek,20250101,20251231
+gtfs:cta:MfH-pfpTAl0OVRoWJgzRH,bus,0,0,0,0,0,0,0,0,40,40,0,True,,40,CTA 24,Bus,dated_gtfs_membership,MfH-pfpTAl0OVRoWJgzRH,CTA,CTA 24,Attaba - Moassasa,20250101,20251231
+gtfs:cta:Ml8Z5Ycxg-taVluDdj9eh,bus,0,0,0,0,0,0,0,0,93,93,0,True,,93,CTA 1028,Bus,dated_gtfs_membership,Ml8Z5Ycxg-taVluDdj9eh,CTA,CTA 1028,Giza Square - Ibrahim Bek,20250101,20251231
+gtfs:cta:N6IzAQa5E4U9mP-CLry9g,bus,0,0,0,0,0,0,0,0,80,80,0,True,,80,CTA 1138,Bus,dated_gtfs_membership,N6IzAQa5E4U9mP-CLry9g,CTA,CTA 1138,Cairo Airport - Mazallat,20250101,20251231
+gtfs:cta:NCUBbHH_QGjf1q-0X1YC-,bus,0,0,0,0,0,0,0,0,63,63,0,True,,63,CTA 1129,Bus,dated_gtfs_membership,NCUBbHH_QGjf1q-0X1YC-,CTA,CTA 1129,Amiriya - Moneeb,20250101,20251231
+gtfs:cta:NSy3ZsEBK5pZrZIyk51VL,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 1011,Bus,dated_gtfs_membership,NSy3ZsEBK5pZrZIyk51VL,CTA,CTA 1011,Kilo 4 & Half - Kolleyet Al Zeraah (Cairo University),20250101,20251231
+gtfs:cta:NsWlr8t2byZcKwm7hf7UI,bus,0,0,0,0,0,0,0,0,32,32,0,True,,32,CTA 917 (1),Bus,dated_gtfs_membership,NsWlr8t2byZcKwm7hf7UI,CTA,CTA 917,Attaba - Qalyoub,20250101,20251231
+gtfs:cta:ORbU8y-2u8NYD8VDwA_c2,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 86,Bus,dated_gtfs_membership,ORbU8y-2u8NYD8VDwA_c2,CTA,CTA 86,Al Sayeda Aisha - Warraq Al Arab (Cima),20250101,20251231
+gtfs:cta:PcRD7pWWkA7PIAqxPtQKe,bus,0,0,0,0,0,0,0,0,53,53,0,True,,53,CTA 8T,Bus,dated_gtfs_membership,PcRD7pWWkA7PIAqxPtQKe,CTA,CTA 8T,Abbasseya - Masarra,20250101,20251231
+gtfs:cta:Plpoxm6EKpqHluA67UbO1,bus,0,0,0,0,0,0,0,0,29,29,0,True,,29,CTA 917 (2),Bus,dated_gtfs_membership,Plpoxm6EKpqHluA67UbO1,CTA,CTA 917,Attaba - Qalyoub,20250101,20251231
+gtfs:cta:PnnpvX60X8WaRSAtq6_q1,bus,0,0,0,0,0,0,0,0,115,115,0,True,,115,CTA 1003,Bus,dated_gtfs_membership,PnnpvX60X8WaRSAtq6_q1,CTA,CTA 1003,Bulaq Al Dakrur - Cairo Airport,20250101,20251231
+gtfs:cta:RNWAMpjdKYvRHnfD_wR27,bus,0,0,0,0,0,0,0,0,45,45,0,True,,45,CTA 124,Bus,dated_gtfs_membership,RNWAMpjdKYvRHnfD_wR27,CTA,CTA 124,Abd Al Moneim Riad - Moneeb,20250101,20251231
+gtfs:cta:RRrzHlEEvrgMUl0VtGTmU,bus,0,0,0,0,0,0,0,0,50,50,0,True,,50,CTA 1010 (2),Bus,dated_gtfs_membership,RRrzHlEEvrgMUl0VtGTmU,CTA,CTA 1010,1st Settlement (New Cairo) - Attaba,20250101,20251231
+gtfs:cta:RpY93UNxhi5boOQu37j_C,bus,0,0,0,0,0,0,0,0,85,85,0,True,,85,CTA 366,Bus,dated_gtfs_membership,RpY93UNxhi5boOQu37j_C,CTA,CTA 366,Ahmed Helmy - Cairo Airport,20250101,20251231
+gtfs:cta:Rq-eMK7w1Ht-mDd-Q_JC8,bus,0,0,0,0,0,0,0,0,81,81,0,True,,81,CTA 1027,Bus,dated_gtfs_membership,Rq-eMK7w1Ht-mDd-Q_JC8,CTA,CTA 1027,Abd Al Moneim Riad - Isbiko,20250101,20251231
+gtfs:cta:S7vV1gLrYMRDA3sRxXeNY,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 888,Bus,dated_gtfs_membership,S7vV1gLrYMRDA3sRxXeNY,CTA,CTA 888,Ahmed Helmy - Moneeb,20250101,20251231
+gtfs:cta:SCvq5Y3ce2b14_12Ytq5U,bus,0,0,0,0,0,0,0,0,102,102,0,True,,102,CTA 1016,Bus,dated_gtfs_membership,SCvq5Y3ce2b14_12Ytq5U,CTA,CTA 1016,Al Shorouq - Dawaran Shubra,20250101,20251231
+gtfs:cta:Tpa0A12goEVH-sdvNU4pa,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 430,Bus,dated_gtfs_membership,Tpa0A12goEVH-sdvNU4pa,CTA,CTA 430,Abbasseya - Matbaa,20250101,20251231
+gtfs:cta:UhZhDEe_pYSBJb1XmUdHn,bus,0,0,0,0,0,0,0,0,18,18,0,True,,18,CTA 1124 (1),Bus,dated_gtfs_membership,UhZhDEe_pYSBJb1XmUdHn,CTA,CTA 1124,AUC Bus - Ring Rd Exit to Khosous,20250101,20251231
+gtfs:cta:UydKv2gM1kSDyx7u4jZIV,bus,0,0,0,0,0,0,0,0,43,43,0,True,,43,CTA 24g,Bus,dated_gtfs_membership,UydKv2gM1kSDyx7u4jZIV,CTA,CTA 24g,7th District (Nasr City) - Darrasa,20250101,20251231
+gtfs:cta:VP-_HJndaq3LK1Y8sWnFm,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 824,Bus,dated_gtfs_membership,VP-_HJndaq3LK1Y8sWnFm,CTA,CTA 824,Abou Wafya - Saqr Quraish,20250101,20251231
+gtfs:cta:Vdn0kVuba4a9LxwlhEGiJ,bus,0,0,0,0,0,0,0,0,48,48,0,True,,48,CTA 967,Bus,dated_gtfs_membership,Vdn0kVuba4a9LxwlhEGiJ,CTA,CTA 967,Attaba - Ibrahim Bek,20250101,20251231
+gtfs:cta:VjYEpD99WGuBFvH5Dw-gV,bus,0,0,0,0,0,0,0,0,70,70,0,True,,70,CTA 1133,Bus,dated_gtfs_membership,VjYEpD99WGuBFvH5Dw-gV,CTA,CTA 1133,Bulaq Al Dakrur - Masaken Al Wehda,20250101,20251231
+gtfs:cta:W4XrYxIpaEVrO-aOQjYMS,bus,0,0,0,0,0,0,0,0,106,106,0,True,,106,CTA 1013,Bus,dated_gtfs_membership,W4XrYxIpaEVrO-aOQjYMS,CTA,CTA 1013,6th District - 6th of October (Al Souq Al Qadeem) - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:XdCl81relei_UyeDojycn,bus,0,0,0,0,0,0,0,0,50,50,0,True,,50,CTA 831,Bus,dated_gtfs_membership,XdCl81relei_UyeDojycn,CTA,CTA 831,Al Zawya Al Hamra - Masaken Zeinhom,20250101,20251231
+gtfs:cta:Y-YHy-wjklAYFa_6LghGz,bus,0,0,0,0,0,0,0,0,101,101,0,True,,101,CTA 2001,Bus,dated_gtfs_membership,Y-YHy-wjklAYFa_6LghGz,CTA,CTA 2001,Abu Al Houl St - Moassasa,20250101,20251231
+gtfs:cta:YFvdbCU6C-OUVsvdiECzT,bus,0,0,0,0,0,0,0,0,88,88,0,True,,88,CTA 1151,Bus,dated_gtfs_membership,YFvdbCU6C-OUVsvdiECzT,CTA,CTA 1151,Abd Al Moneim Riad - Asmarrat,20250101,20251231
+gtfs:cta:YIHTQhZhY68hR2EQjvlF-,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 923,Bus,dated_gtfs_membership,YIHTQhZhY68hR2EQjvlF-,CTA,CTA 923,Basateen - Moneeb,20250101,20251231
+gtfs:cta:YOeG87a61PuMMNWtTAVCS,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 1125,Bus,dated_gtfs_membership,YOeG87a61PuMMNWtTAVCS,CTA,CTA 1125,Abbasseya - Warraq Al Arab (Cima),20250101,20251231
+gtfs:cta:YlvolLQ1uzaw8eiT89HI2,bus,0,0,0,0,0,0,0,0,53,53,0,True,,53,CTA 1101,Bus,dated_gtfs_membership,YlvolLQ1uzaw8eiT89HI2,CTA,CTA 1101,Abbasseya - Warraq Al Arab (Cima),20250101,20251231
+gtfs:cta:Ytv0dFG7V3erHcHr8CQG8,bus,0,0,0,0,0,0,0,0,64,64,0,True,,64,CTA 77,Bus,dated_gtfs_membership,Ytv0dFG7V3erHcHr8CQG8,CTA,CTA 77,Abou Wafya - Basateen,20250101,20251231
+gtfs:cta:ZpjJfGT2XablwK9bPaDxE,bus,0,0,0,0,0,0,0,0,34,34,0,True,,34,CTA 2 (2),Bus,dated_gtfs_membership,ZpjJfGT2XablwK9bPaDxE,CTA,CTA 2,AUC Bus - Qism El Hadayek,20250101,20251231
+gtfs:cta:_MAgxE7pFZU2v4vAiDGuz,bus,0,0,0,0,0,0,0,0,62,62,0,True,,62,CTA 356,Bus,dated_gtfs_membership,_MAgxE7pFZU2v4vAiDGuz,CTA,CTA 356,Abd Al Moneim Riad - Cairo Airport,20250101,20251231
+gtfs:cta:_u0ElwgPPD4gErsOC9Dtq,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 1132,Bus,dated_gtfs_membership,_u0ElwgPPD4gErsOC9Dtq,CTA,CTA 1132,Ahmed Helmy - Matbaa,20250101,20251231
+gtfs:cta:a4gnGzOuEjFFXiOYfTYg9,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 32,Bus,dated_gtfs_membership,a4gnGzOuEjFFXiOYfTYg9,CTA,CTA 32,8th District (Nasr City) - Al tabba - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:aWV3f3TuFNL4Wo6tZP7KU,bus,0,0,0,0,0,0,0,0,73,73,0,True,,73,CTA 1084,Bus,dated_gtfs_membership,aWV3f3TuFNL4Wo6tZP7KU,CTA,CTA 1084,Lebanon Square - Saqr Quraish,20250101,20251231
+gtfs:cta:avm32oXuwPxCT17sZkBf2,bus,0,0,0,0,0,0,0,0,78,78,0,True,,78,CTA 1046,Bus,dated_gtfs_membership,avm32oXuwPxCT17sZkBf2,CTA,CTA 1046,Moneeb - Qism El Hadayek,20250101,20251231
+gtfs:cta:bn1tRMyVcFLKoJ48jSDDC,bus,0,0,0,0,0,0,0,0,42,42,0,True,,42,CTA 173ss,Bus,dated_gtfs_membership,bn1tRMyVcFLKoJ48jSDDC,CTA,CTA 173ss,Ahmed Helmy - Lebanon Square,20250101,20251231
+gtfs:cta:c7dsOrHcVJ5TLsMxuO3XG,bus,0,0,0,0,0,0,0,0,51,51,0,True,,51,CTA 1082 (2),Bus,dated_gtfs_membership,c7dsOrHcVJ5TLsMxuO3XG,CTA,CTA 1082,Amr Ibn El Aas - Masaken Ain Shams,20250101,20251231
+gtfs:cta:c9cUCbuNGMusHnHEIT34g,bus,0,0,0,0,0,0,0,0,35,35,0,True,,35,CTA 166,Bus,dated_gtfs_membership,c9cUCbuNGMusHnHEIT34g,CTA,CTA 166,Attaba - Bulaq Al Dakrur,20250101,20251231
+gtfs:cta:cSajDgx0bM1XDy4LLTYL4,bus,0,0,0,0,0,0,0,0,85,85,0,True,,85,CTA 555,Bus,dated_gtfs_membership,cSajDgx0bM1XDy4LLTYL4,CTA,CTA 555,Koleyet Al Banat - Azhar University - Moneeb,20250101,20251231
+gtfs:cta:c_zrdXjQmBwztXf6Nw7jP,bus,0,0,0,0,0,0,0,0,37,37,0,True,,37,CTA 1140 (2),Bus,dated_gtfs_membership,c_zrdXjQmBwztXf6Nw7jP,CTA,CTA 1140,Imbaba - Moneeb,20250101,20251231
+gtfs:cta:dJf-9v2Gx-4ypC7DPKMUc,bus,0,0,0,0,0,0,0,0,63,63,0,True,,63,CTA 1059,Bus,dated_gtfs_membership,dJf-9v2Gx-4ypC7DPKMUc,CTA,CTA 1059,Amiriya - Masaken Zeinhom,20250101,20251231
+gtfs:cta:dX4GI-MLWfQt63dbt9LNY,bus,0,0,0,0,0,0,0,0,110,110,0,True,,110,CTA 1111,Bus,dated_gtfs_membership,dX4GI-MLWfQt63dbt9LNY,CTA,CTA 1111,3rd Settlement  (New Cairo) - Moassasa,20250101,20251231
+gtfs:cta:dZLGvivIWt6t7VSFtbMB9,bus,0,0,0,0,0,0,0,0,54,54,0,True,,54,CTA 290 (1),Bus,dated_gtfs_membership,dZLGvivIWt6t7VSFtbMB9,CTA,CTA 290,Ahmed Helmy - Amiriya,20250101,20251231
+gtfs:cta:db_dOwMf5RFl45eluXu_7,bus,0,0,0,0,0,0,0,0,64,64,0,True,,64,CTA 235,Bus,dated_gtfs_membership,db_dOwMf5RFl45eluXu_7,CTA,CTA 235,Moassasa - Qalaa,20250101,20251231
+gtfs:cta:deuSL4GElipbqZ1Ys9lLE,bus,0,0,0,0,0,0,0,0,55,55,0,True,,55,CTA 20 (2),Bus,dated_gtfs_membership,deuSL4GElipbqZ1Ys9lLE,CTA,CTA 20,Al Sayeda Aisha - Imbaba,20250101,20251231
+gtfs:cta:dzCVUSS3MpR4QRQ6vLCn5,bus,0,0,0,0,0,0,0,0,108,108,0,True,,108,CTA 1006,Bus,dated_gtfs_membership,dzCVUSS3MpR4QRQ6vLCn5,CTA,CTA 1006,Hadaba Wosta (Moqattam) - Mazallat,20250101,20251231
+gtfs:cta:eMaHcYlisvFxLtiCbDGRM,bus,0,0,0,0,0,0,0,0,52,52,0,True,,52,CTA 38,Bus,dated_gtfs_membership,eMaHcYlisvFxLtiCbDGRM,CTA,CTA 38,Abd Al Moneim Riad - Amiriya,20250101,20251231
+gtfs:cta:eVbAOGbA9hx7lvF6qbJse,bus,0,0,0,0,0,0,0,0,48,48,0,True,,48,CTA 1076 (2),Bus,dated_gtfs_membership,eVbAOGbA9hx7lvF6qbJse,CTA,CTA 1076,Attaba - Moassaset Al Zakah,20250101,20251231
+gtfs:cta:eWiEGCcCP5bsCA6uPr2nY,bus,0,0,0,0,0,0,0,0,68,68,0,True,,68,CTA 573,Bus,dated_gtfs_membership,eWiEGCcCP5bsCA6uPr2nY,CTA,CTA 573,Alf Masnaa - Moneeb,20250101,20251231
+gtfs:cta:ejAVozyP784n-DqXuiW2U,bus,0,0,0,0,0,0,0,0,34,34,0,True,,34,CTA 154,Bus,dated_gtfs_membership,ejAVozyP784n-DqXuiW2U,CTA,CTA 154,Abd Al Moneim Riad - Basateen,20250101,20251231
+gtfs:cta:epRYw8BYwgHH-RcYG5VZR,bus,0,0,0,0,0,0,0,0,95,95,0,True,,95,CTA 1105,Bus,dated_gtfs_membership,epRYw8BYwgHH-RcYG5VZR,CTA,CTA 1105,Al Omraneyya Al Gadida - Qism El Hadayek,20250101,20251231
+gtfs:cta:fPRBf1K3K_qq6lfyMtz0d,bus,0,0,0,0,0,0,0,0,64,64,0,True,,64,CTA 1055 (2),Bus,dated_gtfs_membership,fPRBf1K3K_qq6lfyMtz0d,CTA,CTA 1055,Ahmed Helmy - New Marg,20250101,20251231
+gtfs:cta:fS9OIlGI6L05UA_VqIaSd,bus,0,0,0,0,0,0,0,0,96,96,0,True,,96,CTA 1054,Bus,dated_gtfs_membership,fS9OIlGI6L05UA_VqIaSd,CTA,CTA 1054,Ahmed Helmy - Cairo Airport,20250101,20251231
+gtfs:cta:fuicPDe5V7A7QVMdRss5o,bus,0,0,0,0,0,0,0,0,107,107,0,True,,107,CTA 1103,Bus,dated_gtfs_membership,fuicPDe5V7A7QVMdRss5o,CTA,CTA 1103,1st Settlement (New Cairo) - Moassasa,20250101,20251231
+gtfs:cta:ghUS4XUgfmpDNLCwwFfTq,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 69ss,Bus,dated_gtfs_membership,ghUS4XUgfmpDNLCwwFfTq,CTA,CTA 69ss,8th District (Nasr City) - Al tabba - Attaba,20250101,20251231
+gtfs:cta:h7v0GKemY5eE-eh4q1KCJ,bus,0,0,0,0,0,0,0,0,74,74,0,True,,74,CTA 1121,Bus,dated_gtfs_membership,h7v0GKemY5eE-eh4q1KCJ,CTA,CTA 1121,Abd Al Moneim Riad - Al Nozha Al Gadida (Gesr El Suez Garage),20250101,20251231
+gtfs:cta:hRA5S5Z-BPCDxu2DCpfVS,bus,0,0,0,0,0,0,0,0,46,46,0,True,,46,CTA 505 (1),Bus,dated_gtfs_membership,hRA5S5Z-BPCDxu2DCpfVS,CTA,CTA 505,AUC Bus - New Marg,20250101,20251231
+gtfs:cta:hWB-y-hCqfdmkq-zh_JuY,bus,0,0,0,0,0,0,0,0,95,95,0,True,,95,CTA 1034,Bus,dated_gtfs_membership,hWB-y-hCqfdmkq-zh_JuY,CTA,CTA 1034,Kattameya (Mahmoudeya) - Matbaa,20250101,20251231
+gtfs:cta:hzSgTxcnjIdeldzq3BHu1,bus,0,0,0,0,0,0,0,0,56,56,0,True,,56,CTA 1069,Bus,dated_gtfs_membership,hzSgTxcnjIdeldzq3BHu1,CTA,CTA 1069,Attaba - Moneeb,20250101,20251231
+gtfs:cta:iSJquE4a-hnmErov1zOQm,bus,0,0,0,0,0,0,0,0,66,66,0,True,,66,CTA 91,Bus,dated_gtfs_membership,iSJquE4a-hnmErov1zOQm,CTA,CTA 91,Bulaq Al Dakrur - Qism El Hadayek,20250101,20251231
+gtfs:cta:ijoblexYmIYN_Bo_iD_Wg,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 1072,Bus,dated_gtfs_membership,ijoblexYmIYN_Bo_iD_Wg,CTA,CTA 1072,Abageyah - Masaken Al Wehda,20250101,20251231
+gtfs:cta:jIXHYKt1q-bq46OpP9z9c,bus,0,0,0,0,0,0,0,0,99,99,0,True,,99,CTA 132,Bus,dated_gtfs_membership,jIXHYKt1q-bq46OpP9z9c,CTA,CTA 132,1st Settlement (New Cairo) - Abd Al Moneim Riad,20250101,20251231
+gtfs:cta:kBtm-qZ0NnQ1idoAL_yfA,bus,0,0,0,0,0,0,0,0,58,58,0,True,,58,CTA 1117,Bus,dated_gtfs_membership,kBtm-qZ0NnQ1idoAL_yfA,CTA,CTA 1117,Darrasa - Imbaba,20250101,20251231
+gtfs:cta:ktpntHMzg1dBhqPWG7ifu,bus,0,0,0,0,0,0,0,0,105,105,0,True,,105,CTA 1002,Bus,dated_gtfs_membership,ktpntHMzg1dBhqPWG7ifu,CTA,CTA 1002,Masaken Ain Shams - Matbaa,20250101,20251231
+gtfs:cta:ky6MXHGj0HKPAoqxgFyyp,bus,0,0,0,0,0,0,0,0,110,110,0,True,,110,CTA 1065,Bus,dated_gtfs_membership,ky6MXHGj0HKPAoqxgFyyp,CTA,CTA 1065,7th District (Nasr City) - Lebanon Square,20250101,20251231
+gtfs:cta:lXdhO5SFzPueut3URDvPn,bus,0,0,0,0,0,0,0,0,94,94,0,True,,94,CTA 1106,Bus,dated_gtfs_membership,lXdhO5SFzPueut3URDvPn,CTA,CTA 1106,Abbasseya - Hadaba Wosta (Moqattam),20250101,20251231
+gtfs:cta:ldy3O2UlQPWYA4Jj8vJgN,bus,0,0,0,0,0,0,0,0,45,45,0,True,,45,CTA 160,Bus,dated_gtfs_membership,ldy3O2UlQPWYA4Jj8vJgN,CTA,CTA 160,Abd Al Moneim Riad - Saqr Quraish,20250101,20251231
+gtfs:cta:lnb3vDxVc9ZLbejDbwGIm,bus,0,0,0,0,0,0,0,0,58,58,0,True,,58,CTA 724,Bus,dated_gtfs_membership,lnb3vDxVc9ZLbejDbwGIm,CTA,CTA 724,Abd Al Moneim Riad - Khosous,20250101,20251231
+gtfs:cta:lvMyRSGX-pAwdUcOqYZqG,bus,0,0,0,0,0,0,0,0,101,101,0,True,,101,CTA 995,Bus,dated_gtfs_membership,lvMyRSGX-pAwdUcOqYZqG,CTA,CTA 995,8th District (Nasr City) - Al tabba - Athar Al Naby,20250101,20251231
+gtfs:cta:mACiG8_tUrwcPtvZXP8Od,bus,0,0,0,0,0,0,0,0,65,65,0,True,,65,CTA 134,Bus,dated_gtfs_membership,mACiG8_tUrwcPtvZXP8Od,CTA,CTA 134,Amr Ibn El Aas - Mazallat,20250101,20251231
+gtfs:cta:mFhgyri40omCemrCH5KSb,bus,0,0,0,0,0,0,0,0,57,57,0,True,,57,CTA 1124 (2),Bus,dated_gtfs_membership,mFhgyri40omCemrCH5KSb,CTA,CTA 1124,AUC Bus - New Marg,20250101,20251231
+gtfs:cta:mNGL6lCQQ9K06QNEu7j30,bus,0,0,0,0,0,0,0,0,92,92,0,True,,92,CTA 1057,Bus,dated_gtfs_membership,mNGL6lCQQ9K06QNEu7j30,CTA,CTA 1057,Badr City - Hadaek EL Kobba,20250101,20251231
+gtfs:cta:mNM0sR-uI_A_mqV5u7U0n,bus,0,0,0,0,0,0,0,0,57,57,0,True,,57,CTA 1090,Bus,dated_gtfs_membership,mNM0sR-uI_A_mqV5u7U0n,CTA,CTA 1090,Abageyah - Amiriya,20250101,20251231
+gtfs:cta:mNmLsNHPMlBfFhZRjrgK2,bus,0,0,0,0,0,0,0,0,104,104,0,True,,104,CTA 1029,Bus,dated_gtfs_membership,mNmLsNHPMlBfFhZRjrgK2,CTA,CTA 1029,1st Settlement (New Cairo) - Imbaba,20250101,20251231
+gtfs:cta:mQ36caejcbeqdwPrBveqE,bus,0,0,0,0,0,0,0,0,125,125,0,True,,125,CTA 1017,Bus,dated_gtfs_membership,mQ36caejcbeqdwPrBveqE,CTA,CTA 1017,6th District - 6th of October (Al Souq Al Qadeem) - Moassasa,20250101,20251231
+gtfs:cta:n4ilqcRQ9yJVFWs-xSz-D,bus,0,0,0,0,0,0,0,0,52,52,0,True,,52,CTA 953,Bus,dated_gtfs_membership,n4ilqcRQ9yJVFWs-xSz-D,CTA,CTA 953,Abd Al Moneim Riad - Al Qanatir Al Khayriyyah,20250101,20251231
+gtfs:cta:r2vpERz_TL7ahX5F7dvh9,bus,0,0,0,0,0,0,0,0,55,55,0,True,,55,CTA 609,Bus,dated_gtfs_membership,r2vpERz_TL7ahX5F7dvh9,CTA,CTA 609,Al Warraq - Qalaa,20250101,20251231
+gtfs:cta:r_aM8g8hbeCg_QnsOQXZh,bus,0,0,0,0,0,0,0,0,97,97,0,True,,97,CTA 1071,Bus,dated_gtfs_membership,r_aM8g8hbeCg_QnsOQXZh,CTA,CTA 1071,Al Magzar (Mariouteya) - Masaken Al Wehda,20250101,20251231
+gtfs:cta:rkJxL56Q3OKc76Ff6Pg8s,bus,0,0,0,0,0,0,0,0,63,63,0,True,,63,CTA 80s,Bus,dated_gtfs_membership,rkJxL56Q3OKc76Ff6Pg8s,CTA,CTA 80s,10th District (Nasr City) - Darrasa,20250101,20251231
+gtfs:cta:rumnfrVLyA8ZA3JpTI5Ef,bus,0,0,0,0,0,0,0,0,78,78,0,True,,78,CTA 203,Bus,dated_gtfs_membership,rumnfrVLyA8ZA3JpTI5Ef,CTA,CTA 203,Bulaq Al Dakrur - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:ryPRB8CSZ4RJjvfbdXDC1,bus,0,0,0,0,0,0,0,0,103,103,0,True,,103,CTA 1070,Bus,dated_gtfs_membership,ryPRB8CSZ4RJjvfbdXDC1,CTA,CTA 1070,8th District (Nasr City) - Al tabba - Moneeb,20250101,20251231
+gtfs:cta:s2yaV54cOOS0xeyQpkTZl,bus,0,0,0,0,0,0,0,0,121,121,0,True,,121,CTA 1064,Bus,dated_gtfs_membership,s2yaV54cOOS0xeyQpkTZl,CTA,CTA 1064,3rd Settlement  (New Cairo) - Attaba,20250101,20251231
+gtfs:cta:su06bTr5aMUAnkdk3YTAJ,bus,0,0,0,0,0,0,0,0,21,21,0,True,,21,CTA 505 (2),Bus,dated_gtfs_membership,su06bTr5aMUAnkdk3YTAJ,CTA,CTA 505,AUC Bus - Ring Rd Exit to Khosous,20250101,20251231
+gtfs:cta:t-VkUnvixIVORTzsevcAZ,bus,0,0,0,0,0,0,0,0,43,43,0,True,,43,CTA 814,Bus,dated_gtfs_membership,t-VkUnvixIVORTzsevcAZ,CTA,CTA 814,Amr Ibn El Aas - Bulaq Al Dakrur,20250101,20251231
+gtfs:cta:u02rskAm9s9jHxaOs9NhQ,bus,0,0,0,0,0,0,0,0,61,61,0,True,,61,CTA 59,Bus,dated_gtfs_membership,u02rskAm9s9jHxaOs9NhQ,CTA,CTA 59,8th District (Nasr City) - Al tabba - Ahmed Helmy,20250101,20251231
+gtfs:cta:uPQepJdL4bjoI0R7J9XKz,bus,0,0,0,0,0,0,0,0,49,49,0,True,,49,CTA 96,Bus,dated_gtfs_membership,uPQepJdL4bjoI0R7J9XKz,CTA,CTA 96,Athar Al Naby - Bulaq Al Dakrur,20250101,20251231
+gtfs:cta:utymBvr8ZF897oTW9pDue,bus,0,0,0,0,0,0,0,0,50,50,0,True,,50,CTA 28,Bus,dated_gtfs_membership,utymBvr8ZF897oTW9pDue,CTA,CTA 28,Abd Al Moneim Riad - Om Bayoumi (Mintay),20250101,20251231
+gtfs:cta:vIZc_NqGmEsfVnt_8xfJk,bus,0,0,0,0,0,0,0,0,51,51,0,True,,51,CTA 354,Bus,dated_gtfs_membership,vIZc_NqGmEsfVnt_8xfJk,CTA,CTA 354,Al Nozha Al Gadida (Gesr El Suez Garage) - AUC Bus,20250101,20251231
+gtfs:cta:vLtVl__J6Y88JxSMUbq9e,bus,0,0,0,0,0,0,0,0,79,79,0,True,,79,CTA 1030,Bus,dated_gtfs_membership,vLtVl__J6Y88JxSMUbq9e,CTA,CTA 1030,Isbiko - Moassasa,20250101,20251231
+gtfs:cta:vffeFh9VQdtrf4m7w-fNP,bus,0,0,0,0,0,0,0,0,41,41,0,True,,41,CTA 24s,Bus,dated_gtfs_membership,vffeFh9VQdtrf4m7w-fNP,CTA,CTA 24s,Abd Al Moneim Riad - Ibrahim Bek,20250101,20251231
+gtfs:cta:vvE6l7VzFeki_7IJpH25B,bus,0,0,0,0,0,0,0,0,49,49,0,True,,49,CTA 41,Bus,dated_gtfs_membership,vvE6l7VzFeki_7IJpH25B,CTA,CTA 41,Attaba - Masaken Othman (Ezbet El Nakhl),20250101,20251231
+gtfs:cta:vzaclNhp7UH-JW9CUKVZf,bus,0,0,0,0,0,0,0,0,69,69,0,True,,69,CTA 815,Bus,dated_gtfs_membership,vzaclNhp7UH-JW9CUKVZf,CTA,CTA 815,Bashtil - Darrasa,20250101,20251231
+gtfs:cta:wTMLwyykgGKLFW3yYaNnx,bus,0,0,0,0,0,0,0,0,75,75,0,True,,75,CTA 1008,Bus,dated_gtfs_membership,wTMLwyykgGKLFW3yYaNnx,CTA,CTA 1008,Masaken Al Wehda - Saqr Quraish,20250101,20251231
+gtfs:cta:wYawpUlAxZrHlVxizOLid,bus,0,0,0,0,0,0,0,0,57,57,0,True,,57,CTA 1109,Bus,dated_gtfs_membership,wYawpUlAxZrHlVxizOLid,CTA,CTA 1109,Al Sayeda Aisha - Jazirat Mohamed,20250101,20251231
+gtfs:cta:whPhZJOh0ITe1RuUOEZX2,bus,0,0,0,0,0,0,0,0,52,52,0,True,,52,CTA 186,Bus,dated_gtfs_membership,whPhZJOh0ITe1RuUOEZX2,CTA,CTA 186,Bulaq Al Dakrur - Darrasa,20250101,20251231
+gtfs:cta:wjw5IKW5tGSh5Qf2OIk5Y,bus,0,0,0,0,0,0,0,0,102,102,0,True,,102,CTA 1032,Bus,dated_gtfs_membership,wjw5IKW5tGSh5Qf2OIk5Y,CTA,CTA 1032,Moassasa - Obour,20250101,20251231
+gtfs:cta:wz-ZLxXwobCpZlLGOs-nJ,bus,0,0,0,0,0,0,0,0,98,98,0,True,,98,CTA 1085,Bus,dated_gtfs_membership,wz-ZLxXwobCpZlLGOs-nJ,CTA,CTA 1085,Bulaq Al Dakrur - Hadaba Wosta (Moqattam),20250101,20251231
+gtfs:cta:xniqp9cSgkWVk0k63CbZl,bus,0,0,0,0,0,0,0,0,54,54,0,True,,54,CTA 1146,Bus,dated_gtfs_membership,xniqp9cSgkWVk0k63CbZl,CTA,CTA 1146,Ibrahim Bek - Masaken Sheraton,20250101,20251231
+gtfs:cta:yCzCB9uoQWDH4YDGoPa9W,bus,0,0,0,0,0,0,0,0,71,71,0,True,,71,CTA 1122,Bus,dated_gtfs_membership,yCzCB9uoQWDH4YDGoPa9W,CTA,CTA 1122,3rd Settlement  (New Cairo) - New Marg,20250101,20251231
+gtfs:cta:yViPvJ7FZshnCp-M3BzAp,bus,0,0,0,0,0,0,0,0,98,98,0,True,,98,CTA 1056,Bus,dated_gtfs_membership,yViPvJ7FZshnCp-M3BzAp,CTA,CTA 1056,Abd Al Moneim Riad - Al Shorouq,20250101,20251231
+gtfs:cta:zhdTDeTPdK8yAT1I8NTLw,bus,0,0,0,0,0,0,0,0,44,44,0,True,,44,CTA 290 (2),Bus,dated_gtfs_membership,zhdTDeTPdK8yAT1I8NTLw,CTA,CTA 290,Ahmed Helmy - Masallah Al Gadeda (Matareyya),20250101,20251231
+monorail:name:minimetro,monorail,2,0,4,0,4,0,0,4,4,4,0,True,,4,MiniMetro,Monorail,eligible_snapshot_membership,,,,,,
+monorail:name:خط مونوريل شرق النيل,monorail,2,0,44,0,44,0,0,44,44,15,29,True,,15,East Nile Monorail,Monorail,eligible_snapshot_membership,,,,,,

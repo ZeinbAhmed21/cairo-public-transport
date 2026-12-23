@@ -22,6 +22,8 @@
 | Interchanges preserved | blocking | PASS | 0 |
 | Original line evidence traceable | blocking | PASS | 0 |
 | Published station provenance | blocking | PASS | 0 |
+| Record-level cleaning trace | blocking | PASS | 0 |
+| Raw source counts reconcile | blocking | PASS | 0 |
 | Prepared records reconcile | blocking | PASS | 0 |
 | Exclusion reasons retained | blocking | PASS | 0 |
 | Accepted distance bound | blocking | PASS | 0 |
@@ -32,7 +34,8 @@
 | Source entities reconcile | blocking | PASS | 0 |
 | Valid date formats | blocking | PASS | 0 |
 | Precision vocabulary | blocking | PASS | 0 |
-| Partial dates stay partial | blocking | PASS | 0 |
+| Partial date components | blocking | PASS | 0 |
+| Station opening evidence | blocking | PASS | 0 |
 | Missing and invalid dates distinguishable | blocking | PASS | 0 |
 | Invalid dates logged | blocking | PASS | 0 |
 | Analytical bridge reconciles | blocking | PASS | 0 |
@@ -47,8 +50,10 @@
 | TfC GTFS membership | blocking | PASS | 0 |
 | TfC project stop crosswalk | blocking | PASS | 0 |
 | TfC project route links | blocking | PASS | 0 |
+| Published TfC stop identities | blocking | PASS | 0 |
+| Published TfC bus memberships | blocking | PASS | 0 |
 | OSM Bus 990 coverage | warning | WARNING | 1 |
 | Pending matching evidence | warning | WARNING | 143 |
-| Operating status coverage | warning | WARNING | 498 |
+| Operating status coverage | warning | WARNING | 2739 |
 
 See [validation_results.csv](validation_results.csv) for evidence IDs and recommended handling. Warnings preserve source limitations. Blocking failures stop publication.

@@ -1,0 +1,5 @@
+﻿source,raw_unit,raw_rows,collection_scope_exclusions,invalid_rows,publication_scope_exclusions,route_metadata_rows,retained_source_rows,published_stations
+GeoNames,gazetteer rows,35030,34961,0,41,0,28,28
+OSM,features and route relations,4088,0,0,3480,13,595,493
+Wikipedia,station–line rows,89,0,0,0,0,89,84
+TfC GTFS,stop-time rows,44743,27204,0,0,0,17539,2252

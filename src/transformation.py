@@ -3,9 +3,10 @@ from collections import Counter
 
 import pandas as pd
 
-from .bus_gtfs import build as build_bus_gtfs
+from .bus_gtfs import build as build_bus_gtfs, network_inputs
 from .cairo_conventions import CONFIG, CSV_ENCODING, PROJECT_ROOT
-from .dates import PAIR, transform_dates
+from .dates import PAIR, station_openings, transform_dates
+from .publication_audit import cleaning_trace, source_accounting
 
 SETTINGS = CONFIG["publication"]
 INPUT = PROJECT_ROOT / SETTINGS["handover_dir"]
@@ -40,12 +41,37 @@ def make_network(folder=INPUT):
     stations["transport_mode"] = stations.mode_evidence.map(station_mode)
     stations["named"] = stations.name_ar.ne("") | stations.name_en.ne("")
     stations["operational_confirmed"] = stations.operational_confirmed.eq("True")
-    lines = csv(folder / "lines.csv", numeric=("station_count", "osm_relations"))
+    counts = ("station_count", "osm_relations", "wikipedia_evidence_rows", "osm_evidence_rows",
+              "wikipedia_unique_entities", "osm_unique_entities", "both", "wikipedia_only",
+              "osm_only", "integrated_unique_entities", "eligible_stations", "excluded_stations")
+    lines = csv(folder / "lines.csv", numeric=counts)
     lines["line_name"] = lines.line_id.map(LINE_NAMES).fillna(lines.line_id)
     lines["transport_mode"] = lines["mode"].map(MODE_NAMES).fillna(lines["mode"])
     lines["coverage_status"] = "eligible_snapshot_membership"
     links = csv(folder / "station_lines.csv", numeric=("source_count", "evidence_rows"))
-    evidence, dates, rejected, conflicts = transform_dates(csv(folder / "station_line_evidence.csv"))
+    trace = csv(folder / "station_source_crosswalk.csv", numeric=("source_lat", "source_lon"))
+    raw_evidence = csv(folder / "station_line_evidence.csv")
+    feed, gtfs_exclusions = build_bus_gtfs(stations)
+    stations, bus_lines, bus_links, bus_evidence, bus_trace = network_inputs(stations, feed)
+    bus_lines = bus_lines.assign(
+        **dict.fromkeys(counts[1:], 0), transformation_eligible="True", exclusion_reason="",
+    )
+    bus_lines["eligible_stations"] = bus_lines.station_count
+    bus_lines["integrated_unique_entities"] = bus_lines.station_count
+    feed_fields = ["gtfs_route_id", "agency_id", "route_short_name", "route_long_name", "feed_start_date", "feed_end_date"]
+    lines = pd.concat([lines.assign(**dict.fromkeys(feed_fields, "")), bus_lines[[*lines.columns, *feed_fields]]],
+                      ignore_index=True)
+    links = pd.concat([links, bus_links], ignore_index=True)
+    trace = pd.concat([trace, bus_trace.reindex(columns=trace.columns, fill_value="")], ignore_index=True)
+    witnesses = {"gtfs_stop_id": "", "gtfs_route_id": "", "gtfs_trip_id": "",
+                 "stop_sequence": pd.NA, "trip_count": pd.NA, "stop_time_count": pd.NA}
+    raw_evidence = pd.concat([raw_evidence, bus_evidence], ignore_index=True)
+    for column, empty in witnesses.items():
+        raw_evidence[column] = (raw_evidence[column].fillna(empty) if isinstance(empty, str)
+                                else raw_evidence[column].astype("Int64"))
+    raw_evidence["opening_date_raw"] = raw_evidence.opening_date_raw.fillna("")
+    evidence, dates, rejected, conflicts = transform_dates(raw_evidence)
+    stations = stations.merge(station_openings(stations[["station_id"]], dates), on="station_id", validate="one_to_one")
     line_counts = links.groupby("station_id").line_id.nunique()
     stations["eligible_line_count"] = stations.station_id.map(line_counts).fillna(0).astype(int)
     stations["interchange_flag"] = stations.eligible_line_count.gt(1)
@@ -62,8 +88,7 @@ def make_network(folder=INPUT):
                          line_names=("line_name", joined_text), membership_sources=("sources", joined_text))
                     .merge(stations[["station_id", "name_ar", "name_en", "sources"]], on="station_id",
                            validate="one_to_one"))
-    trace = csv(folder / "station_source_crosswalk.csv").merge(
-        stations[["station_id", "transport_mode"]], on="station_id", how="left", validate="many_to_one")
+    trace = trace.merge(stations[["station_id", "transport_mode"]], on="station_id", how="left", validate="many_to_one")
     tables = {
         "stations.csv": stations.sort_values("station_id").reset_index(drop=True),
         "lines.csv": lines.sort_values("line_id").reset_index(drop=True),
@@ -73,7 +98,7 @@ def make_network(folder=INPUT):
         "interchange_stations.csv": interchanges.sort_values("station_id").reset_index(drop=True),
         "station_line_analytics.csv": analytics.sort_values(PAIR).reset_index(drop=True),
     }
-    return tables, rejected, conflicts
+    return tables | feed, rejected, conflicts, gtfs_exclusions
 
 
 def make_summaries(tables, folder=INPUT, reports=REPORTS):
@@ -100,7 +125,8 @@ def make_summaries(tables, folder=INPUT, reports=REPORTS):
         date_rows.extend((label, str(key), int(count)) for key,count in values.value_counts().sort_index().items())
     date_rows.extend([("range", "earliest_year", int(years.min()) if not years.empty else None),
                       ("range", "latest_year", int(years.max()) if not years.empty else None)])
-    coverage = [("number_of_sources", str(i), int(stations.source_count.eq(i).sum())) for i in (1, 2, 3)]
+    coverage = [("number_of_sources", str(i), int(stations.source_count.eq(i).sum()))
+                for i in range(1, int(stations.source_count.max()) + 1)]
     coverage += [("source", key, int(value)) for key,value in trace.groupby("source").station_id.nunique().items()]
     coverage += [("match_coverage", "multi_source", int(stations.source_count.gt(1).sum())),
                  ("match_coverage", "single_source", int(stations.source_count.eq(1).sum()))]
@@ -138,29 +164,35 @@ def make_summaries(tables, folder=INPUT, reports=REPORTS):
 
 
 def build(folder=INPUT, reports=REPORTS):
-    tables, invalid, conflicts = make_network(folder)
-    return tables | make_summaries(tables, folder, reports) | build_bus_gtfs(tables["stations.csv"]), invalid, conflicts
+    tables, invalid, conflicts, gtfs_exclusions = make_network(folder)
+    tables["station_cleaning_trace.csv"] = cleaning_trace(tables)
+    tables["source_record_accounting.csv"] = source_accounting(tables, gtfs_exclusions)
+    return tables | make_summaries(tables, folder, reports), invalid, conflicts, gtfs_exclusions
 
 
 def write_date_report(tables, rejected, conflicts, reports=REPORTS):
     evidence = tables["station_line_evidence.csv"]
     resolved = tables["station_line_analytics.csv"]
+    station_dates = tables["stations.csv"]
     def counts(rows):
         return ", ".join(f"{k} {v}" for k,v in sorted(Counter(rows).items()))
     examples = (evidence.loc[evidence.date_parse_status.eq("parsed")].drop_duplicates("date_precision")
                 [["opening_date_raw", "opening_date", "date_precision", "date_source_record_id"]])
     text = (
         "# Opening-date processing\n\n"
-        "Calendar dates are preserved as YYYY, YYYY-MM or YYYY-MM-DD. Missing components are null. "
-        "The original text and source IDs remain in the evidence table. UTC is used for actual runtime and retrieval "
-        "timestamps, not for calendar dates.\n\n"
+        "All known opening dates use YYYY-MM-DD. The first day or month is a placeholder when only a month or "
+        "year is known. Precision and separate nullable components describe the original granularity. "
+        "Opening dates are calendar values. Execution and known retrieval timestamps use UTC.\n\n"
         f"- Source membership evidence: {len(evidence)} rows ({counts(evidence.date_parse_status)}).\n"
         f"- Evidence precision: {counts(evidence.date_precision)}.\n"
         f"- Station–line date outputs: {len(resolved)} ({counts(resolved.date_parse_status)}).\n"
+        f"- Station date outputs: {len(station_dates)} ({counts(station_dates.date_parse_status)}).\n"
         f"- Invalid evidence rows: {len(rejected)}. Conflicting evidence rows: {len(conflicts)} "
         f"across {len(conflicts[PAIR].drop_duplicates())} station–line keys.\n\n"
         "Compatible evidence uses the most precise observation, then configured source priority. Contradictory "
-        "year, month or day components are held at the station–line key. A station can have independent dates on different lines.\n\n"
+        "year, month or day components are held at the station–line key. The station table selects the earliest "
+        "supported station–line opening and retains the line and source record. Feed validity dates describe the "
+        "GTFS snapshot and do not provide station opening evidence.\n\n"
         "## Parsed examples\n\n| Raw | Normalized | Precision | Record |\n| --- | --- | --- | --- |\n"
     )
     text += "".join("| " + " | ".join(map(str, row)) + " |\n" for row in examples.itertuples(index=False, name=None))

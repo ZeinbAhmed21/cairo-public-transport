@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import pandas as pd
 
 from .cairo_conventions import CSV_ENCODING, PROJECT_ROOT
+from .publication_audit import SOURCE_KEYS
 from .transformation import REPORTS, SETTINGS, build, write_date_report
 from .validation import inspect, write_reports
 from .visualization import figures
@@ -30,6 +31,9 @@ KEYS = {
     "gtfs_stop_routes.csv": ("gtfs_route_id", "gtfs_stop_id"),
     "project_stop_candidates.csv": ("station_id", "gtfs_stop_id"),
     "project_stop_routes.csv": ("station_id", "gtfs_route_id"),
+    "network_stop_crosswalk.csv": ("gtfs_stop_id",),
+    "station_cleaning_trace.csv": (*SOURCE_KEYS, "step", "field", "rule"),
+    "source_record_accounting.csv": ("source",),
 }
 NOTES = {
     "station_id": "Stable integrated station identifier",
@@ -37,7 +41,8 @@ NOTES = {
     "source_record_id": "Original source's record identifier",
     "source_line": "Original normalized source membership; blank when no line evidence exists",
     "operational_status": "Explicit lifecycle evidence or unknown",
-    "opening_date": "Calendar date text at year, month or day precision; no placeholder components",
+    "opening_date": "ISO calendar date with day/month placeholders when required by the precision",
+    "opening_date_line_id": "Line supplying the earliest evidenced station opening",
     "opening_date_raw": "Opening date text preserved from the source",
     "date_precision": "Granularity actually supported by source evidence",
     "date_parse_status": "Parse or conflict decision at the table's grain",
@@ -74,7 +79,9 @@ NOTES = {
     "gtfs_trip_id": "Witness trip in the GTFS stop_times table for this stop and route",
     "stop_sequence": "Stop sequence on the witness trip in the GTFS feed",
     "trip_count": "Number of distinct GTFS trips supporting this stop and route",
+    "stop_time_count": "Number of eligible raw GTFS stop-time rows grouped into this stop and route",
     "link_status": "An exact-name candidate is linked only when unique in both directions",
+    "identity_status": "Whether a TfC stop kept a feed-only identity or reused an existing station ID",
 }
 DICTIONARY = ["table_name","column_name","data_type","description","unit","nullable","allowed_values",
               "key_type","references","source","transformation_rule","example_value"]
@@ -94,6 +101,7 @@ def make_dictionary(tables):
                   or column.startswith(("latitude_","longitude_")) else "%" if column.endswith("_pct") else
                   "entities or rows (see grain)" if column.endswith("_count") or column=="evidence_rows" else "")
             ref={"station_id":"stations.csv.station_id","line_id":"lines.csv.line_id",
+                 "opening_date_line_id":"lines.csv.line_id",
                  "gtfs_stop_id":"bus_gtfs/gtfs_stops.csv.gtfs_stop_id",
                  "gtfs_route_id":"bus_gtfs/gtfs_routes.csv.gtfs_route_id"}.get(column,"")
             if Path(name).name in ("stations.csv","lines.csv","gtfs_stops.csv","gtfs_routes.csv") and column==keys[0]:
@@ -113,7 +121,7 @@ def make_dictionary(tables):
                   else "Count or summarize at published table grain" if name.startswith(f"{SETTINGS['analytics_dir']}/") else
                   "Retain original observed value or derived key from verified coverage")
             if name.startswith("bus_gtfs/"):
-                origin = "Transport for Cairo (TfC) GTFS supplement, agency CTA, and project Bus stations"
+                origin = "Transport for Cairo (TfC) GTFS feed, agency CTA, and existing Bus stations"
                 rule = "Preserve feed IDs and stop-time evidence or compare exact names and observed coordinates"
                 if column == "distance_m":
                     unit = "metres"
@@ -151,10 +159,16 @@ def restore_output(source, dest, backup):
 
 
 def run():
-    tables, invalid, conflicts=build()
+    tables, invalid, conflicts, gtfs_exclusions=build()
+    if gtfs_exclusions.reject_reason.eq("").any():
+        raise ValueError("A rejected TfC stop-time row has no reason.")
+    scope_exclusions = pd.read_csv(REPORTS/"scope_exclusion_crosswalk.csv", encoding=CSV_ENCODING, dtype=str)
+    scope_exclusions = scope_exclusions.rename(columns={"eligibility_reason": "reject_reason"})
     dictionary=make_dictionary(tables)
     final,figdir=FINAL,FIGURE_DIR
     final.parent.mkdir(parents=True,exist_ok=True)
+    rejected_dir = PROJECT_ROOT / "data/rejected"
+    rejected_dir.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".publication-",dir=PROJECT_ROOT) as folder:
         stage=Path(folder)
         staged_data,staged_figs=stage/"final",stage/"figures"
@@ -169,11 +183,16 @@ def run():
         summary=write_reports(result)
         if summary["FAIL"]:
             raise ValueError("Final validation failed. Inspect reports/validation_failures.csv.")
-        outputs = (
+        outputs = [
             (staged_data, final, stage / "previous_data"),
             (staged_figs, figdir, stage / "previous_figures"),
             (notes, REPORTS / "visualization_notes.md", stage / "previous_notes.md"),
-        )
+        ]
+        for name, frame in (("gtfs_excluded_stop_times.csv", gtfs_exclusions),
+                            ("publication_scope_exclusions.csv", scope_exclusions)):
+            staged_rejections = stage / name
+            frame.to_csv(staged_rejections, index=False, encoding=CSV_ENCODING)
+            outputs.append((staged_rejections, rejected_dir / name, stage / f"previous_{name}"))
         with ExitStack() as rollback:
             for source, dest, backup in outputs:
                 move_outputs(source, dest, backup)
@@ -193,8 +212,9 @@ def run():
         f"{len(tables['lines.csv'])} lines, {len(a)} station–line observations and "
         f"{len(tables['interchange_stations.csv'])} interchanges. "
         "The bridge has one row per station and line. The detailed table attaches names, coordinates and "
-        "line-specific dates with validated cardinality. The evidence table keeps original OSM route relations "
-        "and Wikipedia dates. Unlinked bus stops remain in the station inventory.\n\n"
+        "line-specific dates with validated cardinality. Stations expose the earliest evidenced opening with "
+        "its precision and original witness. The evidence table keeps OSM relations, Wikipedia dates and "
+        "original TfC stop, route and trip IDs. Independently observed bus stops without a route stay in the inventory.\n\n"
         "Exclusive mode counts assign explicit multimodal stations to one Multimodal bin. Line counts use unique "
         "station IDs. Opening-year and decade distributions use only dated station–line observations. "
         "The geographic summary uses observed WGS84 points. No districts or live operating status are inferred.\n",

@@ -25,9 +25,9 @@ decade,2010,12
 decade,2020,19
 precision,day,38
 precision,month,2
-precision,unknown,22
+precision,unknown,17256
 precision,year,49
-parse_status,missing,22
+parse_status,missing,17256
 parse_status,parsed,89
 range,earliest_year,1987
 range,latest_year,2024

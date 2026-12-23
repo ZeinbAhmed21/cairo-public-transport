@@ -65,15 +65,30 @@ def date_row(raw, source, record_id):
     if parts:
         year, month, day = parts
         precision = "day" if day is not None else "month" if month is not None else "year"
-        formatted = f"{year:04d}"
-        if month is not None:
-            formatted += f"-{month:02d}"
-        if day is not None:
-            formatted += f"-{day:02d}"
+        formatted = date(year, month or 1, day or 1).isoformat()
     else:
         year = month = day = None
     return dict(zip(DATE_FIELDS, (raw, formatted, year, month, day, precision, status,
                                  source if raw else "", record_id if raw else "")))
+
+
+def station_openings(station_ids, line_dates):
+    """Select the earliest supported station–line opening and retain its witness."""
+    precision_rank = {"day": 0, "month": 1, "year": 2}
+    priority = {source: index for index, source in enumerate(SETTINGS["source_priority"])}
+    ordered = line_dates.assign(
+        _precision=line_dates.date_precision.map(precision_rank),
+        _priority=line_dates.date_source.map(priority),
+        _status=line_dates.date_parse_status.map({"parsed": 0, "conflicting": 1, "invalid": 2, "missing": 3}),
+    ).sort_values(["_status", "opening_date", "_precision", "_priority", "line_id", "date_source_record_id"])
+    selected = ordered.drop_duplicates("station_id")[["station_id", "line_id", *DATE_FIELDS]]
+    selected = selected.rename(columns={"line_id": "opening_date_line_id"})
+    selected.loc[selected.date_parse_status.ne("parsed"), "opening_date_line_id"] = ""
+    openings = station_ids.merge(selected, on="station_id", how="left", validate="one_to_one")
+    defaults = {
+        field: value for field, value in date_row("", "", "").items() if value is not None
+    } | {"opening_date_line_id": ""}
+    return openings.fillna(defaults)
 
 
 def transform_dates(evidence):

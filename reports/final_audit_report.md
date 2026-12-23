@@ -1,6 +1,8 @@
-# Final audit of the frozen release
+# Historical three-source audit and current publication
 
 **Final audit from transformation through publication:** Zeinab.
+
+This baseline table records the three-source release before TfC routes were added to the main network. See [current publication counts](transformation_report.md) and [source accounting](../data/final/source_record_accounting.csv) for the four-source deliverables.
 
 The official Project 5 brief and reviewed pre-transformation archive were used as the baseline. An earlier handover draft stated 474 eligible entities; the reviewed baseline contained 499. The current release applies the full matching review: three pending pairs were approved on published or snapshot evidence and 55 were rejected, which is why accepted pairs move from 137 to 138, pending from 199 to 143 and rejected from 598 to 653. The Heliopolis approval is the one inside the 199-pair reassessment; the other two are the OSM–Wikipedia pairs whose station articles appear in both snapshots and whose Arabic spelling differs by a third-source variant, recorded in `matching_review_decisions.csv`.
 
@@ -27,4 +29,4 @@ The final bridge preserves station–line relationships through a composite key.
 
 ## Validation and remaining gaps
 
-The release has 45 passing checks, 0 blocking failures and three warnings. The dated TfC GTFS supplement provides bus memberships, 143 match cases remain pending and live service status is unverified. [Bus evidence and reassessment](BUS_GTFS_AND_MATCH_REVIEW.md) The saved Overpass query omits the 29.70–29.75° N strip. [Validation](validation_report.md) · [Verification](final_verification_summary.md) · [Checklist](../FINAL_SUBMISSION_CHECKLIST.md)
+The dated TfC GTFS feed now supplies bus memberships to the main network. The 143 match cases remain pending and live service status is unverified. [Bus evidence and reassessment](BUS_GTFS_AND_MATCH_REVIEW.md) The saved Overpass query omits the 29.70–29.75° N strip. [Validation](validation_report.md) · [Verification](final_verification_summary.md) · [Checklist](../FINAL_SUBMISSION_CHECKLIST.md)

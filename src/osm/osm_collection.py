@@ -858,7 +858,7 @@ def main():
     df_memberships = df_memberships.merge(df_stations[["station_id","station_name","physical_station_group"]], on="station_id", how="left", validate="many_to_one")
     df_memberships["legacy_group"] = df_memberships["station_id"].map(legacy_physical.set_axis(df_stations["station_id"]))
     line_station_counts = df_memberships.groupby("line_id").agg(Linked_OSM_Records=("station_id","nunique"), Physical_Groups=("physical_station_group","nunique"), Groups_Before_Fix=("legacy_group","nunique")).reset_index()
-    line_station_summary = line_summary.merge(line_station_counts, on="line_id", how="left")
+    line_station_summary = line_summary.merge(line_station_counts, on="line_id", how="left", validate="many_to_one")
     count_columns = ["Linked_OSM_Records","Physical_Groups","Groups_Before_Fix"]
     line_station_summary[count_columns] = line_station_summary[count_columns].fillna(0).astype(int)
     line_export = line_station_summary.drop(columns=["Groups_Before_Fix"])
@@ -878,7 +878,8 @@ def main():
     physical_names = df_stations.groupby("physical_station_group").agg(physical_station_name=("station_name", most_common), name_ar_normalized=("name_ar_normalized", most_common)).reset_index()
     df_physical_lines = df_memberships.groupby(["physical_station_group","line_id"], sort=True).agg(
         route_type=("route_type","first"), direction=("direction", join_unique), osm_record_count=("station_id","nunique"),
-        station_ids=("station_id", join_unique), membership_records=("route_id","size")).reset_index().merge(physical_names, on="physical_station_group", how="left")
+        station_ids=("station_id", join_unique), membership_records=("route_id","size")).reset_index().merge(
+            physical_names, on="physical_station_group", how="left", validate="many_to_one")
     df_physical_lines = df_physical_lines[["physical_station_group","physical_station_name","name_ar_normalized","line_id","route_type","direction","osm_record_count","station_ids","membership_records"]]
     link_counts = pd.DataFrame({"Link table stage": ["Membership records (one per OSM record per route relation / direction)", "Distinct station-line pairs (OSM record + line)", "Distinct physical-station-line pairs"],
         "Rows": [len(df_memberships), len(df_station_lines), len(df_physical_lines)]})
@@ -913,14 +914,14 @@ def main():
     for name, frame in outputs.items():
         folder = REJECTED_DIR if name in {"osm_rejected.csv", "osm_unresolved_members.csv"} else INTERIM_DIR
         destinations[name] = folder / name
-        frame.to_csv(destinations[name], index=False, encoding="utf-8-sig")
+        frame.to_csv(destinations[name], index=False, encoding="utf-8-sig", lineterminator="\n")
 
     export_manifest = pd.DataFrame([
         {"file": path.relative_to(PROJECT_ROOT).as_posix(),
          "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "rows": len(outputs[name])}
         for name, path in destinations.items()
     ])
-    export_manifest.to_csv(REPORTS_DIR / "osm_derived_manifest.csv", index=False, encoding="utf-8-sig")
+    export_manifest.to_csv(REPORTS_DIR / "osm_derived_manifest.csv", index=False, encoding="utf-8-sig", lineterminator="\n")
     export_summary = pd.DataFrame([{"File":name,"Rows":len(frame),"Columns":len(frame.columns)} for name,frame in outputs.items()])
     validation = {"Raw checksum matches reviewed snapshot":hashlib.sha256(RAW_FILE.read_bytes()).hexdigest()==raw_hash_before,
         "Raw elements accounted for":len(stations)+len(routes)==len(elements),"Unique station IDs":df_stations_export["station_id"].is_unique,"Unique route IDs":df_routes["route_id"].is_unique,

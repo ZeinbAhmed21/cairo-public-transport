@@ -1,9 +1,11 @@
 """Six reproducible pandas/Matplotlib figures for Project 5."""
-from pathlib import Path
+from colorsys import hsv_to_rgb
+from math import ceil
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.colors import to_hex
 import numpy as np
 import pandas as pd
 
@@ -55,34 +57,61 @@ def figures(tables, folder, notes_path, source=INPUT):
     plt.rcParams.update({"font.family":"DejaVu Sans","svg.hashsalt":"cairo-transit","axes.labelcolor":INK,
                          "axes.labelsize":10,"legend.fontsize":9,"legend.frameon":False})
     findings=[]
-    by_line=tables["analytical_tables/station_counts_by_line.csv"].sort_values("station_count")
+    by_line = tables["analytical_tables/station_counts_by_line.csv"].sort_values(
+        ["station_count", "line_name", "line_id"], ascending=[False, True, True])
     a=tables["station_line_analytics.csv"]
-    line_index=by_line.set_index("line_name")
-    fig,ax=canvas("01_stations_per_line", f"{len(by_line)} eligible lines · {len(a)} station–line links")
-    line_index.station_count.plot.barh(ax=ax,color=[COLORS.get(x,BLUE) for x in line_index.line_id],width=.61)
-    ax.bar_label(ax.containers[0],padding=5,color=INK,weight="bold")
-    ax.margins(x=.17);ax.set_xlabel("Distinct station entities");ax.set_ylabel("")
-    save(fig,folder,"01_stations_per_line","Core three-source publication. TfC GTFS bus evidence is delivered in the supplement.")
+    colors = dict(COLORS)
+    for index, line_id in enumerate(sorted(set(by_line.line_id) - colors.keys())):
+        colors[line_id] = to_hex(hsv_to_rgb((index * .61803398875) % 1, .52 + .15 * (index % 2),
+                                           .68 + .13 * (index % 3) / 2))
+    panel_count = max(1, ceil(len(by_line) / 42))
+    columns = min(panel_count, 3)
+    fig, axes = plt.subplots(ceil(panel_count / columns), columns, squeeze=False,
+                             figsize=(6.2 * columns, max(4, .235 * ceil(len(by_line) / columns) + 2.4)))
+    fig.patch.set_facecolor(FIG_BG)
+    fig.suptitle(FIGURES["01_stations_per_line"], color=INK, fontsize=20, weight="bold")
+    for panel, indices in enumerate(np.array_split(np.arange(len(by_line)), panel_count)):
+        ax = axes.flat[panel]
+        subset = by_line.iloc[indices].set_index("line_name")
+        subset.station_count.plot.barh(ax=ax, color=subset.line_id.map(colors), width=.66)
+        ax.invert_yaxis()
+        ax.bar_label(ax.containers[0], padding=2, color=INK, fontsize=7)
+        ax.tick_params(axis="y", labelsize=7, length=0)
+        ax.set(xlim=(0, by_line.station_count.max() * 1.10), xlabel="Distinct stations",
+               ylabel="Line / variant", title=f"Rank {indices[0] + 1}–{indices[-1] + 1}")
+        ax.grid(axis="x", color=GRID)
+        ax.set_axisbelow(True)
+    for ax in list(axes.flat)[panel_count:]:
+        ax.set_visible(False)
+    save(fig, folder, "01_stations_per_line",
+         f"{len(by_line)} lines · {len(a):,} station–line links. Each bar has the same line color as the station map.")
     max_count = by_line.station_count.max()
     leaders = " and ".join(by_line.loc[by_line.station_count.eq(max_count), "line_name"].sort_values())
     findings.append((1,f"station_counts_by_line.csv; distinct station IDs per line across {len(by_line)} eligible lines",
                      f"Largest eligible count: {max_count} ({leaders}). The {len(a)} links cover "
-                     f"{a.station_id.nunique()} distinct entities. TfC GTFS memberships are documented in the supplement."))
+                     f"{a.station_id.nunique()} distinct stations, including dated TfC bus stops."))
 
     fig,ax=canvas("02_geographic_scatter", f"{a.station_id.nunique()} linked entities · observed station points only", (10,6.3))
-    for line,group in a.groupby("line_id",sort=True):
-        group.plot.scatter(x="longitude",y="latitude",ax=ax,s=27,alpha=.83,c=COLORS.get(line,BLUE),
-                           label=group.line_name.iloc[0])
+    grouped = dict(tuple(a.groupby("line_id", sort=True)))
+    for line in by_line.line_id:
+        group = grouped[line]
+        rail = group.transport_mode.iloc[0] != "Bus"
+        group.plot.scatter(x="longitude", y="latitude", ax=ax, s=23 if rail else 10,
+                           alpha=.85 if rail else .45, c=colors[line],
+                           label=group.line_name.iloc[0] if rail else "_nolegend_", zorder=3 if rail else 2)
     inter=a.loc[a.interchange_flag].drop_duplicates("station_id")
     if not inter.empty:
-        ax.scatter(inter.longitude,inter.latitude,s=104,facecolors="none",edgecolors=INK,linewidths=1.15,label="Interchange")
+        rail_interchanges = inter.loc[inter.transport_mode.ne("Bus")]
+        ax.scatter(rail_interchanges.longitude, rail_interchanges.latitude, s=65, facecolors="none",
+                   edgecolors=INK, linewidths=1.15, label="Rail interchange", zorder=4)
     ax.legend(loc="lower left",bbox_to_anchor=(1.005,.04))
     ax.set_xlabel("Longitude (°E)");ax.set_ylabel("Latitude (°N)")
     ax.set_aspect(1/np.cos(np.deg2rad(a.latitude.median())))
-    save(fig,folder,"02_geographic_scatter","Points are WGS84 station coordinates. No route geometry is inferred.")
+    save(fig,folder,"02_geographic_scatter",
+         "WGS84 station coordinates. See Stations per eligible line for the complete bus variant color key.")
     findings.append((2,f"station_line_analytics.csv; {a.station_id.nunique()} eligible linked entities across {len(a)} bridge keys",
                      f"The linked sample spans {a.latitude.min():.3f}–{a.latitude.max():.3f}°N. "
-                     f"{len(inter)} unique interchange locations are highlighted."))
+                     f"{len(inter)} distinct linked stations serve multiple lines or variants."))
 
     d=csv(source/"accepted_match_distances.csv",numeric=("distance_m",)).distance_m
     threshold=match_distance_limit(CONFIG["matching"]["max_distance_m"])
@@ -101,30 +130,24 @@ def figures(tables, folder, notes_path, source=INPUT):
     m[comparison] = m[comparison].apply(pd.to_numeric)
     m = m.dropna(subset=comparison).copy()
     m["label"] = m.source + " · " + m.column
-    # Only fields that are missing somewhere are plotted: with all of them the
-    # chart was 4,000 px tall and unreadable. The full 34-field audit stays in
-    # missing_before_after.csv.
-    shown=m.loc[(m.pct_missing_before>0)|(m.pct_missing_after>0)].sort_values(["source","column"],ascending=False)
-    omitted=len(m)-len(shown)
-    fig,ax=canvas("04_missingness",
-                  f"{len(shown)} of {len(m)} comparable source fields have a missing value · one denominator per source",
-                  (10, 2.6 + .34 * len(shown)))
-    order=shown.set_index("label")[comparison]
-    ys=np.arange(len(order))
-    # Paired bars are drawn side by side: several fields are unchanged by
-    # cleaning, and overlaying them hides the "before" value behind "after".
-    ax.barh(ys-0.19,order.pct_missing_before,height=0.36,color="#C9BEDD",label="Before")
-    ax.barh(ys+0.19,order.pct_missing_after,height=0.36,color=TEAL,label="After")
-    for y,before,after in zip(ys,order.pct_missing_before,order.pct_missing_after):
-        ax.text(before+1.2,y-0.19,f"{before:.1f}%",va="center",fontsize=8,color=INK)
-        ax.text(after+1.2,y+0.19,f"{after:.1f}%",va="center",fontsize=8,color=INK)
-    ax.set_yticks(ys);ax.set_yticklabels(order.index,fontsize=9)
-    ax.set_ylim(-1.7,len(order)-0.3);ax.set_xlim(0,118)
-    ax.set_xlabel("Missing source records (%)");ax.set_ylabel("")
-    ax.legend(loc="lower right",ncol=2,frameon=False)
+    groups = list(m.sort_values(["source", "column"]).groupby("source", sort=True))
+    fig, axes = plt.subplots(1, len(groups), squeeze=False, figsize=(6.4 * len(groups), 7.4))
+    fig.patch.set_facecolor(FIG_BG)
+    fig.suptitle(FIGURES["04_missingness"], color=INK, fontsize=20, weight="bold")
+    for ax, (source_name, group) in zip(axes.flat, groups):
+        order = group.set_index("label")[comparison].rename(
+            columns={"pct_missing_before": "Before", "pct_missing_after": "After"})
+        order.plot.barh(ax=ax, color=["#C9BEDD", TEAL], width=.78, legend=True)
+        ax.invert_yaxis()
+        for container in ax.containers:
+            ax.bar_label(container, fmt="%.1f%%", padding=2, color=INK, fontsize=7)
+        ax.tick_params(axis="y", labelsize=8, length=0)
+        ax.set(xlim=(0, 120), xlabel="Missing source records (%)", ylabel="Source field", title=source_name)
+        ax.grid(axis="x", color=GRID)
+        ax.set_axisbelow(True)
     denom=", ".join(f"{r.source}: {r.rows_before}" for r in m.drop_duplicates("source").itertuples())
     save(fig,folder,"04_missingness",
-         f"Denominators · {denom}. {omitted} fields with no missing value in any source are omitted here and kept in missing_before_after.csv.")
+         f"All {len(m)} comparable fields, including 0%. Denominators · {denom}. Derived-only fields have no before value.")
     lead=m.loc[m.pct_missing_after.idxmax()]
     changed=int((m.pct_missing_before!=m.pct_missing_after).sum())
     findings.append((4,f"missing_before_after.csv; paired records, {denom}",
@@ -149,7 +172,7 @@ def figures(tables, folder, notes_path, source=INPUT):
     values=pd.Series([r.both,r.left_only,r.right_only],index=["Both sources","Wikipedia only","OSM only"])
     values.plot.bar(ax=ax,rot=0,color=[TEAL,"#9674CF",BLUE],width=.58)
     ax.bar_label(ax.containers[0],padding=4,color=INK,weight="bold");ax.margins(y=.15)
-    ax.grid(axis="y",color=GRID);ax.set_ylabel("Integrated entities");ax.set_xlabel("")
+    ax.grid(axis="y",color=GRID);ax.set_ylabel("Integrated entities");ax.set_xlabel("Merge outcome")
     save(fig,folder,"06_merge_coverage","The OSM side covers several modes and source-feature types; Wikipedia covers three metro lines.")
     findings.append((6,f"merge_counts.csv; {int(r.outer_rows):,} entities in the Wikipedia–OSM outer merge",
                      f"{int(r.both)} entities are supported by both, {int(r.left_only)} only by Wikipedia and {int(r.right_only):,} only by OSM. "

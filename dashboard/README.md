@@ -20,8 +20,8 @@ Open the local address Streamlit prints. The dashboard uses Plotly WGS84 coordin
 | Provenance | Find a station and trace field values, IDs and line memberships. |
 | Validation | Inspect checks, warnings, frozen hashes and run status. |
 | Figures | Read the six generated figures next to their findings, and download any of them. |
-| Data explorer | Browse the final datasets with filters and CSV download, including the TfC GTFS routes and memberships linked to existing Bus stops. |
+| Data explorer | Browse the final datasets with filters and CSV download, including the TfC stop–route witnesses and the source crosswalk. |
 
-Every page can also be opened directly with `?page=`, for example `http://localhost:8501/?page=Figures`. Screenshots of all eight pages, plus two mobile views, are in `dashboard/screenshots/` and were captured from the current build.
+Every page can also be opened directly with `?page=`, for example `http://localhost:8501/?page=Figures`. The screenshots in `dashboard/screenshots/` show the interface before TfC memberships became part of the main network.
 
 [Actual screenshots](screenshots) · [Verification summary](../reports/final_verification_summary.md)

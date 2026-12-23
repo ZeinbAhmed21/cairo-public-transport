@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 import json
 
 from .cairo_conventions import CONFIG, PROJECT_ROOT
+from .bus_gtfs import verify_feed
 from .cleaning_pipeline import run as run_cleaning
 from .phase1 import verify
 from .pre_transformation import run as export_handover
@@ -25,7 +26,9 @@ def main():
     logging.basicConfig(filename=log, encoding="utf-8", level=logging.INFO,
                         format="%(asctime)s UTC | %(levelname)s | %(message)s")
     def hashes():
-        return {source: verify(source)["sha256"] for source in ("geonames", "osm", "wikipedia")}
+        source_hashes = {source: verify(source)["sha256"] for source in ("geonames", "osm", "wikipedia")}
+        source_hashes["TfC GTFS"] = verify_feed()[1]["sha256"]
+        return source_hashes
 
     start = time.perf_counter()
     logging.info("Starting final offline publication pipeline")

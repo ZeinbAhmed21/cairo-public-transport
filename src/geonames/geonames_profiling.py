@@ -4,18 +4,19 @@ import argparse
 import csv
 import hashlib
 import io
-import os
 import tempfile
 import urllib.request
 import zipfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
 
 from ..cairo_conventions import (
-    CONFIG, PROJECT_ROOT, SHARED_COLUMNS, TEAM_BBOX, has_arabic_letter,
+    CONFIG, CSV_ENCODING, PROJECT_ROOT, SHARED_COLUMNS, TEAM_BBOX, has_arabic_letter,
     in_team_bbox, normalize_arabic, normalize_english, standardize_shared_view,
 )
+from ..raw_integrity import read_manifest, verify_raw_file
 
 
 SOURCE = CONFIG["geonames"]
@@ -41,29 +42,42 @@ LON_RANGE = (TEAM_BBOX["lon_min"], TEAM_BBOX["lon_max"])
 DEM_NO_DATA = {"-9999", "-32768"}
 
 
-def get_raw(folder, archive_path, download, raw_filename="geonames_raw.txt"):
-    """Read the frozen file or extract EG.txt byte-for-byte without replacing it."""
-    raw_path = folder / raw_filename
-    if archive_path is None and not download:
-        return raw_path.read_bytes()
+def collect_snapshot(folder, archive_path, download):
+    """Save a separately verified GeoNames extract and its actual collection metadata."""
+    destination = folder / "snapshot"
+    if destination.exists():
+        raise SystemExit("A collection already exists. Choose a fresh --folder.")
+    retrieved_at, modified = None, ""
     if download:
         with urllib.request.urlopen(URL, timeout=90) as response:
             archive_path = io.BytesIO(response.read())
+            retrieved_at = datetime.now(timezone.utc)
+            modified = response.headers.get("Last-Modified", "")
     with zipfile.ZipFile(archive_path) as archive:
-        data = archive.read("EG.txt")  # ZipFile checks the member CRC.
-    # Publish a complete file only if the name is still free, including concurrent runs.
-    with tempfile.TemporaryDirectory(dir=folder) as temp_dir:
-        staged = Path(temp_dir) / "EG.txt"
-        staged.write_bytes(data)
-        try:
-            if os.name == "nt":
-                staged.rename(raw_path)  # On Windows rename fails if the target exists.
-            else:
-                os.link(staged, raw_path)
-        except FileExistsError:
-            if raw_path.read_bytes() != data:
-                raise SystemExit("A different raw snapshot exists. Choose a fresh --folder.")
-    return data
+        data = archive.read("EG.txt")
+    rows = len(read_egypt(data))
+    saved_at = retrieved_at or datetime.now(timezone.utc)
+    name = f"geonames_raw_{saved_at:%Y%m%dT%H%M%S}Z.txt"
+    notes = "Unchanged EG.txt archive member. "
+    if retrieved_at is None:
+        notes += "Filename date is local archive extraction in UTC. Original retrieval time is unavailable."
+    elif modified:
+        notes += f"Server Last-Modified: {modified}."
+    metadata = {
+        "file": name, "source_url": URL, "retrieved_at_utc": retrieved_at.isoformat() if retrieved_at else "",
+        "sha256": hashlib.sha256(data).hexdigest(), "rows": rows, "notes": notes.strip(),
+    }
+    with tempfile.TemporaryDirectory(dir=folder) as stage:
+        candidate = Path(stage) / "snapshot"
+        candidate.mkdir()
+        (candidate / name).write_bytes(data)
+        with (candidate / "MANIFEST.csv").open("w", newline="", encoding=CSV_ENCODING) as file:
+            writer = csv.DictWriter(file, fieldnames=list(metadata), lineterminator="\n")
+            writer.writeheader()
+            writer.writerow(metadata)
+        verify_raw_file(candidate / name, candidate / "MANIFEST.csv")
+        candidate.rename(destination)
+    return destination / name
 
 
 def read_egypt(data):
@@ -203,10 +217,17 @@ def main():
     folder = args.folder or RAW_FILE.parent
     folder.mkdir(parents=True, exist_ok=True)
     if args.folder is None:
-        from ..raw_integrity import verify_raw_file
         verify_raw_file(RAW_FILE)
-    raw_filename = RAW_FILE.name if args.folder is None else "geonames_raw.txt"
-    data = get_raw(folder, args.archive, args.download, raw_filename)
+        raw_path = RAW_FILE
+    elif args.archive or args.download:
+        raw_path = collect_snapshot(folder, args.archive, args.download)
+    elif (manifest := folder / "snapshot/MANIFEST.csv").is_file():
+        entry, = read_manifest(manifest)
+        raw_path = manifest.parent / entry["file"]
+        verify_raw_file(raw_path, manifest)
+    else:
+        raw_path = folder / "geonames_raw.txt"
+    data = raw_path.read_bytes()
     interim = args.folder or PROJECT_ROOT / "data/interim/geonames"
     reports = args.folder or PROJECT_ROOT / "reports/geonames"
     rejected_dir = args.folder or PROJECT_ROOT / "data/rejected"

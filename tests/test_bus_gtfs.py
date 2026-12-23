@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.bus_gtfs import MANIFEST, compare_stops
+from src.bus_gtfs import LINE_PREFIX, MANIFEST, SOURCE, compare_stops
 from src.cairo_conventions import CSV_ENCODING, PROJECT_ROOT
 from src.raw_integrity import read_manifest, verify_raw_file
 
@@ -31,6 +31,27 @@ def test_shared_name_does_not_link_when_either_side_has_multiple_candidates():
     ], columns=["gtfs_stop_id", "gtfs_stop_name", "gtfs_stop_name_ar", "latitude", "longitude"])
     result = compare_stops(stations, stops).set_index("station_id")
     assert result.link_status.to_dict() == {"s1": "ambiguous", "s2": "ambiguous", "s3": "linked"}
+
+
+def test_every_feed_membership_is_published_with_its_trip_witness():
+    final = PROJECT_ROOT / "data/final"
+    types = {"gtfs_stop_id": str, "gtfs_route_id": str}
+    feed = pd.read_csv(final / "bus_gtfs/gtfs_stop_routes.csv", dtype=types)
+    stops = pd.read_csv(final / "bus_gtfs/network_stop_crosswalk.csv", dtype=types)
+    lines = pd.read_csv(final / "lines.csv", dtype=types)
+    bridge = pd.read_csv(final / "station_lines.csv")
+    evidence = pd.read_csv(final / "station_line_evidence.csv", dtype=types)
+    actual = evidence.loc[evidence.source.eq(SOURCE)]
+    expected = feed.merge(stops, on="gtfs_stop_id", validate="many_to_one")
+    expected["line_id"] = LINE_PREFIX + expected.gtfs_route_id
+    witness = ["station_id", "line_id", "gtfs_stop_id", "gtfs_route_id", "gtfs_trip_id"]
+    assert set(actual[witness].itertuples(index=False, name=None)) == set(expected[witness].itertuples(index=False, name=None))
+    pairs = ["station_id", "line_id"]
+    public = bridge.loc[bridge.line_id.str.startswith(LINE_PREFIX)]
+    assert len(public) == len(actual) == len(expected)
+    assert set(public[pairs].itertuples(index=False, name=None)) == set(expected[pairs].itertuples(index=False, name=None))
+    assert lines.loc[lines.transport_mode.eq("Bus"), "station_count"].min() >= 2
+    assert actual.opening_date.isna().all()
 
 
 def test_every_old_pending_pair_has_a_review_outcome():

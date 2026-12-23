@@ -2,7 +2,7 @@
 
 ## Question
 
-Which station locations, line memberships and opening dates can be established from the saved Greater Cairo source records?
+Which locations, line memberships and opening dates can the saved records substantiate for Greater Cairo metro, monorail and bus stations? Which parts of the network lack source evidence?
 
 ## Sources
 
@@ -14,7 +14,7 @@ Which station locations, line memberships and opening dates can be established f
 
 The manifest's `retrieved_at_utc` field contains captured retrieval times only. The exact GeoNames retrieval time was not recorded; the OSM and Wikipedia timestamps previously estimated from file modification times are retained in the notes as estimates, not presented as retrieval times. The TfC feed has a separate manifest and captured retrieval time.
 
-The [TfC GTFS bus supplement](reports/BUS_GTFS_AND_MATCH_REVIEW.md) uses a separate Transport for Cairo (TfC) feed for dated stop–route evidence and selected links to existing Bus entities. `CTA` is the Cairo Transport Authority agency id inside that feed, not its publisher.
+- **Transport for Cairo GTFS** adds dated bus stop–route memberships. Agency `CTA` denotes Cairo Transport Authority in the feed. Its service period is historical, and the feed supplies no station opening dates. [Feed scope and matching](reports/BUS_GTFS_AND_MATCH_REVIEW.md)
 
 ## How to run
 
@@ -29,21 +29,24 @@ The [English submission guide (PDF)](Cairo_Public_Transport_Project_Documentatio
     python -m pytest -q
     python -m streamlit run dashboard/app.py
 
-Install dependencies once. The pipeline then rebuilds offline from the three dated snapshots in [data/raw](data/raw), verifies their original SHA-256 values, and validates the staged outputs before publishing them. The offline run requires no API key. The published tables and column dictionary are in [data/final](data/final). Source-specific tables are in [data/interim](data/interim), exclusions are in [data/rejected](data/rejected), and generated evidence and figures are in [reports](reports). The [dashboard guide](dashboard/README.md) describes the local views. The [schedule plan](schedule.md) describes the proposed refresh and retry settings. On this branch, the offline pipeline completed with 45 PASS, 0 FAIL and 3 documented warnings across 48 checks; the full test suite passed 131 tests. The latest run is recorded in [pipeline.log](logs/pipeline.log) and [last_success_utc.json](logs/last_success_utc.json).
+Install dependencies once. The pipeline rebuilds offline using all four saved snapshots and verifies their SHA-256 values. The offline run requires no API key. New Overpass and Wikipedia collection requires a contact email as described in the [source evaluation](reports/source_evaluation.md). Published tables and the field dictionary are in [data/final](data/final), prepared data are in [data/interim](data/interim), and rejected records are in [data/rejected](data/rejected). See the [schedule](schedule.md), [latest execution log](logs/pipeline.log) and [verification results](reports/final_verification_summary.md).
 
 ## Row counts
 
-| Source | Frozen input | Prepared station records | Source entities | Published entities with this source |
-| --- | ---: | ---: | ---: | ---: |
-| GeoNames | 35,030 national rows | 69 | 69 | 28 |
-| OpenStreetMap | 4,088 elements | 4,075 features plus 13 audited relations | 3,969 | 493 |
-| Wikipedia | 89 station–line rows | 89 | 84 | 84 |
+See [publication source accounting](data/final/source_record_accounting.csv) for raw, retained and excluded records and published station counts by source. For each source, the raw count equals retained records plus initial exclusions, invalid records, publication exclusions and separately audited metadata. Multiple source rows can describe one station, so published station counts by source can overlap.
 
-GeoNames excluded 34,961 rows by scope. Published source counts overlap because an entity can have several sources. The 4,233 prepared records map to 4,122 source entities and 4,011 integrated audit entities. OSM accounts for 106 duplicate representations. Wikipedia preserves five additional interchange memberships. Of 934 match candidates, 138 were accepted, 143 remain pending and 653 were rejected after the [199-pair review](reports/pending_199_reassessment.csv).
+| Source | Raw rows | Excluded | Route metadata | Retained rows | Published stations |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| GeoNames | 35,030 | 35,002 | 0 | 28 | 28 |
+| OSM | 4,088 | 3,480 | 13 | 595 | 493 |
+| Wikipedia | 89 | 0 | 0 | 89 | 84 |
+| TfC stop times | 44,743 | 27,204 | 0 | 17,539 | 2,252 |
 
-The publication has **498 station entities, 5 lines, 111 relationships and 5 interchanges**. The links cover 106 distinct entities. Exclusive mode counts are 366 Bus, 91 Metro, 40 Monorail and 1 Multimodal. There are 89 dated station–line relationships and 22 missing dates. [Record accounting](reports/record_accounting.csv) · [Date processing](reports/date_processing_report.md) · [Transformation](reports/transformation_report.md)
+OSM route metadata includes the separately logged rejected 990 relation. The 17,539 TfC events aggregate to 17,234 route memberships. Eleven feed stops reuse existing station IDs. [Prepared source counts](reports/record_accounting.csv) · [Rejected rows](data/rejected)
 
-The matching review covers 934 candidates: 138 accepted, 143 pending and 653 rejected. The maximum accepted distance is strictly under 300 m; candidate radius, name-similarity and automatic-review thresholds are in [config.yaml](config.yaml). The 58 recorded review decisions are listed in [the sign-off sheet](reports/MATCHING_REVIEW_SIGNOFF.md); no reviewer is named until a team member confirms them.
+The publication has **2,739 stations, 249 lines/variants and 17,345 relationships** covering 2,358 stations. There are 84 station opening dates and 89 dated station–line rows. The [stations table](data/final/stations.csv) includes bilingual name fields, coordinates, opening date, precision and the line/source witness. The [link table](data/final/station_lines.csv) uses `station_id` and `line_id` as a composite key. [Date processing](reports/date_processing_report.md) · [Data dictionary](data/final/data_dictionary.csv)
+
+The [matching review](reports/station_match_review.csv) covers 934 candidates, with 138 accepted, 143 pending and 653 rejected. Trace a station in [the source crosswalk](data/final/station_source_crosswalk.csv), [record-level cleaning evidence](data/final/station_cleaning_trace.csv) and [line evidence](data/final/station_line_evidence.csv) using its station ID.
 
 ## Key cleaning decisions
 
@@ -52,17 +55,17 @@ The matching review covers 934 candidates: 138 accepted, 143 pending and 653 rej
 3. Compare Arabic and Latin names within the same writing system. Retain source spellings for display and traceability.
 4. Group OSM representations only when pairwise named or scoped identity, role, mode, lifecycle and distance evidence allow. Coordinates come from a source anchor.
 5. Require distance strictly below 300 metres for cross-source acceptance, alongside compatible evidence and sufficient name similarity. Keep ambiguous or incomplete match triangles in review.
-6. Admit standalone bus boarding platforms with explicit bus, platform and boarding evidence. Keep line memberships unknown when the snapshot lacks them.
-7. Preserve one record per station and line in the bridge. Keep source observations and partial date components in separate evidence fields.
+6. Admit standalone boarding platforms when bus, platform and boarding evidence agree. Reuse existing IDs for mutually unique TfC name matches within 60 metres. Preserve other eligible feed stops under their own IDs.
+7. Use the earliest evidenced line opening for a station and preserve openings separately across lines. Serialize partial values as the first day of the month or year, while retaining the source precision and leaving unobserved components blank.
 
 ## Figures
 
 | Figure | Finding |
 | --- | --- |
-| [1 · Stations per line](reports/figures/01_stations_per_line.png) | Metro Lines 1 and 3 tie at 36 evidenced stations each. |
-| [2 · Geographic distribution](reports/figures/02_geographic_scatter.png) | Five interchange locations appear among eligible line-linked points. |
+| [1 · Stations per line](reports/figures/01_stations_per_line.png) | CTA 1078 has the most evidenced stops, at 144. |
+| [2 · Geographic distribution](reports/figures/02_geographic_scatter.png) | The 2,358 linked stations span 29.782–30.273°N. |
 | [3 · Accepted match distances](reports/figures/03_match_distance.png) | Median 15.8 m and observed maximum 212.9 m. |
-| [4 · Missingness](reports/figures/04_missingness.png) | 12 of 34 comparable source fields carry a missing value; exactly one percentage changes with cleaning (OSM `name_en_normalized`, 10.3 → 10.4). GeoNames line identifiers remain 100% missing. |
+| [4 · Missingness](reports/figures/04_missingness.png) | All 34 comparable fields are shown. GeoNames line IDs remain 100% missing and one comparison changes after cleaning. |
 | [5 · OSM latitude](reports/figures/05_numeric_distribution.png) | 106 source latitudes differ from their selected anchor. |
 | [6 · Wikipedia–OSM merge](reports/figures/06_merge_coverage.png) | 80 shared entities, 4 Wikipedia-only and 3,889 OSM-only. |
 
@@ -70,7 +73,7 @@ The matching review covers 934 candidates: 138 accepted, 143 pending and 653 rej
 
 ## Limitations
 
-The core snapshot has 366 Bus entities and the saved OSM relation for 990 contains eight route ways without stop members. The dated TfC supplement links 11 existing Bus entities to 73 route memberships. The historical Overpass query omits the 29.70–29.75° N strip. Both display names are available for 235 of 498 core entities, and 91 Bus entities have neither name. The 143 pending pairs remain unmerged. The source evidence does not establish live service status. [Final audit](reports/final_audit_report.md) · [Validation](reports/validation_report.md)
+The saved OSM relation for 990 contains only route ways. The two published CTA 990 variants come from TfC trip records. Many original bus stops still lack a documented route, and unsupported dates and names remain blank. The historical Overpass query omits 29.70–29.75°N. Ambiguous identities stay separate, so station counts describe published source-backed entities. The dated snapshots cannot establish current service status. [Final audit](reports/final_audit_report.md) · [Validation](reports/validation_report.md)
 
 ## Team roles
 

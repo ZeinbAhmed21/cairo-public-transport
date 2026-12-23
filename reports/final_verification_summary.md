@@ -1,30 +1,22 @@
 # Final verification summary
 
+The Windows Python 3.10 build completed on 23 December 2026 with external Python socket connections blocked. The original four snapshots and their manifests were unchanged. The standalone integrity command also checked all four payloads.
+
 | Area | Observed result |
 | --- | --- |
-| Frozen inputs | 35,030 national GeoNames rows, 4,088 OSM elements and 89 Wikipedia station–line rows |
-| Prepared inputs | 69 GeoNames rows, 4,075 OSM features and 89 Wikipedia rows. The 13 OSM route relations were audited separately. |
-| Record accounting | 4,233 prepared station records, 4,122 source entities, 4,011 integrated audit entities, 106 OSM duplicate representations and 0 invalid prepared records |
-| Exclusions | 34,961 GeoNames scope exclusions and 3,513 integrated audit entities outside publication scope |
-| Eligible publication | 498 station entities, 5 core lines, 111 core station–line links covering 106 entities, 5 interchanges, 712 source crosswalk rows and 190 original relation evidence rows |
-| Matching | 934 candidates, 138 accepted, 143 pending and 653 rejected. Every previously pending pair has a disposition in the [reassessment](pending_199_reassessment.csv). |
-| Opening dates | 89 parsed bridge keys and 22 missing. Evidence includes 38 day, 2 month and 49 year observations. Zero invalid or conflicting date evidence in the snapshot. |
-| Published missing fields | 181 Arabic names, 173 Latin names, 91 both names, 0 coordinates and 392 line memberships |
-| Validation | Integration 14/14, cleaning 13/13, handover preflight 12/12 and final publication 45 passed, 0 failed, 3 warnings |
-| Automated suite | Earlier fresh-archive run: 130 passed, with external socket connections blocked and local loopback allowed for Streamlit. The current PR branch run: 131 passed. |
-| Raw integrity | All three dated core snapshots match their original hashes. The pipeline verifies the unchanged GTFS archive against its own retrieval manifest. |
-| Offline replay | A separate archive extraction rebuilt the generated data and figures with external Python socket connections blocked. All 78 data and figure files and four core evidence reports matched byte-for-byte. |
-| Dashboard | All seven views exercised by Streamlit AppTest, including filter, empty-result and reset checks. The CTA tables opened in Data explorer and searching CTA 990 returned both variants. The package includes nine screenshots from the earlier browser verification. |
-| Figures | Six pandas/Matplotlib PNGs at 300 DPI and their SVGs. The missingness figure includes all 34 comparable source fields. |
+| Published network | 2,739 stations, 249 lines or variants, 17,345 station–line relationships and 2,358 linked stations |
+| TfC coverage | 2,252 stops, 244 dated CTA variants and 17,234 memberships. Eleven stops reuse a confirmed station ID. Both CTA 990 variants are in the main bridge. |
+| Opening evidence | 84 station dates and 89 station–line dates, with year/month placeholders and precision retained. The published station dates preserve their witness line and original record. |
+| Raw accounting | 35,030 GeoNames rows, 4,088 OSM elements, 89 Wikipedia rows and 44,743 TfC events reconcile to retained records, metadata and exclusions. 27,204 TfC events have a recorded exclusion reason. |
+| Provenance | All 2,964 source crosswalk rows were checked against original source IDs. All 17,234 published TfC stop, route, trip and sequence witnesses were checked against the raw feed. There are 8,756 keyed cleaning and identity trace rows. |
+| Validation | 14/14 integration checks, 13/13 cleaning checks, 12/12 preflight checks and 50 passing publication checks, 0 failures and 3 documented warnings. |
+| Tests | 137 passed, including app pages and filters, the complete TfC bridge, station date selection, source accounting, chart labels, publication rollback, archive provenance and the defense command. |
+| Fresh replay | Rebuilt after removing the packaged final and figure directories in a separate copy. All 22 final tables and all 12 PNG/SVG artifacts matched the saved build before repository line-ending normalization. |
+| Presentation | Visually inspected all six generated figures and all three pages of the updated English PDF. |
 
-## Current PR-branch verification
+Warnings concern the original OSM 990 relation without stop members, 143 unresolved three-source match candidates, and unavailable current operating status. Historical retrieval times for the original three snapshots are unavailable. The precise TfC retrieval time is registered in its own manifest.
 
-On 20 December 2026, the full test suite passed 131 tests. The offline pipeline then completed in 15.59 seconds with 45 PASS, 0 FAIL and 3 documented WARNING across 48 checks. `python -m src.phase1 --verify-only` passed for all three core snapshots. A SHA-256 comparison before and after the run found every file under `data/raw/` unchanged. [Project documentation](../DOCUMENTATION.md)
+The [defense replay](defense_replay.md) checks all four raw digests, the required CSV columns and the README row counts, and traces three randomly sampled stations plus a selected three-source example. The original OSM source stage was replayed with explicit cardinality on every merge and all nine derived file hashes matched the delivered files. The [fresh GeoNames collection](geonames/fresh_collection_check.md) captured the exact retrieval UTC and reproduced the original 69 shared Cairo rows byte-for-byte. It used a separate folder and left the frozen inputs unchanged.
 
-The dated CTA supplement publishes 244 route variants and 17,234 GTFS stop memberships, including 73 route memberships for 11 existing project Bus entities. The 143 unresolved candidates remain unmerged. The historical Overpass query omits the 29.70–29.75° N strip. Current service status remains unverifiable from these snapshots. [Bus supplement and review](BUS_GTFS_AND_MATCH_REVIEW.md)
-
-[Validation details](validation_results.csv) · [Date processing](date_processing_report.md) · [Scope and line coverage](line_coverage_reconciliation.md) · [Final audit](final_audit_report.md) · [Checklist](../FINAL_SUBMISSION_CHECKLIST.md)
-
-
-**Final validation and delivery:** Zeinab.
+[Validation report](validation_report.md) · [Source accounting](../data/final/source_record_accounting.csv) · [Cleaning trace](../data/final/station_cleaning_trace.csv) · [Date processing](date_processing_report.md) · [Test result](test_execution.json) · [Latest pipeline log](../logs/pipeline.log)
 
