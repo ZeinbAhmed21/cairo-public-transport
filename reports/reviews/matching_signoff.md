@@ -43,9 +43,11 @@ railway-station code; two are OSM nodes. Name and distance agree, the mode does 
 ### What the ruling changed
 
 Nothing in the published dataset. All 15 pairs were already recorded as rejected in the decisions file, so the counts
-stay exactly as they were: 934 candidates, 138 accepted, 143 pending and 653 rejected, publishing 498 stations, 5 lines
-and 111 links. The two fixes an earlier draft of this sheet described, excluding label-conflict sources from mode
-evidence and stabilising `cleaning_group_id`, are not needed for this release, because nothing is merged.
+stay exactly as they were: 934 candidates, 138 accepted, 143 pending and 653 rejected. The integration handover that
+feeds publication carries 498 eligible entities, 5 lines and 111 links, and the published tables hold 2,739 stations,
+249 lines/variants and 17,345 relationships. The two fixes an earlier draft of this sheet described, excluding label-
+conflict sources from mode evidence and stabilising `cleaning_group_id`, are not needed for this release, because
+nothing is merged.
 
 ## What you are accepting: 3 approvals and 40 rejections
 
@@ -67,6 +69,7 @@ Merging any of those would attach bus or railway evidence to a metro station and
 
 ## What signing changes
 
-Nothing in the published numbers: 498 stations, 5 lines, 111 links, 50 PASS / 0 FAIL / 3 WARNING across 53 checks stay as they are, because
-every decision here involves a record outside the published modes. Signing fills the reviewer name into all 58 rows and
-replaces the pending label in the report. It is an attestation, not a recomputation.
+Nothing in the published numbers: 2,739 stations, 249 lines/variants, 17,345 relationships and 50 PASS / 0 FAIL / 3
+WARNING across 53 checks stay as they are, because every decision here involves a record outside the published modes.
+Signing fills the reviewer name into all 58 rows and replaces the pending label in the report. It is an attestation, not
+a recomputation.
