@@ -92,15 +92,6 @@ accepted_match_distances.csv,distance_m,number,m,False,0,False,Cleaning decision
 accepted_match_distances.csv,decision_origin,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Decision origin
 accepted_match_distances.csv,station_id,string,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Stable integrated identifier for the current identity resolution
 accepted_match_distances.csv,transformation_eligible,boolean,,False,0,False,Cleaning decisions and observed coordinates across all accepted source pairs,Eligibility of the integrated station or line under the documented scope
-missing_before_after.csv,source,string,,False,0,True,Cleaning source profiles per source and stage,Source
-missing_before_after.csv,column,string,,False,0,True,Cleaning source profiles per source and stage,Column
-missing_before_after.csv,rows_before,number,,False,0,False,Cleaning source profiles per source and stage,Rows before
-missing_before_after.csv,missing_before,number,,True,56,False,Cleaning source profiles per source and stage,Missing before
-missing_before_after.csv,pct_missing_before,number,percent,True,56,False,Cleaning source profiles per source and stage,Pct missing before
-missing_before_after.csv,rows_after,number,,False,0,False,Cleaning source profiles per source and stage,Rows after
-missing_before_after.csv,missing_after,number,,False,0,False,Cleaning source profiles per source and stage,Missing after
-missing_before_after.csv,pct_missing_after,number,percent,False,0,False,Cleaning source profiles per source and stage,Pct missing after
-missing_before_after.csv,note,string,,True,34,False,Cleaning source profiles per source and stage,Note
 name_recovery.csv,field,string,,False,0,True,same integrated station population before and after canonical name assembly,Field
 name_recovery.csv,population,string,,False,0,False,same integrated station population before and after canonical name assembly,Population
 name_recovery.csv,denominator,number,,False,0,False,same integrated station population before and after canonical name assembly,Denominator
@@ -115,18 +106,6 @@ osm_numeric_before_after.csv,before_longitude_deg,number,degrees WGS84,False,0,F
 osm_numeric_before_after.csv,anchor_record_id,string,,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,Anchor record id
 osm_numeric_before_after.csv,after_latitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,After latitude deg
 osm_numeric_before_after.csv,after_longitude_deg,number,degrees WGS84,False,0,False,same OSM source feature before cleaning and its observed canonical source entity after,After longitude deg
-merge_counts.csv,left_source,string,,False,0,True,station-entity counts by presence in each source pair,Left source
-merge_counts.csv,right_source,string,,False,0,True,station-entity counts by presence in each source pair,Right source
-merge_counts.csv,left_entities,number,,False,0,False,station-entity counts by presence in each source pair,Left entities
-merge_counts.csv,right_entities,number,,False,0,False,station-entity counts by presence in each source pair,Right entities
-merge_counts.csv,both,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced by both sources in the pair
-merge_counts.csv,left_only,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced only by the left source in the pair
-merge_counts.csv,right_only,number,,False,0,False,station-entity counts by presence in each source pair,Entities evidenced only by the right source in the pair
-merge_counts.csv,outer_rows,number,,False,0,False,station-entity counts by presence in each source pair,Outer rows
-merge_counts.csv,candidates,string,,False,0,False,station-entity counts by presence in each source pair,Candidates
-merge_counts.csv,accepted_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Accepted pairs
-merge_counts.csv,review_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Review pairs
-merge_counts.csv,rejected_pairs,number,,False,0,False,station-entity counts by presence in each source pair,Rejected pairs
 match_review_counts.csv,source_a,string,,False,0,True,candidate pair counts by reason and status,Source a
 match_review_counts.csv,source_b,string,,False,0,True,candidate pair counts by reason and status,Source b
 match_review_counts.csv,match_status,string,,False,0,True,candidate pair counts by reason and status,Match status

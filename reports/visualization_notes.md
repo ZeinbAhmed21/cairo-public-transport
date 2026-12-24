@@ -28,7 +28,7 @@ The median is 15.8 m and the observed maximum is 212.9 m. The dashed 300 m line 
 
 [PNG](figures/04_missingness.png) · [SVG](figures/04_missingness.svg)
 
-Population and input: missing_before_after.csv; paired records, GeoNames: 69, OSM: 4075, Wikipedia: 89.
+Population and input: field_profile.csv; paired records, GeoNames: 69, OSM: 4075, Wikipedia: 89.
 
 GeoNames line has 100% missing after cleaning. 1 of the 34 plotted source/field percentages change; integrated name recovery is measured separately.
 
@@ -44,6 +44,6 @@ Population and input: osm_numeric_before_after.csv; 4,075 identical OSM feature 
 
 [PNG](figures/06_merge_coverage.png) · [SVG](figures/06_merge_coverage.svg)
 
-Population and input: merge_counts.csv; 3,973 entities in the Wikipedia–OSM outer merge.
+Population and input: pair_counts.csv; 3,973 entities in the Wikipedia–OSM outer merge.
 
 80 entities are supported by both, 4 only by Wikipedia and 3,889 only by OSM. The source-only counts include differently scoped data.
