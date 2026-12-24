@@ -1,4 +1,9 @@
-"""Dashboard theme and Plotly defaults."""
+"""Dashboard theme and Plotly defaults.
+
+One palette lives here. Every page, chart and widget reads it from TOKENS or
+from the CSS custom properties that apply_theme() derives from it, so the whole
+dashboard can be re-skinned from this single dict.
+"""
 import plotly.express as px
 import streamlit as st
 from pathlib import Path
@@ -6,43 +11,54 @@ from src.common.conventions import RAIL_LINE_IDS
 
 
 TOKENS = {
-    "label": "Warm paper", "scheme": "light", "template": "plotly_white", "serif": True,
-    "bg": "#FBF7F0", "sidebar": "#F4EDE2", "surface": "#FFFFFF", "card": "#F4EDE2", "elevated": "#EADFCE",
-    "lavender": "#7B5EA7", "blue": "#2F6C9E", "rose": "#B4552F", "mint": "#3F7D6B", "butter": "#8A6D2F",
-    "text": "#2A2118", "muted": "#6B5B4A", "border": "#D8CBB8", "success": "#2F6B4F", "warning": "#8A6D2F",
-    "failure": "#A33B2A", "neutral": "#6B5B4A",
-    "lines": ["#B4552F", "#2F6C9E", "#3F7D6B", "#8A6D2F", "#7B5EA7"]}
+    "label": "Neon glass", "scheme": "dark", "template": "plotly_dark", "serif": False,
+    # Ground, surfaces and glass
+    "bg": "#060A12", "sidebar": "#080D16", "surface": "#0C131F", "card": "#0E1725", "elevated": "#16212F",
+    # Accents. The five legacy names (blue, lavender, mint, butter, rose) are the
+    # ones the views use; cyan/violet/amber are their plain-language aliases.
+    "cyan": "#22D3EE", "violet": "#A78BFA", "amber": "#FBBF24", "sky": "#38BDF8",
+    "blue": "#38BDF8", "lavender": "#A78BFA", "mint": "#34D399", "butter": "#FBBF24", "rose": "#FB7185",
+    # Text and lines
+    "text": "#E6EDF7", "muted": "#93A4BC", "border": "rgba(148,163,184,.16)",
+    "success": "#34D399", "warning": "#FBBF24", "failure": "#F87171", "neutral": "#7C8DA6",
+    "lines": ["#22D3EE", "#A78BFA", "#34D399", "#FBBF24", "#FB7185"],
+}
 
 
-SERIES = [TOKENS["blue"], TOKENS["rose"], TOKENS["mint"], TOKENS["butter"], TOKENS["lavender"], TOKENS["neutral"]]
+SERIES = [TOKENS["cyan"], TOKENS["violet"], TOKENS["mint"], TOKENS["amber"], TOKENS["rose"], TOKENS["neutral"]]
 
 
-MODES = {"Metro": TOKENS["blue"], "Bus": TOKENS["mint"], "Monorail": TOKENS["butter"],
-         "Multimodal": TOKENS["rose"]}
+# Bus carries 95% of the stations, so it takes a calm steel blue and the neon
+# accents are left to the small modes that need to stand out.
+MODES = {"Bus": "#4C6E93", "Metro": TOKENS["cyan"], "Monorail": TOKENS["violet"],
+         "Multimodal": TOKENS["amber"], "Unknown": TOKENS["neutral"]}
 
 
 LINE_COLORS = dict(zip(RAIL_LINE_IDS, TOKENS["lines"]))
+
+
+FONT_STACK = "Cairo, 'Segoe UI', Arial, sans-serif"
+
 
 px.defaults.color_discrete_sequence = SERIES
 px.defaults.template = TOKENS["template"]
 
 
+def color(value):
+    """A palette colour with an alpha channel, for translucent glows."""
+    value = value.lstrip("#")
+    red, green, blue = (int(value[index:index + 2], 16) for index in (0, 2, 4))
+    return f"rgba({red},{green},{blue},{{alpha}})"
+
+
+def rgba(value, alpha):
+    return color(value).format(alpha=alpha)
+
+
 def apply_theme():
     css = (Path(__file__).parent / "assets" / "styles.css").read_text(encoding="utf-8-sig")
     tokens = "".join(f"--{key.replace('_','-')}: {value};" for key, value in TOKENS.items()
-                     if isinstance(value, str) and value.startswith("#"))
+                     if isinstance(value, str) and value.startswith(("#", "rgb")))
     head = (f":root{{{tokens}color-scheme:{TOKENS['scheme']};}}"
-            + ("h1,h2,h3,.hero-brand,.transit-label{font-family:'DejaVu Serif',Georgia,serif;}"
-               ".hero-brand{letter-spacing:.01em;}"
-               if TOKENS["serif"] else "")
-            + ("[data-testid=\"stHeader\"]{background:var(--surface);}"
-               ".stApp{background:var(--bg);}"
-               ".hero-hero{background:linear-gradient(135deg,rgba(180,85,47,.06) 0%,rgba(47,108,158,.05) 50%,rgba(63,125,107,.05) 100%),var(--surface);"
-               "box-shadow:0 10px 26px rgba(42,33,24,.10);}"
-               ".hero-glow{opacity:.40;}"
-               ".hero-chip{background:var(--elevated);color:var(--text);border:1px solid var(--border);}"
-               ".kpi-card{box-shadow:0 6px 18px rgba(42,33,24,.10);}"
-               ".trace-flow div{box-shadow:0 4px 12px rgba(42,33,24,.07);}"
-               if TOKENS["scheme"]=="light" else "")
-            + "[data-testid=\"stSidebar\"] [role=\"radiogroup\"] label{white-space:nowrap;font-size:.86rem;}")
-    st.html("<style>"+css+"</style><style>"+head+"</style>")
+            + "[data-testid=\"stSidebar\"] [role=\"radiogroup\"] label{white-space:nowrap;font-size:.9rem;}")
+    st.html("<style>" + css + "</style><style>" + head + "</style>")
