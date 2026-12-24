@@ -4,12 +4,18 @@ The experiment and counts in this sheet refer to the original three-source inven
 
 **What you are signing.** 58 decisions in `reports/reviews/matching_review_decisions.csv`, one line in `config.yaml`
 (`review.reviewer_name`). Until it is filled every row reads `PENDING - reviewer not assigned`. Signing means: you accept
-the 43 decisions below as they stand, and you have read the 15 I could not settle.
+all 58 as they stand, three approvals and 55 rejections, including the 15 that the project owner ruled on.
 
-## Read these first: the 15 that are not settled
+## Settled: the 15 that were held
 
-**11 pairs where one side is labelled a railway station, 9 to 43 m apart with the same name.** Nine are GeoNames, which has
-no metro category for Egypt and files Line 1 and Line 2 stations under its railway-station code; two are OSM nodes.
+**The ruling.** The project owner ruled on 24 December 2026 that a record labelled `train` is not evidence for a metro
+station: where the modes differ, the two records describe different entities. All 15 pairs are rejected, and the
+decisions file records that ruling against each of them.
+
+### 11 pairs where one side is labelled a railway station
+
+Nine are GeoNames, which has no metro category for Egypt and files Line 1 and Line 2 stations under its
+railway-station code; two are OSM nodes. Name and distance agree, the mode does not.
 
 | Station | Pair | Distance | Modes |
 | --- | --- | --- | --- |
@@ -25,15 +31,7 @@ no metro category for Egypt and files Line 1 and Line 2 stations under its railw
 | السادات / السادات | GeoNames 7922584 / Wikipedia WIKI-T1-R019 | 32.3 m | train / subway |
 | السادات / السادات | GeoNames 7922584 / OSM node_5349031083 | 42.3 m | train / subway |
 
-I tried accepting them and measured it: the pipeline takes 4 of them and the published counts do not move (498 / 5 / 111
-either way), but two things go wrong. The merged station's `transport_mode` flips on the two stations that accept the
-record, because a `train` label becomes part of the mode evidence, which is exactly what must not happen. And
-`cleaning_group_id` is a running number, so merging two groups renumbers 287 stations. Neither is acceptable this close to
-submission, so they are held. What I need from you is one sentence: does a GeoNames `train` record on a metro station count
-as evidence for that station? If yes, the pipeline needs the two small fixes first (exclude label-conflict sources from
-mode evidence, make the group id stable) and then the count becomes 142 accepted, 649 rejected.
-
-**4 pairs where both sides are subway and the OSM node is a construction record.** Unresolved, not decided:
+### 4 pairs where the OSM node is a construction record
 
 | Station | Pair | Distance | Modes |
 | --- | --- | --- | --- |
@@ -42,10 +40,14 @@ mode evidence, make the group id stable) and then the count becomes 142 accepted
 | الملك الصالح / الملك الصالح | OSM node_13481577267 / Wikipedia WIKI-T1-R016 | 172.0 m | subway / subway |
 | الملك الصالح / الملك الصالح | GeoNames 8537461 / OSM node_13481577267 | 212.8 m | subway / subway |
 
-116 to 213 m apart at Giza and El-Malek El-Saleh. Nothing in the data says whether the OSM node is the station under
-construction or the station itself, so they stay out of the published set and out of the sign-off.
+### What the ruling changed
 
-## What you are accepting: the 43 I would sign
+Nothing in the published dataset. All 15 pairs were already recorded as rejected in the decisions file, so the counts
+stay exactly as they were: 934 candidates, 138 accepted, 143 pending and 653 rejected, publishing 498 stations, 5 lines
+and 111 links. The two fixes an earlier draft of this sheet described, excluding label-conflict sources from mode
+evidence and stabilising `cleaning_group_id`, are not needed for this release, because nothing is merged.
+
+## What you are accepting: 3 approvals and 40 rejections
 
 - **3 approvals**, all plainly right: `جامعة الدول` / `جامعة الدول العربية` (same Gamaet El-Dowal station, 14 m),
   `سانت تيريزا` / `سانتا تريزا` (two spellings, 14 m), `هليوبوليس` / `ميدان هليوبوليس` (same Line 3 station, 16 m).
@@ -65,6 +67,6 @@ Merging any of those would attach bus or railway evidence to a metro station and
 
 ## What signing changes
 
-Nothing in the published numbers: 498 stations, 5 lines, 111 links, 45 PASS / 0 FAIL / 3 WARNING stay as they are, because
+Nothing in the published numbers: 498 stations, 5 lines, 111 links, 50 PASS / 0 FAIL / 3 WARNING across 53 checks stay as they are, because
 every decision here involves a record outside the published modes. Signing fills the reviewer name into all 58 rows and
 replaces the pending label in the report. It is an attestation, not a recomputation.
