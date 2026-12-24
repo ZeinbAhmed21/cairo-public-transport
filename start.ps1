@@ -1,7 +1,13 @@
 param(
     [switch]$VerifyOnly,
-    [switch]$Offline
+    [switch]$Offline,
+    [switch]$Dashboard
 )
+
+if ($VerifyOnly -and $Dashboard) {
+    Write-Error "Choose either -VerifyOnly or -Dashboard."
+    exit 1
+}
 
 Set-Location $PSScriptRoot
 
@@ -152,6 +158,12 @@ if ($missing.Count -gt 0) {
     }
 } else {
     Write-Host "Pinned requirements are satisfied in .venv; skipping installation."
+}
+
+if ($Dashboard) {
+    Write-Host "Starting Cairo Public Transport Dashboard..."
+    & $venvPython -m streamlit run dashboard/app.py
+    exit $LASTEXITCODE
 }
 
 if ($VerifyOnly) {

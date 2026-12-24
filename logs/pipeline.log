@@ -527,3 +527,52 @@ ValueError: Invalid matching review decision schema or duplicated pair.
 2026-12-23 20:08:30,742 UTC | INFO | Validation: {'PASS': 50, 'FAIL': 0, 'WARNING': 3, 'total': 53}. Outputs: data\final and reports\figures
 2026-12-23 20:08:30,742 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
 2026-12-23 20:08:30,742 UTC | INFO | Final pipeline completed in 100.41 seconds
+2026-12-23 20:55:16,574 UTC | INFO | Starting final offline publication pipeline
+2026-12-23 20:55:16,665 UTC | INFO | Starting src.phase1
+2026-12-23 20:55:18,167 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-23 20:55:21,410 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-23 20:55:21,410 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-23 20:55:37,276 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-23 20:55:37,276 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-23 20:55:40,362 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-23 20:55:40,584 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-23 20:55:40,801 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-23 20:55:41,874 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-23 20:55:41,874 UTC | INFO | Completed src.phase1
+2026-12-23 20:55:41,874 UTC | INFO | Starting src.cleaning_pipeline
+2026-12-23 20:56:05,486 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-23 20:56:05,486 UTC | INFO | Starting src.integration
+2026-12-23 20:56:08,102 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-23 20:56:09,194 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-23 20:58:05,204 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-23 20:58:05,204 UTC | INFO | Root input record counts and match decisions: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-23 20:58:05,204 UTC | INFO | Match decisions: {'rejected': 653, 'needs_review': 143, 'accepted': 138}
+2026-12-23 20:58:05,204 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-23 20:58:05,204 UTC | INFO | Published row counts: {'stations.csv': 2739, 'lines.csv': 249, 'station_lines.csv': 17345, 'station_source_crosswalk.csv': 2964, 'station_line_evidence.csv': 17424, 'interchange_stations.csv': 1848, 'station_line_analytics.csv': 17345, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73, 'bus_gtfs/network_stop_crosswalk.csv': 2252, 'station_cleaning_trace.csv': 8756, 'source_record_accounting.csv': 4, 'analytical_tables/station_counts_by_line.csv': 249, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 9, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4}
+2026-12-23 20:58:05,204 UTC | INFO | Validation: {'PASS': 50, 'FAIL': 0, 'WARNING': 3, 'total': 53}. Outputs: data\final and reports\figures
+2026-12-23 20:58:05,204 UTC | WARNING | 3 documented source coverage warnings; see validation_results.csv
+2026-12-23 20:58:05,209 UTC | INFO | Final pipeline completed in 172.92 seconds
+2026-12-24 01:47:16,954 UTC | INFO | Starting final offline publication pipeline
+2026-12-24 01:47:16,997 UTC | INFO | Starting source preparation
+2026-12-24 01:47:18,270 UTC | INFO | Starting geonames from verified raw snapshot
+2026-12-24 01:47:21,304 UTC | INFO | Completed geonames and reverified raw SHA-256
+2026-12-24 01:47:21,304 UTC | INFO | Starting osm from verified raw snapshot
+2026-12-24 01:47:29,825 UTC | INFO | Completed osm and reverified raw SHA-256
+2026-12-24 01:47:29,826 UTC | INFO | Starting wikipedia from verified raw snapshot
+2026-12-24 01:47:32,431 UTC | INFO | Completed wikipedia and reverified raw SHA-256
+2026-12-24 01:47:33,172 UTC | INFO | Regenerated Phase 1 quality and changelog reports
+2026-12-24 01:47:33,527 UTC | INFO | Raw SHA-256 verified: source preparation / before source audit
+2026-12-24 01:47:34,623 UTC | INFO | Raw SHA-256 verified: source audit / before cleaning
+2026-12-24 01:47:34,624 UTC | INFO | Starting cleaning and matching
+2026-12-24 01:47:55,358 UTC | INFO | Raw SHA-256 verified: cleaning / before integration
+2026-12-24 01:47:55,358 UTC | INFO | Starting integration
+2026-12-24 01:47:57,361 UTC | INFO | Raw SHA-256 verified: integration / before handover
+2026-12-24 01:47:58,293 UTC | INFO | Raw SHA-256 verified: handover / before final publication
+2026-12-24 01:49:05,907 UTC | INFO | Raw SHA-256 verified: final publication
+2026-12-24 01:49:05,908 UTC | INFO | Input records by source: {'OSM': 4075, 'Wikipedia': 89, 'GeoNames': 69}
+2026-12-24 01:49:05,908 UTC | INFO | Match decisions: {'rejected': 653, 'needs_review': 143, 'accepted': 138}
+2026-12-24 01:49:05,908 UTC | INFO | Rejected/grouped source ledger rows: 106
+2026-12-24 01:49:05,908 UTC | INFO | Published row counts: {'stations.csv': 2739, 'lines.csv': 249, 'station_lines.csv': 17345, 'station_source_crosswalk.csv': 2964, 'station_line_evidence.csv': 17424, 'interchange_stations.csv': 1848, 'station_line_analytics.csv': 17345, 'bus_gtfs/gtfs_stops.csv': 2252, 'bus_gtfs/gtfs_routes.csv': 244, 'bus_gtfs/gtfs_stop_routes.csv': 17234, 'bus_gtfs/project_stop_candidates.csv': 26, 'bus_gtfs/project_stop_routes.csv': 73, 'bus_gtfs/network_stop_crosswalk.csv': 2252, 'station_cleaning_trace.csv': 8756, 'source_record_accounting.csv': 4, 'analytical_tables/station_counts_by_line.csv': 249, 'analytical_tables/station_counts_by_mode.csv': 4, 'analytical_tables/opening_date_summary.csv': 32, 'analytical_tables/source_coverage_summary.csv': 9, 'analytical_tables/data_quality_summary.csv': 15, 'analytical_tables/geographic_summary.csv': 4}
+2026-12-24 01:49:05,909 UTC | INFO | Validation: {'PASS': 50, 'FAIL': 0, 'WARNING': 3, 'total': 53}. Outputs: data\final and reports\figures
+2026-12-24 01:49:05,909 UTC | WARNING | 3 documented source coverage warnings; see reports/evidence/publication/validation_results.csv
+2026-12-24 01:49:05,909 UTC | INFO | Final pipeline completed in 108.95 seconds

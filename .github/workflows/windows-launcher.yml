@@ -35,7 +35,7 @@ jobs:
           $output | ForEach-Object { Write-Output $_ }
           if ($exitCode -ne 0) { throw "Offline launcher failed with exit code $exitCode." }
           $text = $output -join "`n"
-          $validation = Get-Content -Raw -LiteralPath 'reports/validation_summary.json' | ConvertFrom-Json
+          $validation = Get-Content -Raw -LiteralPath 'reports/evidence/publication/validation_summary.json' | ConvertFrom-Json
           if ($validation.PASS -lt 8 -or $validation.FAIL -ne 0 -or
               $validation.total -ne ($validation.PASS + $validation.FAIL + $validation.WARNING)) {
             throw "Expected at least eight passing validation checks, zero failures, and reconciled totals. Actual pipeline output:`n$text"

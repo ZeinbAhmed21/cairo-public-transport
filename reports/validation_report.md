@@ -56,4 +56,4 @@
 | Pending matching evidence | warning | WARNING | 143 |
 | Operating status coverage | warning | WARNING | 2739 |
 
-See [validation_results.csv](validation_results.csv) for evidence IDs and recommended handling. Warnings preserve source limitations. Blocking failures stop publication.
+See [validation_results.csv](evidence/publication/validation_results.csv) for evidence IDs and recommended handling. Warnings preserve source limitations. Blocking failures stop publication.

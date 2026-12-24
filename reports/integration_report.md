@@ -4,7 +4,7 @@
 
 ## Inputs and cardinality
 
-The prepared views join one-to-one to Cleaning's station_record_mapping.csv on source, source_record_id and line. Each retained source row maps to one cleaning group. Every accepted pair comes from [Cleaning's review](station_match_review.csv) and is verified against its accepted pair file. The pipeline requires a direct accepted pair for every pair of sources in a group. Stations and lines connect through a many-to-many bridge with the unique key station_id and line_id.
+The prepared views join one-to-one to Cleaning's station_record_mapping.csv on source, source_record_id and line. Each retained source row maps to one cleaning group. Every accepted pair comes from [Cleaning's review](evidence/cleaning/station_match_review.csv) and is verified against its accepted pair file. The pipeline requires a direct accepted pair for every pair of sources in a group. Stations and lines connect through a many-to-many bridge with the unique key station_id and line_id.
 
 | source | input_rows | source_entities | crosswalk_rows | matched_entities | source_only_entities |
 | --- | --- | --- | --- | --- | --- |

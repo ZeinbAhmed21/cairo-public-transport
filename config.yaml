@@ -15,9 +15,9 @@ wikipedia:
 paths:
   raw_html: data/raw/wikipedia/wikipedia_raw_20261204.html
   manifest: data/raw/MANIFEST.csv
-  extracted_csv: data/interim/wikipedia/wikipedia_stations.csv
-  cleaned_csv: data/interim/wikipedia/wikipedia_cleaned.csv
-  reports: reports/wikipedia
+  extracted_csv: data/interim/sources/wikipedia/wikipedia_stations.csv
+  cleaned_csv: data/interim/sources/wikipedia/wikipedia_cleaned.csv
+  reports: reports/evidence/sources/wikipedia
   log_file: logs/wikipedia_pipeline.log
 
 validation:
@@ -48,7 +48,7 @@ osm:
   future_collection_bbox: {lat_min: 29.70, lon_min: 30.85, lat_max: 30.35, lon_max: 32.0}
 
 # Person 4: cleaning, deduplication and fuzzy matching.
-# Every threshold below is read by src/cleaning.py and src/matching.py; none of
+# Every threshold below is read by src/stages/cleaning; none of
 # them is hardcoded in the code.
 cleaning:
   # Every grouped pair must meet its mode-specific spatial and evidence limits.
@@ -74,7 +74,7 @@ matching:
   auto_accept_max_distance_m: 150
   ambiguity_score_margin: 0.04
   ambiguity_distance_margin_m: 60
-  review_decisions_file: reports/matching_review_decisions.csv
+  review_decisions_file: reports/reviews/matching_review_decisions.csv
 
 eligibility:
   target_modes: [subway, monorail, bus]

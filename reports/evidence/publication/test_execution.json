@@ -1,0 +1,7 @@
+{
+  "passed": 138,
+  "failed": 0,
+  "skipped": 0,
+  "run": "Stage-organized layout, isolated offline pipeline and full pytest suite",
+  "pipeline_completed_at_utc": "2026-12-24T01:49:05.909134+00:00"
+}

@@ -6,12 +6,13 @@ import io
 import json
 import random
 import re
+import sys
 from zipfile import ZipFile
 
-from .bus_gtfs import SOURCE, verify_feed
-from .cairo_conventions import CSV_ENCODING, PROJECT_ROOT
-from .phase1 import verify
-from .wikipedia.scraping import parse_station_tables
+from src.sources.tfc_gtfs import SOURCE, verify_feed
+from src.common.conventions import CSV_ENCODING, PROJECT_ROOT
+from src.sources.prepare import verify
+from src.sources.wikipedia.scrape import parse_station_tables
 
 SCHEMAS = {
     "stations": ("station_id", "name_ar", "name_en", "latitude", "longitude", "opening_date", "date_precision"),
@@ -118,4 +119,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     main()
