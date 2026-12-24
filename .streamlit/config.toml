@@ -1,10 +1,15 @@
 [theme]
-base = "light"
-primaryColor = "#B4552F"
-backgroundColor = "#FBF7F0"
-secondaryBackgroundColor = "#F4EDE2"
-textColor = "#2A2118"
+base = "dark"
+primaryColor = "#22D3EE"
+backgroundColor = "#060A12"
+secondaryBackgroundColor = "#0C131F"
+textColor = "#E6EDF7"
 font = "sans serif"
+
+[server]
+# Serves dashboard/static/ at /app/static/ so the hero photo and the bundled
+# Cairo woff2 files load from disk with no network request.
+enableStaticServing = true
 
 [client]
 showErrorDetails = "none"
